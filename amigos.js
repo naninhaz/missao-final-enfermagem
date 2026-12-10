@@ -1,6 +1,6 @@
 import {
   get, limitToLast, onDisconnect, onValue, orderByChild, equalTo, push,
-  query, ref, remove, serverTimestamp, set, update
+  query, ref, remove, runTransaction, serverTimestamp, set, update
 } from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-database.js';
 
 const UID = /^[A-Za-z0-9_-]{1,128}$/;
@@ -30,7 +30,7 @@ function hasFreshConnection(connections, now) {
   return Object.values(connections || {}).some(time => Number.isFinite(time) && now - time < FRESH_FOR);
 }
 
-export function createFriends({ db, root }) {
+export function createFriends({ db, root, notices }) {
   const ui = id => root.querySelector('#' + id);
   const lookup = ui('friends-lookup');
   const chat = ui('friends-chat');
@@ -89,6 +89,7 @@ export function createFriends({ db, root }) {
     current.chatStop?.();
     current.chatStop = null;
     current.active = null;
+    notices.active(null);
     current.messages = new Map();
     chat.hidden = true;
     ui('friends-chat-empty').hidden = false;
@@ -279,6 +280,7 @@ export function createFriends({ db, root }) {
     if (relationships(current).get(pairId(uid, current.uid))?.state !== 'accepted') return;
     resetChat(current);
     current.active = uid;
+    notices.active(uid);
     chat.hidden = false;
     ui('friends-chat-empty').hidden = true;
     ui('friends-no-messages').hidden = true;
@@ -302,16 +304,11 @@ export function createFriends({ db, root }) {
   function leave(current) {
     visible = false;
     resetChat(current);
-    for (const stop of current.relationshipStops) stop();
-    current.relationshipStops = [];
     for (const peer of current.peers.values()) {
       peer.profileStop?.();
       peer.presenceStop?.();
     }
     current.peers.clear();
-    current.first.clear();
-    current.second.clear();
-    current.loaded.clear();
     recipientCode.value = '';
     lookup.hidden = true;
     lookup.replaceChildren();
@@ -323,9 +320,10 @@ export function createFriends({ db, root }) {
     for (const field of ['first', 'second']) {
       const source = query(path('friendships'), orderByChild(field), equalTo(current.uid));
       current.relationshipStops.push(onValue(source, snap => {
-        if (session !== current || !visible) return;
+        if (session !== current) return;
         current[field] = new Map(Object.entries(snap.val() || {}));
         current.loaded.add(field);
+        if (current.loaded.size === 2) notices.refresh(current.uid, relationships(current));
         reconcile(current);
       }, () => {
         if (session === current && visible) {
@@ -366,7 +364,7 @@ export function createFriends({ db, root }) {
 
   function updateName(user) {
     const name = (user.displayName || '').trim().slice(0, 40) || 'Estudante';
-    return set(path('profiles/' + user.uid), { name }).catch(error => {
+    return update(path('profiles/' + user.uid), { name }).catch(error => {
       if (session?.uid === user.uid && !session.ready) {
         session.unavailable = true;
         say(feedback, 'A aba Amigos está indisponível no momento.', true);
@@ -386,10 +384,11 @@ export function createFriends({ db, root }) {
       active: null, loaded: new Set(), relationshipStops: [], sending: false
     };
     session = current;
+    notices.start(user.uid);
     ownCode.value = user.uid;
     try {
       const name = (user.displayName || '').trim().slice(0, 40) || 'Estudante';
-      await set(path('profiles/' + user.uid), { name });
+      await runTransaction(path('profiles/' + user.uid), existing => existing || { name });
       if (session !== current) return;
       current.ready = true;
       current.connectionStop = onValue(ref(db, '.info/connected'), snap => setConnection(current, snap.val() === true));
@@ -397,7 +396,7 @@ export function createFriends({ db, root }) {
         current.offset = Number(snap.val()) || 0;
         updatePresence(current);
       });
-      if (visible) watchRelationships(current);
+      watchRelationships(current);
     } catch {
       if (session === current) {
         current.unavailable = true;
@@ -416,6 +415,8 @@ export function createFriends({ db, root }) {
     if (!current) return;
     session = null;
     leave(current);
+    for (const unsubscribe of current.relationshipStops) unsubscribe();
+    notices.stop();
     current.connectionStop?.();
     current.offsetStop?.();
     window.clearInterval(current.heartbeat);
@@ -530,10 +531,11 @@ export function createFriends({ db, root }) {
     start,
     stop,
     updateName,
-    show() {
+    show(peer) {
       visible = true;
       if (!session) return;
-      render(session);
+      reconcile(session);
+      if (peer) openChat(session, peer);
       if (session.unavailable) say(feedback, 'A aba Amigos está indisponível no momento.', true);
       if (session.ready) watchRelationships(session);
     },

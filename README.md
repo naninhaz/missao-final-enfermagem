@@ -15,3 +15,9 @@ firebase deploy --only database --project missao-final-enfermagem
 ```
 
 Aplique esse comando somente depois de comparar as regras atuais com o arquivo. As mensagens são acessíveis apenas a participantes de amizades aceitas e observam os bloqueios do banco. A presença usa uma conexão por aba e se encerra quando a última conexão é fechada ou fica inativa.
+
+## Discussões e avisos
+
+A atualização das regras acrescenta o caminho vazio `social/status/v2` para indicar que a edição de @ e as discussões por tema estão habilitadas. O nome de usuário é reservado no banco de modo atômico. Tópicos e respostas são visíveis para contas autenticadas. Mensagens privadas continuam restritas aos participantes da amizade.
+
+Os avisos de mensagem e pedido aparecem enquanto a plataforma está aberta. O navegador guarda o ponto até onde o usuário leu as conversas.
