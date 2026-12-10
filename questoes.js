@@ -235,29 +235,31 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "rede",
-    "topico": "Regulação",
-    "enunciado": "Demanda supera recursos disponíveis. Assinale a conduta ou interpretação correta.",
+    "topico": "Rede de urgência",
+    "enunciado": "Paciente classificado inicialmente como pouco urgente apresenta sudorese, hipotensão e síncope na espera. Qual conduta?",
     "opcoes": [
-      "Priorizar conforme necessidade clínica",
-      "Priorizar por amizade",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "Reavaliar imediatamente e modificar a prioridade",
+      "Manter classificação até consulta médica",
+      "Reclassificar apenas após exames laboratoriais",
+      "Registrar intercorrência e manter fila"
     ],
     "correta": 0,
-    "explicacao": "Priorizar conforme necessidade clínica. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "A classificação é dinâmica; sinais de hipoperfusão exigem avaliação imediata.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "rede",
-    "topico": "Continuidade",
-    "enunciado": "Alta após estabilização. Assinale a conduta ou interpretação correta.",
+    "topico": "Rede de urgência",
+    "enunciado": "Dois pacientes chegam simultaneamente: A com dor intensa em tornozelo, perfusão preservada; B com dispneia, confusão e SpO₂ 84%. Qual princípio orienta a prioridade?",
     "opcoes": [
-      "Orientar seguimento adequado",
-      "Dispensar orientações",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "B, pela ameaça imediata à oxigenação",
+      "A, pela intensidade isolada da dor",
+      "A, se chegou primeiro",
+      "B, somente após confirmação radiológica"
     ],
     "correta": 0,
-    "explicacao": "Orientar seguimento adequado. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "A classificação considera risco e instabilidade, não apenas dor ou ordem de chegada. A hipoxemia com confusão indica ameaça à vida.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "avaliacao",
@@ -495,29 +497,31 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "avaliacao",
-    "topico": "Sinais vitais e Glasgow",
-    "enunciado": "Qual pontuação máxima da resposta motora no Glasgow?",
+    "topico": "Avaliação inicial e secundária",
+    "enunciado": "Paciente abre olhos à pressão, apresenta palavras inapropriadas e retira membro ao estímulo doloroso. Qual Glasgow?",
     "opcoes": [
-      "6",
-      "5",
-      "4",
-      "3"
+      "9",
+      "8",
+      "10",
+      "11"
     ],
     "correta": 0,
-    "explicacao": "Obedecer comandos vale 6 pontos na resposta motora."
+    "explicacao": "Abertura ocular 2, verbal 3, motora 4: total 9. Retirada não equivale à localização da dor.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "avaliacao",
-    "topico": "Sinais vitais e Glasgow",
-    "enunciado": "Paciente abre olhos à voz, está confuso e localiza dor. Qual Glasgow?",
+    "topico": "Avaliação inicial e secundária",
+    "enunciado": "Vítima de colisão apresenta hemorragia externa pulsátil, fala preservada, FR 30 e pulso radial fraco. Na abordagem XABCDE, qual ação precede a avaliação detalhada da via aérea?",
     "opcoes": [
-      "12",
-      "10",
-      "14",
-      "8"
+      "Controlar a hemorragia externa ameaçadora à vida",
+      "Realizar Glasgow completo",
+      "Administrar cristaloide antes de controlar sangramento",
+      "Investigar lesões torácicas por imagem"
     ],
     "correta": 0,
-    "explicacao": "E3 + V4 + M5 = 12."
+    "explicacao": "O X prioriza hemorragia externa exsanguinante. A fala sugere via aérea momentaneamente pérvia, mas não dispensa reavaliação.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "suporte",
@@ -755,29 +759,31 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "suporte",
-    "topico": "Capnografia",
-    "enunciado": "RCP com via aérea avançada. Assinale a conduta ou interpretação correta.",
+    "topico": "suporte",
+    "enunciado": "Após choque por fibrilação ventricular, qual conduta imediata?",
     "opcoes": [
-      "Monitorar CO2 expirado",
-      "Usar capnografia para medir glicemia",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "Retomar compressões por cerca de dois minutos antes da próxima análise",
+      "Verificar pulso por 30 segundos",
+      "Administrar novo choque sem análise",
+      "Aguardar recuperação espontânea do ritmo"
     ],
     "correta": 0,
-    "explicacao": "Monitorar CO2 expirado. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "Após desfibrilação, retomam-se compressões imediatamente, minimizando interrupções.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "suporte",
-    "topico": "Compressões",
-    "enunciado": "Durante análise do ritmo. Assinale a conduta ou interpretação correta.",
+    "topico": "suporte",
+    "enunciado": "Durante RCP de adulto, o monitor mostra ritmo organizado a 70 bpm, mas não há pulso central. Qual conduta?",
     "opcoes": [
-      "Minimizar interrupções",
-      "Prolongar pausas",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "Retomar compressões, administrar adrenalina conforme protocolo e investigar causas reversíveis",
+      "Desfibrilar imediatamente por ausência de pulso",
+      "Interromper compressões para ecocardiografia prolongada",
+      "Administrar amiodarona como primeira intervenção"
     ],
     "correta": 0,
-    "explicacao": "Minimizar interrupções. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "AESP é ritmo não chocável. RCP de qualidade e adrenalina precoce são prioritárias, além de tratar causas reversíveis.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "dva",
@@ -1016,28 +1022,30 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "dva",
-    "enunciado": "Antes de alterar a velocidade de uma DVA, o profissional deve considerar?",
+    "enunciado": "Dobutamina 250 mg em volume final de 250 mL, infusão 21 mL/h, paciente 70 kg. Qual dose?",
     "opcoes": [
-      "Prescrição, protocolo e resposta hemodinâmica",
-      "Preferência pessoal",
-      "Cor da embalagem",
-      "Horário de visita"
+      "5 mcg/kg/min",
+      "3 mcg/kg/min",
+      "7 mcg/kg/min",
+      "10 mcg/kg/min"
     ],
     "correta": 0,
-    "explicacao": "A titulação deve respeitar prescrição e protocolos."
+    "explicacao": "Concentração 1000 mcg/mL; 21000 mcg/h ÷ 60 ÷ 70 = 5 mcg/kg/min.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "dva",
     "topico": "dva",
-    "enunciado": "Qual registro é essencial na administração de DVA?",
+    "enunciado": "Noradrenalina 8 mg diluída em volume final de 250 mL. Prescrição 0,12 mcg/kg/min para paciente de 80 kg. Qual vazão?",
     "opcoes": [
-      "Dose, horário, velocidade e resposta",
-      "Somente nome comercial",
-      "Somente cor da solução",
-      "Somente leito"
+      "18 mL/h",
+      "9 mL/h",
+      "36 mL/h",
+      "14,4 mL/h"
     ],
     "correta": 0,
-    "explicacao": "O registro permite rastreabilidade e avaliação clínica."
+    "explicacao": "Concentração 8000/250 = 32 mcg/mL. Dose 9,6 mcg/min = 576 mcg/h. Vazão 576/32 = 18 mL/h.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "balanco",
@@ -1294,29 +1302,31 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "balanco",
-    "topico": "Irrigação",
-    "enunciado": "Lavagem vesical. Assinale a conduta ou interpretação correta.",
+    "topico": "Balanço hídrico",
+    "enunciado": "Irrigação vesical contínua: 3000 mL instilados e 3480 mL coletados em 8 h. Paciente 80 kg. Qual diurese real por kg/h?",
     "opcoes": [
-      "Descontar volume instilado para estimar urina",
-      "Contar todo líquido como urina",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "0,75 mL/kg/h",
+      "5,44 mL/kg/h",
+      "0,6 mL/kg/h",
+      "4,69 mL/kg/h"
     ],
     "correta": 0,
-    "explicacao": "Descontar volume instilado para estimar urina. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "Urina estimada = 3480−3000=480 mL; 480/(80×8)=0,75.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "balanco",
-    "topico": "Sobrecarga",
-    "enunciado": "Saldo positivo e dispneia nova. Assinale a conduta ou interpretação correta.",
+    "topico": "Balanço hídrico",
+    "enunciado": "Paciente de 60 kg recebeu 1500 mL IV, 480 mL de dieta e 120 mL de lavagens. Eliminou 540 mL de urina em 12 h, 300 mL por dreno e 160 mL de vômito. Qual saldo e diurese?",
     "opcoes": [
-      "Avaliar e comunicar equipe",
-      "Aumentar fluidos automaticamente",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "+1100 mL e 0,75 mL/kg/h",
+      "+1100 mL e 0,45 mL/kg/h",
+      "+980 mL e 0,75 mL/kg/h",
+      "+1000 mL e 0,9 mL/kg/h"
     ],
     "correta": 0,
-    "explicacao": "Avaliar e comunicar equipe. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "Entradas 2100, saídas 1000, saldo +1100. Diurese 540/(60×12)=0,75.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "dreno",
@@ -1554,29 +1564,31 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "dreno",
-    "topico": "Infecção",
-    "enunciado": "Febre e secreção no sítio. Assinale a conduta ou interpretação correta.",
+    "topico": "dreno",
+    "enunciado": "Após mobilização, paciente apresenta dispneia súbita e ausência de oscilação no selo. Qual interpretação?",
     "opcoes": [
-      "Avaliar sinais de infecção",
-      "Ignorar secreção",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "Possível obstrução ou deslocamento; avaliar paciente e circuito imediatamente",
+      "Reexpansão pulmonar confirmada",
+      "Fuga aérea necessariamente resolvida",
+      "Indicação automática de aumentar sucção"
     ],
     "correta": 0,
-    "explicacao": "Avaliar sinais de infecção. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "Ausência de oscilação isolada pode ocorrer após reexpansão, mas associada à dispneia exige investigação urgente.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "dreno",
-    "topico": "Segurança",
-    "enunciado": "Coletor cheio. Assinale a conduta ou interpretação correta.",
+    "topico": "dreno",
+    "enunciado": "Paciente com dreno torácico apresenta borbulhamento contínuo novo na câmara de selo d’água, sem piora clínica. Qual avaliação inicial?",
     "opcoes": [
-      "Seguir protocolo de troca do dispositivo",
-      "Esvaziar de qualquer forma",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "Verificar conexões e investigar fuga aérea conforme protocolo",
+      "Aumentar sucção até cessar borbulhamento",
+      "Clampear o dreno durante todo o plantão",
+      "Retirar o dreno por provável resolução"
     ],
     "correta": 0,
-    "explicacao": "Seguir protocolo de troca do dispositivo. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "Borbulhamento contínuo no selo pode indicar fuga aérea do paciente ou circuito. Avaliar conexões e condição clínica; não clampear rotineiramente.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "torax",
@@ -1814,29 +1826,31 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "torax",
-    "topico": "Tamponamento",
-    "enunciado": "Compressão cardíaca por líquido pericárdico. Assinale a conduta ou interpretação correta.",
+    "topico": "Trauma torácico",
+    "enunciado": "Trauma torácico com hipotensão, murmúrio diminuído unilateral e macicez à percussão sugere principalmente?",
     "opcoes": [
-      "Comprometimento do enchimento cardíaco",
-      "Aumento garantido do débito",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "Hemotórax",
+      "Pneumotórax hipertensivo",
+      "Tamponamento cardíaco",
+      "Contusão miocárdica isolada"
     ],
     "correta": 0,
-    "explicacao": "Comprometimento do enchimento cardíaco. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "Macicez sugere líquido pleural, diferentemente do hipertimpanismo associado ao pneumotórax.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "torax",
-    "topico": "Reavaliação",
-    "enunciado": "Após intervenção torácica. Assinale a conduta ou interpretação correta.",
+    "topico": "Trauma torácico",
+    "enunciado": "Após trauma fechado, paciente apresenta PA 76/48, dispneia grave, murmúrio abolido unilateral e turgência jugular. Qual hipótese prioritária?",
     "opcoes": [
-      "Reavaliar ventilação e circulação",
-      "Encerrar monitorização",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "Pneumotórax hipertensivo",
+      "Hemotórax simples",
+      "Contusão pulmonar isolada",
+      "Fratura costal sem complicação"
     ],
     "correta": 0,
-    "explicacao": "Reavaliar ventilação e circulação. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "O conjunto sugere choque obstrutivo por pneumotórax hipertensivo; a equipe deve acionar tratamento emergencial sem aguardar imagem se clinicamente indicado.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "abdomen",
@@ -2074,29 +2088,31 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "abdomen",
-    "topico": "Avaliação",
-    "enunciado": "Via aérea ameaçada e dor abdominal. Assinale a conduta ou interpretação correta.",
+    "topico": "Trauma abdominal e craniano",
+    "enunciado": "Paciente estável após trauma abdominal tem FAST negativo, mas dor progressiva e defesa abdominal. Qual conduta?",
     "opcoes": [
-      "Priorizar via aérea",
-      "Examinar abdome antes da via aérea",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "Manter investigação e reavaliações seriadas",
+      "Excluir lesão visceral e liberar dieta",
+      "Repetir FAST apenas se houver parada cardíaca",
+      "Considerar defesa sinal exclusivo de lesão muscular"
     ],
     "correta": 0,
-    "explicacao": "Priorizar via aérea. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "FAST negativo não exclui lesões de vísceras ocas ou sangramento pequeno.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "abdomen",
-    "topico": "Instabilidade",
-    "enunciado": "Trauma abdominal com choque. Assinale a conduta ou interpretação correta.",
+    "topico": "Trauma abdominal e craniano",
+    "enunciado": "Após colisão, paciente apresenta PA 86/54, FC 132, pele fria e FAST positivo. Qual interpretação prioritária?",
     "opcoes": [
-      "Controle de ameaças à vida e avaliação definitiva",
-      "Agendar exame eletivo",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "Provável hemorragia intra-abdominal com instabilidade",
+      "Lesão abdominal estável para investigação eletiva",
+      "Choque neurogênico como hipótese principal",
+      "FAST positivo confirma perfuração intestinal isolada"
     ],
     "correta": 0,
-    "explicacao": "Controle de ameaças à vida e avaliação definitiva. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "FAST identifica líquido livre, não o órgão lesionado. Instabilidade sugere hemorragia e necessidade de avaliação definitiva urgente.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "tce",
@@ -2334,29 +2350,31 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "tce",
-    "topico": "Intubação",
-    "enunciado": "Resposta verbal não avaliável. Assinale a conduta ou interpretação correta.",
+    "topico": "Trauma abdominal e craniano",
+    "enunciado": "Paciente com TCE passa de Glasgow 14 para 10, com anisocoria nova. Qual prioridade?",
     "opcoes": [
-      "Documentar componente não testável",
-      "Atribuir resposta normal",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "Reavaliar ABC, comunicar deterioração e acionar avaliação urgente",
+      "Aguardar próxima avaliação programada",
+      "Administrar sedativo para facilitar avaliação neurológica",
+      "Repetir Glasgow apenas após analgesia"
     ],
     "correta": 0,
-    "explicacao": "Documentar componente não testável. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "Queda de Glasgow e anisocoria sugerem deterioração neurológica potencialmente grave; evitar hipóxia e hipotensão.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "tce",
-    "topico": "Intervalo lúcido",
-    "enunciado": "Piora após melhora inicial. Assinale a conduta ou interpretação correta.",
+    "topico": "Trauma abdominal e craniano",
+    "enunciado": "Paciente com TCE apresenta PIC 24 mmHg e PAM 82 mmHg. Qual pressão de perfusão cerebral?",
     "opcoes": [
-      "Considerar hemorragia intracraniana",
-      "Excluir complicações",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "58 mmHg",
+      "106 mmHg",
+      "24 mmHg",
+      "82 mmHg"
     ],
     "correta": 0,
-    "explicacao": "Considerar hemorragia intracraniana. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "PPC = PAM − PIC = 58 mmHg. A interpretação e metas dependem do contexto clínico.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "musculo",
@@ -2594,28 +2612,30 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "musculo",
-    "topico": "Tala",
-    "enunciado": "Antes e depois da imobilização. Assinale a conduta ou interpretação correta.",
+    "topico": "Trauma musculoesquelético",
+    "enunciado": "Paciente vítima de esmagamento prolongado apresenta urina escura e fraqueza. Qual alteração laboratorial exige vigilância imediata pelo risco de arritmia?",
     "opcoes": [
-      "Avaliar perfusão sensibilidade e motricidade",
-      "Avaliar apenas aparência",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "Hipercalemia",
+      "Hipocalemia",
+      "Hipernatremia isolada",
+      "Hipofosfatemia"
     ],
     "correta": 0,
-    "explicacao": "Avaliar perfusão sensibilidade e motricidade. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "Rabdomiólise libera potássio e mioglobina, podendo causar hipercalemia, arritmias e lesão renal aguda.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "musculo",
-    "topico": "Hemorragia",
-    "enunciado": "Sangramento externo grave em membro. Assinale a conduta ou interpretação correta.",
+    "topico": "Trauma musculoesquelético",
+    "enunciado": "Após fratura de tíbia imobilizada, paciente apresenta dor crescente apesar de analgesia, dor à extensão passiva e parestesia, com pulso distal presente. Qual hipótese?",
     "opcoes": [
-      "Controlar hemorragia imediatamente",
-      "Aguardar radiografia",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "Síndrome compartimental aguda",
+      "Trombose venosa profunda como diagnóstico confirmado",
+      "Lesão arterial completa",
+      "Edema fisiológico sem complicação"
     ],
     "correta": 0,
-    "explicacao": "Controlar hemorragia imediatamente. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "explicacao": "Pulso presente não exclui síndrome compartimental. Dor desproporcional e à mobilização passiva são sinais precoces relevantes.",
+    "dificuldade": "avancada"
   }
 ];
