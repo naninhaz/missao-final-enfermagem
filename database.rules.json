@@ -109,6 +109,9 @@
           },
           "handle": {
             ".validate": "newData.isString() && newData.val().matches(/^[a-z0-9_]{3,20}$/) && newData.parent().parent().parent().child('handles').child(newData.val()).val() === $uid"
+          },
+          "avatar": {
+            ".validate": "newData.isString() && newData.val().length <= 16000 && newData.val().matches(/^data:image\\/jpeg;base64,[A-Za-z0-9+\\/=]+$/)"
           }
         }
       },
@@ -177,6 +180,9 @@
           ".read": true
         },
         "v2": {
+          ".read": true
+        },
+        "v3": {
           ".read": true
         }
       },
