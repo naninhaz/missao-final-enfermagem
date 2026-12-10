@@ -1,0 +1,138 @@
+.case-visual {
+  margin: 16px 0 20px;
+  padding: 16px;
+  min-width: 0;
+  color: #3f315a;
+  background: #f8f4fc;
+  border: 1px solid #e0d3ee;
+  border-radius: 18px;
+}
+
+.case-visual figcaption {
+  margin-bottom: 12px;
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.case-image-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+}
+
+.case-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.case-findings {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+.case-findings div {
+  padding: 8px 10px;
+  background: white;
+  border-radius: 9px;
+}
+
+.case-findings dt,
+.case-chart thead {
+  font-weight: 750;
+  font-size: .875rem;
+}
+
+.case-findings dd {
+  margin: 3px 0 0;
+}
+
+.case-visual--object {
+  color: #ecf1fd;
+  background: #29324a;
+  border-color: #29324a;
+}
+
+.case-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 8px;
+}
+
+.case-instruction {
+  grid-column: 1 / -1;
+  margin: 0 0 4px;
+  font-size: .875rem;
+}
+
+.case-control,
+.case-chart-data {
+  border-radius: 10px;
+  overflow: clip;
+}
+
+.case-control {
+  background: #394564;
+  border: 1px solid #808eac;
+}
+
+.case-visual summary {
+  padding: 11px 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.case-visual summary:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: -4px;
+}
+
+.case-control p {
+  margin: 0;
+  padding: 2px 12px 12px;
+  color: #c8f5e2;
+}
+
+.case-chart canvas {
+  width: 100%;
+  height: 216px;
+  display: block;
+  background: white;
+  border-radius: 10px;
+}
+
+.case-chart-data {
+  margin-top: 8px;
+  border: 1px solid #e0d3ee;
+  background: white;
+}
+
+.case-chart table {
+  width: calc(100% - 24px);
+  margin: 0 12px 12px;
+  border-collapse: collapse;
+}
+
+.case-chart th,
+.case-chart td {
+  padding: 7px;
+  text-align: left;
+  border-bottom: 1px solid #e0d3ee;
+}
+
+.case-chart tbody th {
+  font-weight: 500;
+}
+
+@media (max-width: 560px) {
+  .case-image-layout { grid-template-columns: 1fr; }
+  .case-visual { padding: 12px; }
+}
+
+@media (max-width: 360px) {
+  .case-controls { grid-template-columns: 1fr; }
+}
