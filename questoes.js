@@ -32,16 +32,23 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "rede",
-    "topico": "Rede de urgência",
-    "enunciado": "Qual unidade atende urgências intermediárias 24 horas?",
+    "topico": "Regulação assistencial",
+    "enunciado": "Uma UPA recebe paciente com dor abdominal, rigidez involuntária e hipotensão. Após medidas iniciais, permanece com necessidade de avaliação cirúrgica indisponível na unidade. À luz da organização da RUE, assinale a alternativa correta.",
     "opcoes": [
-      "UPA 24h",
-      "UBS apenas",
-      "Centro cirúrgico",
-      "Farmácia"
+      "Manter observação até confirmação etiológica por tomografia na própria unidade.",
+      "Acionar regulação, manter estabilização e organizar transporte com suporte adequado.",
+      "Solicitar transferência somente após suspensão de todo suporte intravenoso.",
+      "Encaminhar para ambulatório cirúrgico após melhora transitória da pressão."
     ],
-    "correta": 0,
-    "explicacao": "A UPA integra a rede de urgência, com estabilização e encaminhamento quando necessários."
+    "correta": 1,
+    "explicacao": "A transferência regulada deve ocorrer em paralelo à estabilização, com continuidade do suporte e comunicação entre equipes.",
+    "dificuldade": "avancada",
+    "autoral": true,
+    "monitor": {
+      "fc": 126,
+      "pa": "82/48",
+      "spo2": 95
+    }
   },
   {
     "tema": "rede",
@@ -317,16 +324,18 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "avaliacao",
-    "topico": "Avaliação inicial e secundária",
-    "enunciado": "No XABCDE, a letra C corresponde a quê?",
+    "topico": "XABCDE",
+    "enunciado": "Após colisão, adulto apresenta hemorragia externa volumosa em membro inferior, fala espontaneamente e tem expansão torácica simétrica. Considerando o XABCDE, qual intervenção tem prioridade?",
     "opcoes": [
-      "Circulação e controle de sangramento",
-      "Coluna cervical apenas",
-      "Consciência",
-      "Cateterismo"
+      "Avaliar pupilas e calcular Glasgow.",
+      "Obter história AMPLA antes da intervenção.",
+      "Controlar imediatamente a hemorragia externa ameaçadora à vida.",
+      "Realizar exame secundário completo antes de controlar o sangramento."
     ],
-    "correta": 0,
-    "explicacao": "C inclui pulso, perfusão, pressão e busca de hemorragias."
+    "correta": 2,
+    "explicacao": "O X precede a avaliação de via aérea quando há hemorragia externa exsanguinante.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "avaliacao",
@@ -571,16 +580,18 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "suporte",
-    "topico": "suporte",
-    "enunciado": "Qual profundidade usual das compressões em adulto?",
+    "topico": "Qualidade da RCP",
+    "enunciado": "Durante RCP em adulto, a equipe registra 115 compressões/min, profundidade de 4 cm e apoio residual sobre o tórax entre compressões. Qual ajuste melhora a qualidade?",
     "opcoes": [
-      "Cerca de 5 a 6 cm",
-      "1 cm",
-      "2 cm",
-      "10 cm"
+      "Reduzir frequência para 80/min e manter profundidade.",
+      "Aumentar profundidade para 7 cm, mantendo apoio residual.",
+      "Manter profundidade e aumentar frequência para 140/min.",
+      "Manter frequência, atingir aproximadamente 5–6 cm e permitir retorno completo do tórax."
     ],
-    "correta": 0,
-    "explicacao": "Compressões devem atingir cerca de 5 cm evitando ultrapassar 6 cm."
+    "correta": 3,
+    "explicacao": "A frequência de 100–120/min está adequada; profundidade e retorno torácico precisam de correção.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "suporte",
@@ -835,16 +846,18 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "dva",
-    "topico": "dva",
-    "enunciado": "Qual medicamento é um inotrópico?",
+    "topico": "Drogas vasoativas",
+    "enunciado": "Paciente com choque séptico permanece hipotenso após reposição inicial individualizada. A noradrenalina é titulada e a PAM chega a 67 mmHg, porém persistem sinais de hipoperfusão e disfunção cardíaca documentada. Qual fármaco pode ser considerado pela equipe médica como suporte inotrópico adicional?",
     "opcoes": [
-      "Dobutamina",
-      "Vasopressina",
-      "Nitroglicerina",
-      "Noradrenalina"
+      "Dobutamina.",
+      "Vasopressina.",
+      "Fenilefrina.",
+      "Nitroglicerina."
     ],
     "correta": 0,
-    "explicacao": "A dobutamina aumenta a contratilidade cardíaca."
+    "explicacao": "A dobutamina pode ser considerada em disfunção cardíaca com hipoperfusão persistente apesar de volume e pressão adequados; requer monitorização.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "dva",
@@ -1111,18 +1124,17 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Balanço hídrico",
-    "enunciado": "Em UTI, qual a finalidade central do controle hídrico em paciente com dieta enteral, infusões e diurese variável?",
+    "enunciado": "Em seis horas, um paciente recebe 500 mL de cristaloide, 240 mL de dieta enteral e 120 mL de água. Elimina 410 mL de urina e 90 mL por dreno. Sem estimar perdas insensíveis, qual balanço registrado?",
     "opcoes": [
-      "Avaliar o equilíbrio entre ganhos e perdas e subsidiar avaliação clínica",
-      "Calcular automaticamente doses de todos os medicamentos",
-      "Determinar isoladamente indicação de transfusão",
-      "Medir absorção de nutrientes"
+      "−360 mL",
+      "+450 mL",
+      "+360 mL",
+      "+270 mL"
     ],
-    "correta": 0,
-    "explicacao": "O balanço quantifica fluxos de líquidos e auxilia a avaliação renal, cardíaca e volêmica. Não determina isoladamente transfusão, doses ou absorção.",
-    "source": "FUNDATEC • 2026 • Q4469888",
-    "link": "https://questoes.grancursosonline.com.br/questoes-de-concursos/enfermagem-balanco-hidrico-428187",
-    "adaptada": true
+    "correta": 2,
+    "explicacao": "Entradas: 860 mL. Saídas mensuradas: 500 mL. Saldo: +360 mL.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "balanco",
@@ -1388,16 +1400,18 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "dreno",
-    "topico": "dreno",
-    "enunciado": "O que pode indicar borbulhamento contínuo inesperado no selo d’água?",
+    "topico": "Drenagem pleural",
+    "enunciado": "Paciente com dreno por pneumotórax apresenta borbulhamento contínuo na câmara de selo d’água, anteriormente intermitente. Está estável. Qual avaliação é mais apropriada?",
     "opcoes": [
-      "Possível fuga de ar",
-      "Normalidade obrigatória",
-      "Hiperglicemia",
-      "Fratura de membro"
+      "Aumentar automaticamente a sucção até cessar as bolhas.",
+      "Avaliar paciente, conexões e sistema quanto a fuga aérea, comunicando alterações.",
+      "Interpretar o achado como prova de resolução do pneumotórax.",
+      "Retirar o dreno com base apenas no borbulhamento."
     ],
-    "correta": 0,
-    "explicacao": "Uma fuga de ar deve ser avaliada conforme o sistema e protocolo."
+    "correta": 1,
+    "explicacao": "Borbulhamento contínuo no selo pode indicar fuga aérea do paciente ou do sistema. A avaliação deve distinguir a câmara de selo da câmara de controle de sucção.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "dreno",
@@ -1653,15 +1667,22 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Trauma torácico",
-    "enunciado": "Qual mecanismo ocorre no hemotórax?",
+    "enunciado": "Após trauma contuso, paciente apresenta hipotensão, redução unilateral do murmúrio vesicular e macicez à percussão do hemitórax afetado. Qual hipótese é mais compatível?",
     "opcoes": [
-      "Acúmulo de sangue na cavidade pleural",
-      "Ar no mediastino apenas",
-      "Sangue no trato urinário",
-      "Secreção no ouvido"
+      "Pneumotórax simples.",
+      "Contusão pulmonar isolada.",
+      "Tamponamento cardíaco.",
+      "Hemotórax volumoso."
     ],
-    "correta": 0,
-    "explicacao": "Hemotórax é sangue no espaço pleural."
+    "correta": 3,
+    "explicacao": "A macicez sugere líquido pleural; a instabilidade após trauma torna hemotórax volumoso uma hipótese prioritária.",
+    "dificuldade": "avancada",
+    "autoral": true,
+    "monitor": {
+      "fc": 132,
+      "pa": "78/46",
+      "spo2": 88
+    }
   },
   {
     "tema": "torax",
@@ -1922,16 +1943,18 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "abdomen",
-    "topico": "Trauma abdominal e craniano",
-    "enunciado": "Qual conduta inicial é adequada diante de suspeita de sangramento abdominal grave?",
+    "topico": "Trauma abdominal",
+    "enunciado": "Vítima de colisão apresenta hipotensão persistente, abdome distendido e FAST positivo para líquido livre. Qual estratégia é mais adequada?",
     "opcoes": [
-      "Acionar equipe e priorizar estabilização",
-      "Oferecer grande volume oral",
-      "Massagear o abdome",
-      "Aguardar melhora espontânea"
+      "Priorizar ressuscitação e avaliação cirúrgica urgente para controle hemorrágico.",
+      "Transportar para tomografia antes de acionar equipe cirúrgica.",
+      "Aguardar queda da hemoglobina para reconhecer hemorragia.",
+      "Realizar observação seriada como única medida inicial."
     ],
     "correta": 0,
-    "explicacao": "Prioriza-se ABCDE, acesso vascular e investigação conforme protocolo."
+    "explicacao": "Instabilidade com líquido livre após trauma sugere hemorragia intra-abdominal; controle hemorrágico não deve ser atrasado por exames dispensáveis.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "abdomen",
@@ -2186,16 +2209,23 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "tce",
-    "topico": "Trauma abdominal e craniano",
-    "enunciado": "Qual é uma prioridade no TCE com alteração de consciência?",
+    "topico": "Traumatismo cranioencefálico",
+    "enunciado": "Paciente com TCE apresenta Glasgow 7, SpO₂ 86% e pressão sistólica de 82 mmHg. Analise: I. Hipoxemia pode agravar lesão secundária. II. Hipotensão pode comprometer perfusão cerebral. III. Hiperventilação profilática intensa deve ser mantida rotineiramente. Assinale as corretas.",
     "opcoes": [
-      "Garantir oxigenação e evitar hipotensão",
-      "Forçar ingestão oral",
-      "Permitir deambulação imediata",
-      "Ignorar pupilas"
+      "I e III.",
+      "II e III.",
+      "I e II.",
+      "I, II e III."
     ],
-    "correta": 0,
-    "explicacao": "Hipóxia e hipotensão agravam a lesão cerebral secundária."
+    "correta": 2,
+    "explicacao": "Hipoxemia e hipotensão agravam lesão cerebral secundária. Hiperventilação intensa profilática não é rotina.",
+    "dificuldade": "avancada",
+    "autoral": true,
+    "monitor": {
+      "fc": 112,
+      "pa": "82/50",
+      "spo2": 86
+    }
   },
   {
     "tema": "tce",
@@ -2455,15 +2485,17 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Trauma musculoesquelético",
-    "enunciado": "Qual conduta inicial diante de fratura suspeita é indicada?",
+    "enunciado": "Após imobilização de fratura de tíbia, paciente apresenta dor progressiva desproporcional, parestesia e dor à mobilização passiva dos dedos. Pulso distal palpável. Qual conduta de enfermagem é prioritária?",
     "opcoes": [
-      "Imobilizar e reavaliar perfusão distal",
-      "Forçar alinhamento repetidamente",
-      "Massagear vigorosamente",
-      "Orientar corrida"
+      "Registrar perfusão preservada e manter avaliação no horário habitual.",
+      "Comunicar imediatamente suspeita de síndrome compartimental e reavaliar estado neurovascular.",
+      "Elevar o membro muito acima do coração e aguardar resposta.",
+      "Reforçar compressão externa para reduzir edema."
     ],
-    "correta": 0,
-    "explicacao": "Imobilização protege tecidos e reduz lesões adicionais."
+    "correta": 1,
+    "explicacao": "Pulso palpável não exclui síndrome compartimental. O quadro exige avaliação urgente para evitar isquemia e dano permanente.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "musculo",
