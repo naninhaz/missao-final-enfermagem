@@ -21,3 +21,7 @@ Aplique esse comando somente depois de comparar as regras atuais com o arquivo. 
 A atualização das regras acrescenta o caminho vazio `social/status/v2` para indicar que a edição de @ e as discussões por tema estão habilitadas. O nome de usuário é reservado no banco de modo atômico. Tópicos e respostas são visíveis para contas autenticadas. Mensagens privadas continuam restritas aos participantes da amizade.
 
 Os avisos de mensagem e pedido aparecem enquanto a plataforma está aberta. O navegador guarda o ponto até onde o usuário leu as conversas.
+
+## Fotos em Amigos e Discussões
+
+O perfil oferece a opção **Mostrar minha foto em Amigos e Discussões** quando as regras com `social/status/v3` estão publicadas. A foto original fica no perfil privado. Só quando a pessoa ativa a opção, a plataforma grava uma miniatura JPEG no perfil social, visível para contas autenticadas. Desmarcar a opção remove a miniatura. Uma nova foto atualiza a miniatura se o compartilhamento continuar ativo.

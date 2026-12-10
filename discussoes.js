@@ -1,3 +1,4 @@
+import { paintSocialAvatar, socialAvatar } from './avatar-social.js?v=1';
 import { get, limitToLast, onValue, push, query, ref, serverTimestamp, set, update } from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-database.js';
 
 const HANDLE = /^[a-z0-9_]{3,20}$/;
@@ -53,7 +54,7 @@ export function createDiscussions({ db, auth, updateAuthName, ui, themes }) {
       cached.stop = onValue(path('profiles/' + id), snapshot => {
         if (profiles.get(id) !== cached) return;
         const value = snapshot.val() || {};
-        Object.assign(cached, { name: value.name || 'Estudante', handle: value.handle || '' });
+        Object.assign(cached, { name: value.name || 'Estudante', handle: value.handle || '', avatar: value.avatar });
         for (const label of posts.querySelectorAll('[data-author]')) fillAuthor(label);
         for (const label of detail.querySelectorAll('[data-author]')) fillAuthor(label);
       }, () => {});
@@ -73,13 +74,17 @@ export function createDiscussions({ db, auth, updateAuthName, ui, themes }) {
 
   function fillAuthor(node) {
     const identity = profiles.get(node.dataset.author);
-    node.textContent = identity?.handle ? identity.name + ' · @' + identity.handle : identity?.name || 'Estudante';
+    node.querySelector('[data-author-label]').textContent = identity?.handle ? identity.name + ' · @' + identity.handle : identity?.name || 'Estudante';
+    paintSocialAvatar(node.querySelector('.social-avatar'), identity?.name, identity?.avatar);
   }
 
   function attribution(post) {
     const wrapper = element('div', 'discussion-meta');
-    const person = element('span', '');
+    const person = element('span', 'discussion-author');
     person.dataset.author = post.from;
+    const authorLabel = element('span', '');
+    authorLabel.dataset.authorLabel = '';
+    person.append(socialAvatar(''), authorLabel);
     fillAuthor(person);
     const time = element('time', '', date.format(post.at));
     time.dateTime = new Date(post.at).toISOString();

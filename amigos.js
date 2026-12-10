@@ -1,3 +1,4 @@
+import { paintSocialAvatar, socialAvatar } from './avatar-social.js?v=1';
 import {
   get, limitToLast, onDisconnect, onValue, orderByChild, equalTo, push,
   query, ref, remove, runTransaction, serverTimestamp, set, update
@@ -105,7 +106,9 @@ export function createFriends({ db, root, notices }) {
       current.peers.set(uid, peer);
       peer.profileStop = onValue(path('profiles/' + uid), snap => {
         if (session !== current || !current.peers.has(uid)) return;
-        peer.name = snap.val()?.name || '';
+        const profile = snap.val() || {};
+        peer.name = profile.name || '';
+        peer.avatar = profile.avatar;
         render(current);
       }, () => {});
     }
@@ -173,7 +176,9 @@ export function createFriends({ db, root, notices }) {
       identity.append(node('span', 'muted', 'Aguardando resposta'));
       write('Cancelar', 'friends-button secondary', () => changeRequest(current, uid, 'remove'));
     }
-    item.append(identity, buttons);
+    const personCard = node('div', 'friends-person-identity');
+    personCard.append(socialAvatar(labelFor(current, uid), current.peers.get(uid)?.avatar), identity);
+    item.append(personCard, buttons);
     return item;
   }
 
@@ -201,7 +206,11 @@ export function createFriends({ db, root, notices }) {
       }
     }
     if (current.active) {
-      ui('friends-chat-name').textContent = labelFor(current, current.active);
+      const name = labelFor(current, current.active);
+      const avatar = current.peers.get(current.active)?.avatar;
+      ui('friends-chat-name').textContent = name;
+      paintSocialAvatar(ui('friends-chat-avatar'), name, avatar);
+      for (const slot of feed.querySelectorAll('.social-avatar')) paintSocialAvatar(slot, name, avatar);
       ui('friends-chat-presence').dataset.friendsPresence = current.active;
     }
     updatePresence(current);
@@ -223,14 +232,17 @@ export function createFriends({ db, root, notices }) {
     }
   }
 
-  function messageElement(message, mine) {
-    const item = node('li', 'friends-bubble' + (mine ? ' friends-bubble-mine' : ''));
+  function messageElement(current, message, mine) {
+    const row = node('li', 'friends-message-row' + (mine ? ' friends-message-row-mine' : ''));
+    const item = node('div', 'friends-bubble' + (mine ? ' friends-bubble-mine' : ''));
     const date = new Date(message.sentAt);
     const time = node('time', '', clock.format(date));
     time.dateTime = date.toISOString();
     time.title = day.format(date) + ' às ' + clock.format(date);
     item.append(node('p', '', message.text), time);
-    return item;
+    if (!mine) row.append(socialAvatar(labelFor(current, message.from), current.peers.get(message.from)?.avatar));
+    row.append(item);
+    return row;
   }
 
   function displayMessages(current, snapshot) {
@@ -247,7 +259,7 @@ export function createFriends({ db, root, notices }) {
       if (typeof message.text !== 'string' || !Number.isFinite(message.sentAt)) return;
       const mine = message.from === current.uid;
       const existing = current.messages.get(child.key);
-      const bubble = existing || messageElement(message, mine);
+      const bubble = existing || messageElement(current, message, mine);
       const dateLabel = day.format(message.sentAt);
       if (dateLabel !== previousDay) {
         const marker = markers.get(dateLabel) || node('li', 'friends-day', dateLabel);

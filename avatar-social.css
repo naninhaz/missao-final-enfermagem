@@ -1,0 +1,48 @@
+.social-avatar {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  overflow: hidden;
+  border: 1px solid #e2d5ee;
+  border-radius: 50%;
+  color: #554175;
+  background: #eee4fa;
+  font-size: .8rem;
+  font-weight: 750;
+}
+
+.social-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.friends-person-identity,
+.friends-chat-identity,
+.discussion-author {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.friends-person-identity { flex: 1; }
+.friends-chat-identity h3 { overflow-wrap: anywhere; }
+.discussion-author .social-avatar { width: 30px; height: 30px; }
+
+.friends-message-row {
+  display: flex;
+  align-items: flex-start;
+  align-self: flex-start;
+  gap: 6px;
+  max-width: 94%;
+}
+
+.friends-message-row .social-avatar { width: 26px; height: 26px; margin-top: 3px; font-size: .68rem; }
+.friends-message-row .friends-bubble { min-width: 0; max-width: 100%; }
+.friends-message-row-mine { align-self: flex-end; }
+#social-photo-settings label { display: flex; gap: 8px; align-items: center; font-weight: 700; }
+#social-photo-settings input { accent-color: #685395; width: 20px; height: 20px; flex: 0 0 auto; }
