@@ -100,12 +100,15 @@
         "$uid": {
           ".read": "auth != null",
           ".write": "auth != null && auth.uid === $uid && newData.exists()",
-          ".validate": "$uid.matches(/^[A-Za-z0-9_-]{1,128}$/) && newData.hasChildren(['name'])",
+          ".validate": "$uid.matches(/^[A-Za-z0-9_-]{1,128}$/) && newData.hasChildren(['name']) && (!data.child('handle').exists() || data.child('handle').val() === newData.child('handle').val() || !newData.parent().parent().child('handles').child(data.child('handle').val()).exists())",
           "name": {
             ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 40"
           },
           "$other": {
             ".validate": false
+          },
+          "handle": {
+            ".validate": "newData.isString() && newData.val().matches(/^[a-z0-9_]{3,20}$/) && newData.parent().parent().parent().child('handles').child(newData.val()).val() === $uid"
           }
         }
       },
@@ -172,6 +175,63 @@
       "status": {
         "v1": {
           ".read": true
+        },
+        "v2": {
+          ".read": true
+        }
+      },
+      "handles": {
+        "$handle": {
+          ".read": "auth != null",
+          ".write": "auth != null && ((!data.exists() && newData.val() === auth.uid && newData.parent().parent().child('profiles').child(auth.uid).child('handle').val() === $handle) || (data.val() === auth.uid && !newData.exists() && newData.parent().parent().child('profiles').child(auth.uid).child('handle').val() !== $handle))",
+          ".validate": "$handle.matches(/^[a-z0-9_]{3,20}$/) && newData.isString()"
+        }
+      },
+      "discussions": {
+        "$topic": {
+          ".read": "auth != null && $topic.matches(/^(geral|rede|avaliacao|suporte|dva|balanco|dreno|torax|abdomen|tce|musculo)$/) && query.limitToLast != null && query.limitToLast <= 30",
+          "$thread": {
+            ".write": "auth != null && !data.exists() && newData.exists() && newData.child('from').val() === auth.uid && root.child('social/profiles').child(auth.uid).child('handle').isString() && root.child('social/handles').child(root.child('social/profiles').child(auth.uid).child('handle').val()).val() === auth.uid && $topic.matches(/^(geral|rede|avaliacao|suporte|dva|balanco|dreno|torax|abdomen|tce|musculo)$/)",
+            ".validate": "$thread.matches(/^[A-Za-z0-9_-]{20}$/) && newData.hasChildren(['from', 'body', 'at', 'title'])",
+            "from": {
+              ".validate": "newData.isString() && newData.val() === auth.uid"
+            },
+            "body": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 2000"
+            },
+            "at": {
+              ".validate": "newData.isNumber() && newData.val() === now"
+            },
+            "title": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 100"
+            },
+            "$other": {
+              ".validate": false
+            }
+          }
+        }
+      },
+      "discussionReplies": {
+        "$topic": {
+          "$thread": {
+            ".read": "auth != null && $topic.matches(/^(geral|rede|avaliacao|suporte|dva|balanco|dreno|torax|abdomen|tce|musculo)$/) && query.limitToLast != null && query.limitToLast <= 100",
+            "$reply": {
+              ".write": "auth != null && !data.exists() && newData.exists() && newData.child('from').val() === auth.uid && root.child('social/profiles').child(auth.uid).child('handle').isString() && root.child('social/handles').child(root.child('social/profiles').child(auth.uid).child('handle').val()).val() === auth.uid && $topic.matches(/^(geral|rede|avaliacao|suporte|dva|balanco|dreno|torax|abdomen|tce|musculo)$/) && root.child('social/discussions').child($topic).child($thread).exists()",
+              ".validate": "$reply.matches(/^[A-Za-z0-9_-]{20}$/) && newData.hasChildren(['from', 'body', 'at'])",
+              "from": {
+                ".validate": "newData.isString() && newData.val() === auth.uid"
+              },
+              "body": {
+                ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 2000"
+              },
+              "at": {
+                ".validate": "newData.isNumber() && newData.val() === now"
+              },
+              "$other": {
+                ".validate": false
+              }
+            }
+          }
         }
       }
     }
