@@ -66,28 +66,32 @@ window.BANCO_QUESTOES = [
   {
     "tema": "rede",
     "topico": "Rede de urgência",
-    "enunciado": "Paciente com risco iminente de morte deve ser atendido como?",
+    "enunciado": "Na sala de espera, quatro pacientes aguardam avaliação. Qual deve receber atendimento imediato?",
     "opcoes": [
-      "Imediatamente",
-      "Após os pacientes agendados",
-      "Somente após cadastro completo",
-      "Por ordem de chegada"
+      "Adulto com dor lombar intensa, sinais vitais estáveis e sem déficit motor.",
+      "Idoso com dispneia, confusão recente e saturação de 82%.",
+      "Adulto com febre há dois dias, orientado e com perfusão preservada.",
+      "Paciente com fratura fechada de punho e perfusão distal preservada."
     ],
-    "correta": 0,
-    "explicacao": "A gravidade, não a ordem de chegada, determina a prioridade."
+    "correta": 1,
+    "explicacao": "Hipoxemia grave associada à alteração de consciência indica ameaça imediata à vida.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "rede",
     "topico": "Rede de urgência",
-    "enunciado": "Qual serviço oferece cuidado intensivo contínuo a pacientes críticos?",
+    "enunciado": "Após cirurgia abdominal, paciente necessita de ventilação invasiva e noradrenalina titulada continuamente. Qual destino assistencial é mais adequado após estabilização inicial?",
     "opcoes": [
-      "UTI",
-      "UBS",
-      "Centro de vacinação",
-      "Consultório ambulatorial"
+      "Enfermaria cirúrgica com avaliação a cada quatro horas.",
+      "Unidade de recuperação pós-anestésica como destino definitivo.",
+      "UTI com monitorização contínua e suporte de órgãos.",
+      "Unidade de cuidados intermediários sem capacidade de ventilação invasiva."
     ],
-    "correta": 0,
-    "explicacao": "A UTI dispõe de monitorização e equipe especializadas para pacientes críticos."
+    "correta": 2,
+    "explicacao": "A necessidade simultânea de suporte ventilatório e hemodinâmico exige unidade capaz de oferecer cuidados intensivos.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "rede",
@@ -340,28 +344,32 @@ window.BANCO_QUESTOES = [
   {
     "tema": "avaliacao",
     "topico": "Avaliação inicial e secundária",
-    "enunciado": "No XABCDE, a letra D corresponde a quê?",
+    "enunciado": "Após controle de hemorragia e avaliação respiratória e circulatória, vítima de trauma abre os olhos à dor, emite sons incompreensíveis e retira o membro ao estímulo doloroso. Na etapa D, qual registro é correto?",
     "opcoes": [
-      "Avaliação neurológica breve",
-      "Dreno de tórax",
-      "Dieta",
-      "Diálise"
+      "E2 V2 M4 = 8, com avaliação pupilar e glicemia.",
+      "E2 V3 M4 = 9, com avaliação pupilar.",
+      "E3 V2 M5 = 10, com avaliação glicêmica.",
+      "E2 V2 M5 = 9, com avaliação pupilar."
     ],
     "correta": 0,
-    "explicacao": "D inclui nível de consciência, pupilas e déficit neurológico."
+    "explicacao": "Abertura à dor = 2; sons incompreensíveis = 2; retirada = 4. Total 8. A etapa D inclui avaliação neurológica breve.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "avaliacao",
     "topico": "Avaliação inicial e secundária",
-    "enunciado": "No XABCDE, a letra E corresponde a quê?",
+    "enunciado": "Paciente politraumatizado apresenta temperatura de 35 °C após exposição para exame. Analise: I. Inspecionar regiões ainda não avaliadas. II. Cobrir regiões já examinadas e reduzir perda térmica. III. Manter exposição integral até terminar todos os exames complementares. Estão corretas:",
     "opcoes": [
-      "Exposição e prevenção de hipotermia",
-      "Eletrocardiograma obrigatório",
-      "Exame de urina",
-      "Elevação da cabeceira"
+      "II e III.",
+      "I e III.",
+      "I, II e III.",
+      "I e II."
     ],
-    "correta": 0,
-    "explicacao": "Expor para procurar lesões e evitar perda de calor."
+    "correta": 3,
+    "explicacao": "A exposição deve permitir identificação de lesões sem prolongar desnecessariamente a perda de calor; hipotermia agrava coagulopatia.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "avaliacao",
@@ -609,28 +617,32 @@ window.BANCO_QUESTOES = [
   {
     "tema": "suporte",
     "topico": "suporte",
-    "enunciado": "Qual cuidado melhora a qualidade da RCP?",
+    "enunciado": "Durante RCP, dispositivo de feedback mostra 110 compressões/min, profundidade de 5,5 cm e retorno incompleto em 40% das compressões. Qual correção é indicada?",
     "opcoes": [
-      "Permitir retorno completo do tórax",
-      "Apoiar peso continuamente",
-      "Interromper a cada compressão",
-      "Comprimir sobre o abdome"
+      "Aumentar frequência para 130/min.",
+      "Reduzir profundidade para 4 cm.",
+      "Eliminar apoio residual entre compressões, mantendo frequência e profundidade.",
+      "Reduzir frequência para 85/min."
     ],
-    "correta": 0,
-    "explicacao": "O retorno torácico favorece enchimento cardíaco."
+    "correta": 2,
+    "explicacao": "Frequência e profundidade estão adequadas para adulto; o retorno completo favorece enchimento cardíaco.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "suporte",
     "topico": "suporte",
-    "enunciado": "Qual ritmo é chocável na parada cardíaca?",
+    "enunciado": "Adulto inconsciente, sem pulso, apresenta atividade elétrica caótica, irregular, sem complexos QRS identificáveis. Qual interpretação orienta o atendimento?",
     "opcoes": [
-      "Fibrilação ventricular",
-      "Assistolia",
-      "Atividade elétrica sem pulso",
-      "Ritmo sinusal com pulso"
+      "Fibrilação ventricular: desfibrilação e RCP conforme algoritmo.",
+      "Atividade elétrica sem pulso: adrenalina sem indicação de choque.",
+      "Taquicardia ventricular com pulso: cardioversão sincronizada.",
+      "Assistolia: desfibrilação imediata."
     ],
     "correta": 0,
-    "explicacao": "FV e TV sem pulso são ritmos chocáveis."
+    "explicacao": "A fibrilação ventricular é ritmo chocável; assistolia e AESP não são.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "suporte",
@@ -875,28 +887,32 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "dva",
-    "enunciado": "Qual fármaco atua em receptores V1 promovendo vasoconstrição?",
+    "enunciado": "No choque séptico, a equipe considera associar um vasopressor não adrenérgico à noradrenalina. Qual associação fármaco–mecanismo está correta?",
     "opcoes": [
-      "Vasopressina",
-      "Milrinona",
-      "Dobutamina",
-      "Nitroglicerina"
+      "Dobutamina — agonismo V1 vascular.",
+      "Vasopressina — ativação de receptores V1a e vasoconstrição.",
+      "Milrinona — agonismo alfa-1 direto.",
+      "Nitroprussiato — ativação de receptores V1a."
     ],
-    "correta": 0,
-    "explicacao": "A vasopressina promove vasoconstrição por receptores V1."
+    "correta": 1,
+    "explicacao": "A vasopressina promove vasoconstrição por receptores V1a, por mecanismo distinto dos agonistas adrenérgicos.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "dva",
     "topico": "dva",
-    "enunciado": "Qual fármaco é usado na parada cardiorrespiratória conforme protocolo?",
+    "enunciado": "Durante PCR adulta em assistolia, acesso venoso está disponível. Qual prescrição é compatível com o algoritmo de suporte avançado?",
     "opcoes": [
-      "Adrenalina",
-      "Nitroprussiato",
-      "Milrinona",
-      "Nitroglicerina"
+      "Amiodarona 300 mg como primeira droga para assistolia.",
+      "Atropina 1 mg a cada 3–5 minutos como rotina.",
+      "Adrenalina 1 mg IV/IO somente após três choques.",
+      "Adrenalina 1 mg IV/IO o quanto antes, repetida a cada 3–5 minutos."
     ],
-    "correta": 0,
-    "explicacao": "A adrenalina integra os protocolos de suporte avançado."
+    "correta": 3,
+    "explicacao": "Na assistolia, adrenalina deve ser administrada precocemente durante RCP, sem indicação de desfibrilação para esse ritmo.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "dva",
@@ -1155,34 +1171,32 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Balanço hídrico",
-    "enunciado": "Em 12 horas, entradas IV, dieta e água pela sonda somam 900, 600 e 200 mL. Urina, dreno e vômito somam 1100, 250 e 150 mL. Qual o saldo?",
+    "enunciado": "Em 12 horas foram administrados 900 mL IV, 600 mL de dieta e 200 mL de água. Registraram-se 1100 mL de urina, 250 mL de dreno e 150 mL de vômito. A meta prescrita era saldo de −300 mL. Qual resultado e diferença em relação à meta?",
     "opcoes": [
-      "+200 mL",
-      "−200 mL",
-      "+300 mL",
-      "−300 mL"
+      "+200 mL; 500 mL acima da meta.",
+      "+200 mL; 100 mL acima da meta.",
+      "−200 mL; 100 mL acima da meta.",
+      "−200 mL; 500 mL abaixo da meta."
     ],
     "correta": 0,
-    "explicacao": "1700 − 1500 = +200 mL. Todos os volumes mensuráveis devem ser incluídos.",
-    "source": "IDESG • Água Doce do Norte • 2026 • Q4799175",
-    "link": "https://questoes.grancursosonline.com.br/questoes-de-concursos/enfermagem-balanco-hidrico-428187",
-    "adaptada": true
+    "explicacao": "Entradas 1700, saídas 1500: saldo +200 mL. Diferença para −300 = +500 mL.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "balanco",
     "topico": "Balanço hídrico",
-    "enunciado": "Qual interpretação do balanço hídrico é correta?",
+    "enunciado": "Paciente em UTI apresenta saldo registrado de −800 mL, edema periférico persistente e pressão arterial em queda. Qual interpretação é adequada?",
     "opcoes": [
-      "Saldo negativo significa eliminação superior à administração",
-      "Somente líquidos IV entram no cálculo",
-      "Restrição hídrica dispensa controle",
-      "Saldo positivo significa perdas superiores aos ganhos"
+      "O saldo comprova resolução da sobrecarga hídrica.",
+      "O edema exclui depleção intravascular.",
+      "O saldo indica saídas registradas superiores às entradas, mas não define isoladamente volemia.",
+      "A pressão em queda confirma erro aritmético no balanço."
     ],
-    "correta": 0,
-    "explicacao": "O saldo é a diferença entre ganhos e perdas. Restrição hídrica pode exigir controle rigoroso; entradas orais e enterais também contam.",
-    "source": "UFSM • 2020 • questão 34",
-    "link": "https://www.ufsm.br/app/uploads/sites/341/2021/05/TEC_ENFERMAGEM.pdf",
-    "adaptada": true
+    "correta": 2,
+    "explicacao": "Balanço mensurado não equivale diretamente a volume intravascular; edema e hipoperfusão podem coexistir.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "balanco",
@@ -1429,28 +1443,32 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dreno",
     "topico": "Transporte",
-    "enunciado": "Paciente com dreno em selo d’água. Assinale a conduta ou interpretação correta.",
+    "enunciado": "Durante transporte de paciente com drenagem pleural em selo d’água, qual organização do sistema é adequada?",
     "opcoes": [
-      "Manter coletor abaixo do tórax e vertical",
-      "Inverter coletor",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "Coletor sobre a maca à altura do tórax, com extensão dobrada.",
+      "Coletor vertical abaixo do tórax, tubulação sem dobras e sistema fechado.",
+      "Coletor abaixo do tórax com pinçamento sistemático durante transporte.",
+      "Coletor vertical acima do tórax para facilitar inspeção."
     ],
-    "correta": 0,
-    "explicacao": "Manter coletor abaixo do tórax e vertical. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "correta": 1,
+    "explicacao": "A posição inferior e vertical reduz refluxo; pinçamento rotineiro pode impedir saída de ar.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "dreno",
     "topico": "Ordenha",
-    "enunciado": "Tubo de drenagem sem indicação de manipulação. Assinale a conduta ou interpretação correta.",
+    "enunciado": "Dreno pleural apresenta redução do débito, sem piora clínica. Um profissional sugere ordenha vigorosa a cada hora. Qual avaliação é adequada?",
     "opcoes": [
-      "Evitar ordenha rotineira",
-      "Ordenhar a cada minuto",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "Ordenhar vigorosamente sempre que o débito diminuir.",
+      "Aumentar sucção antes de verificar a tubulação.",
+      "Pinçar o dreno e aspirar manualmente como rotina.",
+      "Verificar dobras, conexões e condição clínica; evitar ordenha rotineira sem indicação específica."
     ],
-    "correta": 0,
-    "explicacao": "Evitar ordenha rotineira. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "correta": 3,
+    "explicacao": "Manipulação vigorosa pode gerar pressões negativas excessivas. Avaliação clínica e do sistema precede intervenções específicas.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "dreno",
@@ -1700,28 +1718,37 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Trauma torácico",
-    "enunciado": "O que caracteriza tórax instável?",
+    "enunciado": "Após trauma contuso, observa-se segmento torácico que se desloca para dentro na inspiração espontânea e para fora na expiração. Qual interpretação é mais compatível?",
     "opcoes": [
-      "Segmento de parede torácica com movimento paradoxal",
-      "Cianose isolada sem trauma",
-      "Hipertensão arterial crônica",
-      "Ferida superficial isolada"
+      "Tórax instável, com possibilidade de contusão pulmonar associada.",
+      "Pneumotórax hipertensivo confirmado pelo movimento paradoxal.",
+      "Tamponamento cardíaco com movimento paradoxal localizado.",
+      "Hemotórax isolado confirmado pela inspeção."
     ],
     "correta": 0,
-    "explicacao": "Fraturas em segmentos contíguos podem causar movimento paradoxal."
+    "explicacao": "O movimento paradoxal sugere instabilidade da parede torácica; contusão pulmonar associada pode comprometer oxigenação.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "torax",
     "topico": "Trauma torácico",
-    "enunciado": "Na avaliação respiratória do trauma, a ausculta ajuda a identificar?",
+    "enunciado": "Vítima de trauma apresenta redução unilateral dos sons respiratórios, hipertimpanismo e deterioração hemodinâmica. Qual hipótese deve ser priorizada?",
     "opcoes": [
-      "Redução unilateral dos sons respiratórios",
-      "Glicemia sanguínea",
-      "Temperatura central",
-      "Hemoglobina exata"
+      "Hemotórax volumoso.",
+      "Contusão pulmonar sem lesão pleural.",
+      "Pneumotórax hipertensivo.",
+      "Tamponamento cardíaco isolado."
     ],
-    "correta": 0,
-    "explicacao": "Assimetria da ausculta pode indicar lesão intratorácica."
+    "correta": 2,
+    "explicacao": "Hipertimpanismo, assimetria ventilatória e choque após trauma sugerem pneumotórax hipertensivo, que exige intervenção emergencial.",
+    "dificuldade": "avancada",
+    "autoral": true,
+    "monitor": {
+      "fc": 138,
+      "pa": "76/42",
+      "spo2": 83
+    }
   },
   {
     "tema": "torax",
@@ -1972,28 +1999,32 @@ window.BANCO_QUESTOES = [
   {
     "tema": "abdomen",
     "topico": "Trauma abdominal e craniano",
-    "enunciado": "Qual é uma característica de trauma abdominal penetrante?",
+    "enunciado": "Paciente com ferimento penetrante abdominal apresenta pequena lesão cutânea e sinais vitais inicialmente normais. Qual interpretação é correta?",
     "opcoes": [
-      "Ferida com possível violação de cavidades e órgãos",
-      "Ausência garantida de lesão interna",
-      "Apenas contusão superficial",
-      "Sempre sem sangramento"
+      "A extensão cutânea permite estimar com segurança a profundidade.",
+      "A estabilidade inicial não exclui lesão visceral ou vascular; é necessária avaliação conforme trajetória e evolução.",
+      "A ausência de evisceração exclui violação peritoneal.",
+      "A ausência de dor intensa permite descartar lesão de víscera oca."
     ],
-    "correta": 0,
-    "explicacao": "Feridas penetrantes exigem avaliação da profundidade e órgãos envolvidos."
+    "correta": 1,
+    "explicacao": "Lesões externas pequenas podem ocultar dano profundo; estabilidade inicial não elimina necessidade de investigação.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "abdomen",
     "topico": "Evisceração",
-    "enunciado": "Vísceras expostas após trauma. Assinale a conduta ou interpretação correta.",
+    "enunciado": "Após trauma abdominal, paciente apresenta alças intestinais exteriorizadas. Analise: I. Proteger com cobertura estéril umedecida com solução salina. II. Evitar reintrodução das vísceras. III. Aplicar compressão direta sobre as alças para conter a evisceração. Estão corretas:",
     "opcoes": [
-      "Proteger com cobertura estéril umedecida conforme protocolo",
-      "Reintroduzir vísceras",
-      "Desconsiderar o achado e encerrar avaliação",
-      "Adiar a avaliação sem justificativa clínica"
+      "I e III.",
+      "II e III.",
+      "I, II e III.",
+      "I e II."
     ],
-    "correta": 0,
-    "explicacao": "Proteger com cobertura estéril umedecida conforme protocolo. A avaliação deve considerar o cenário clínico e os protocolos aplicáveis."
+    "correta": 3,
+    "explicacao": "Proteção úmida estéril reduz ressecamento e contaminação; não se deve reintroduzir ou comprimir as vísceras.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "abdomen",
@@ -2243,28 +2274,32 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "Trauma abdominal e craniano",
-    "enunciado": "O que representa uma concussão cerebral?",
+    "enunciado": "Após impacto craniano, atleta apresenta confusão transitória e amnésia, sem perda de consciência. Tomografia sem lesão aguda. Qual interpretação é adequada?",
     "opcoes": [
-      "Alteração transitória da função cerebral após trauma",
-      "Fratura obrigatória de crânio",
-      "Sangramento abdominal",
-      "Lesão exclusiva de medula"
+      "Concussão é possível mesmo sem perda de consciência e com tomografia normal.",
+      "Concussão exige perda de consciência documentada.",
+      "Tomografia normal exclui alteração funcional traumática.",
+      "Amnésia isolada confirma hematoma epidural."
     ],
     "correta": 0,
-    "explicacao": "Concussão pode ocorrer sem alteração estrutural visível."
+    "explicacao": "Concussão é alteração funcional após trauma e pode ocorrer sem perda de consciência ou alteração estrutural na tomografia.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "tce",
     "topico": "Trauma abdominal e craniano",
-    "enunciado": "Por que monitorar glicemia em alteração de consciência?",
+    "enunciado": "Paciente com alteração súbita da consciência após queda apresenta glicemia capilar de 42 mg/dL. Qual interpretação orienta a avaliação?",
     "opcoes": [
-      "Hipoglicemia pode imitar ou agravar déficit neurológico",
-      "Define sozinha a causa do trauma",
-      "Substitui avaliação respiratória",
-      "Descarta hemorragia intracraniana"
+      "O achado exclui lesão intracraniana concomitante.",
+      "A glicemia só deve ser corrigida após tomografia.",
+      "Hipoglicemia pode causar déficit neurológico e requer correção conforme protocolo, sem abandonar investigação do trauma.",
+      "O valor é esperado em TCE e não requer intervenção."
     ],
-    "correta": 0,
-    "explicacao": "Causas metabólicas podem coexistir com lesão traumática."
+    "correta": 2,
+    "explicacao": "Hipoglicemia é causa reversível de alteração neurológica; sua presença não exclui trauma intracraniano.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "tce",
@@ -2513,28 +2548,37 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Trauma musculoesquelético",
-    "enunciado": "Qual é um risco importante da fratura de pelve instável?",
+    "enunciado": "Após atropelamento, paciente apresenta suspeita de fratura pélvica instável, taquicardia e hipotensão, sem hemorragia externa evidente. Qual hipótese orienta a prioridade?",
     "opcoes": [
-      "Hemorragia significativa",
-      "Somente prurido",
-      "Hiperglicemia obrigatória",
-      "Rinite aguda"
+      "Choque neurogênico confirmado pela taquicardia.",
+      "Hemorragia oculta pélvica ou retroperitoneal, exigindo abordagem urgente.",
+      "Choque distributivo confirmado pela ausência de sangramento externo.",
+      "Perda sanguínea clinicamente irrelevante por ausência de ferida aberta."
     ],
-    "correta": 0,
-    "explicacao": "A pelve pode abrigar grande perda sanguínea."
+    "correta": 1,
+    "explicacao": "Fraturas pélvicas podem produzir hemorragia interna importante; ausência de sangramento externo não exclui choque hemorrágico.",
+    "dificuldade": "avancada",
+    "autoral": true,
+    "monitor": {
+      "fc": 140,
+      "pa": "80/44",
+      "spo2": 96
+    }
   },
   {
     "tema": "musculo",
     "topico": "Trauma musculoesquelético",
-    "enunciado": "Qual alteração após imobilização exige avaliação imediata?",
+    "enunciado": "Após imobilização de fratura, extremidade torna-se fria, pálida e sem pulso distal previamente palpável. Qual conduta é prioritária?",
     "opcoes": [
-      "Extremidade fria e sem pulso palpável",
-      "Dor controlada",
-      "Sensibilidade mantida",
-      "Coloração habitual"
+      "Reavaliar apenas após o próximo horário de analgesia.",
+      "Elevar o membro e aguardar retorno espontâneo do pulso.",
+      "Registrar como evolução habitual do edema pós-trauma.",
+      "Reavaliar imediatamente estado neurovascular, comunicar urgência e verificar compressão da imobilização conforme protocolo."
     ],
-    "correta": 0,
-    "explicacao": "Sugere comprometimento vascular distal."
+    "correta": 3,
+    "explicacao": "Perda de pulso e sinais de isquemia exigem avaliação imediata para prevenir dano irreversível.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "musculo",
