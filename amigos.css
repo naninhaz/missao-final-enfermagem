@@ -1,0 +1,265 @@
+.friends-quiz-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.friends-layout {
+  display: grid;
+  grid-template-columns: minmax(240px, .85fr) minmax(0, 1.25fr);
+  align-items: start;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.friends-sidebar {
+  display: grid;
+  min-width: 0;
+  gap: 12px;
+}
+
+.friends-box {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #e8ddec;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.friends-box h3 {
+  margin: 0 0 7px;
+  font-size: 1.25rem;
+}
+
+.friends-box p {
+  margin: 4px 0;
+  overflow-wrap: anywhere;
+}
+
+.friends-box label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 700;
+  font-size: .9rem;
+}
+
+.friends-box input,
+.friends-box textarea {
+  min-width: 0;
+  width: 100%;
+  font: inherit;
+  color: #51416b;
+  border: 1px solid #c7b5df;
+  border-radius: 11px;
+  padding: 9px;
+}
+
+.friends-box textarea {
+  resize: vertical;
+  min-height: 56px;
+}
+
+.friends-box input:focus-visible,
+.friends-box textarea:focus-visible,
+.friends-button:focus-visible {
+  outline: 2px solid #685395;
+  outline-offset: 2px;
+}
+
+#friends-add-form {
+  margin-top: 13px;
+}
+
+.friends-controls,
+.friends-match,
+.friends-person,
+.friends-chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.friends-match {
+  flex-wrap: wrap;
+  margin-top: 10px;
+  padding: 9px;
+  border-radius: 10px;
+  background: #f2eaf9;
+  overflow-wrap: anywhere;
+}
+
+.friends-box [hidden],
+#friends [hidden] {
+  display: none !important;
+}
+
+.friends-button {
+  flex: none;
+  min-height: 42px;
+  padding: 8px 12px;
+  font-size: .87rem;
+}
+
+.friends-button[aria-pressed=true] {
+  background: #453466;
+  box-shadow: 0 0 0 2px #d3c3ed;
+}
+
+.friends-status {
+  font-size: .875rem;
+}
+
+.friends-status:empty {
+  display: none;
+}
+
+.friends-error {
+  color: #9b2f4d;
+}
+
+.friends-network {
+  border-radius: 10px;
+  padding: 9px 11px;
+  background: #f5e7c9;
+  color: #584420;
+}
+
+.friends-people {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.friends-people + h3 {
+  margin-top: 16px;
+}
+
+.friends-person {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee6f4;
+}
+
+.friends-person-name {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.friends-person-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: end;
+  gap: 4px;
+}
+
+.friends-presence {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #5e5271;
+  font-size: .85rem;
+}
+
+.friends-presence::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #8b8298;
+}
+
+.friends-presence[data-status=online] {
+  color: #20614c;
+}
+
+.friends-presence[data-status=online]::before {
+  background: #268660;
+}
+
+.friends-chat-box {
+  background: #fcf9ff;
+}
+
+.friends-chat-empty {
+  display: grid;
+  min-height: 220px;
+  place-items: center;
+  text-align: center;
+}
+
+.friends-chat-header {
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e8ddec;
+}
+
+.friends-chat-header h3 {
+  overflow-wrap: anywhere;
+}
+
+.friends-history-limit {
+  text-align: center;
+  font-size: .85rem;
+}
+
+#friends-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 120px;
+  max-height: min(48vh, 470px);
+  margin: 0;
+  padding: 12px 3px;
+  list-style: none;
+  overflow-y: auto;
+}
+
+.friends-bubble {
+  align-self: flex-start;
+  max-width: 86%;
+  padding: 8px 11px;
+  border: 1px solid #e5d9ef;
+  border-radius: 13px 13px 13px 4px;
+  background: white;
+}
+
+.friends-bubble-mine {
+  align-self: flex-end;
+  background: #e9defa;
+  border-radius: 13px 13px 4px 13px;
+}
+
+.friends-bubble p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.friends-bubble time,
+.friends-day {
+  color: #625573;
+  font-size: .78rem;
+}
+
+.friends-bubble time {
+  display: block;
+  margin-top: 4px;
+  text-align: right;
+}
+
+.friends-day {
+  text-align: center;
+}
+
+@media (max-width: 680px) {
+  .friends-layout { grid-template-columns: 1fr; }
+  .friends-box { padding: 12px; }
+  .friends-chat-empty { min-height: 40px; }
+}
+
+@media (max-width: 370px) {
+  .friends-person { align-items: flex-start; flex-direction: column; }
+}

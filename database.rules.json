@@ -1,0 +1,179 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+    "rankings": {
+      "$tema": {
+        ".read": "auth != null",
+        "$uid": {
+          ".write": "auth != null && auth.uid === $uid",
+          ".validate": "newData.hasChildren(['apelido', 'nota', 'tempo'])",
+          "apelido": {
+            ".validate": "newData.isString() && newData.val().length <= 40"
+          },
+          "nota": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 100"
+          },
+          "tempo": {
+            ".validate": "newData.isNumber() && newData.val() > 0"
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      }
+    },
+    "socialProfiles": {
+      "$uid": {
+        ".read": "auth != null",
+        ".write": "auth != null && auth.uid === $uid",
+        ".validate": "newData.hasChildren(['apelido'])",
+        "apelido": {
+          ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 40"
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    },
+    "friendRequests": {
+      "$receiver": {
+        ".read": "auth != null && auth.uid === $receiver",
+        "$sender": {
+          ".read": "auth != null && auth.uid === $sender",
+          ".write": "auth != null && $sender !== $receiver && ((!data.exists() && newData.val() === 'pending' && auth.uid === $sender && root.child('socialProfiles').child($receiver).exists() && !root.child('blocks').child($receiver).child($sender).exists() && !root.child('blocks').child($sender).child($receiver).exists()) || (data.val() === 'pending' && newData.val() === 'accepted' && auth.uid === $receiver && !root.child('blocks').child($receiver).child($sender).exists() && !root.child('blocks').child($sender).child($receiver).exists()) || (!newData.exists() && (auth.uid === $sender || auth.uid === $receiver)))",
+          ".validate": "newData.val() === 'pending' || newData.val() === 'accepted'"
+        }
+      }
+    },
+    "blocks": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        "$blocked": {
+          ".write": "auth != null && auth.uid === $uid && $uid !== $blocked",
+          ".validate": "newData.val() === true"
+        }
+      }
+    },
+    "chats": {
+      "$uid1": {
+        "$uid2": {
+          ".read": "auth != null && (auth.uid === $uid1 || auth.uid === $uid2)",
+          "messages": {
+            "$messageId": {
+              ".write": "auth != null && $uid1 !== $uid2 && (auth.uid === $uid1 || auth.uid === $uid2) && !data.exists() && newData.exists() && (root.child('friendRequests').child($uid1).child($uid2).val() === 'accepted' || root.child('friendRequests').child($uid2).child($uid1).val() === 'accepted') && !root.child('blocks').child($uid1).child($uid2).exists() && !root.child('blocks').child($uid2).child($uid1).exists()",
+              ".validate": "newData.hasChildren(['sender', 'text', 'timestamp'])",
+              "sender": {
+                ".validate": "newData.val() === auth.uid"
+              },
+              "text": {
+                ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 2000"
+              },
+              "timestamp": {
+                ".validate": "newData.isNumber() && newData.val() <= now && newData.val() >= now - 60000"
+              },
+              "$other": {
+                ".validate": false
+              }
+            }
+          }
+        }
+      }
+    },
+    "chatReads": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        "$friend": {
+          ".write": "auth != null && auth.uid === $uid",
+          ".validate": "newData.isNumber() && newData.val() <= now"
+        }
+      }
+    },
+    "social": {
+      "profiles": {
+        "$uid": {
+          ".read": "auth != null",
+          ".write": "auth != null && auth.uid === $uid && newData.exists()",
+          ".validate": "$uid.matches(/^[A-Za-z0-9_-]{1,128}$/) && newData.hasChildren(['name'])",
+          "name": {
+            ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 40"
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      },
+      "friendships": {
+        ".indexOn": [
+          "first",
+          "second"
+        ],
+        ".read": "auth != null && (query.orderByChild === 'first' || query.orderByChild === 'second') && query.equalTo === auth.uid",
+        "$pair": {
+          ".read": "auth != null && (data.child('first').val() === auth.uid || data.child('second').val() === auth.uid)",
+          ".write": "auth != null && ((!data.exists() && newData.exists() && newData.child('from').val() === auth.uid && newData.child('state').val() === 'pending' && root.child('social/profiles').child(newData.child('to').val()).exists() && root.child('social/profiles').child(auth.uid).exists() && !root.child('blocks').child(newData.child('first').val()).child(newData.child('second').val()).exists() && !root.child('blocks').child(newData.child('second').val()).child(newData.child('first').val()).exists()) || (data.exists() && !newData.exists() && (data.child('first').val() === auth.uid || data.child('second').val() === auth.uid)) || (data.child('state').val() === 'pending' && data.child('to').val() === auth.uid && newData.child('state').val() === 'accepted' && newData.child('first').val() === data.child('first').val() && newData.child('second').val() === data.child('second').val() && newData.child('from').val() === data.child('from').val() && newData.child('to').val() === data.child('to').val() && !root.child('blocks').child(newData.child('first').val()).child(newData.child('second').val()).exists() && !root.child('blocks').child(newData.child('second').val()).child(newData.child('first').val()).exists()))",
+          ".validate": "newData.hasChildren(['first', 'second', 'from', 'to', 'state']) && $pair === newData.child('first').val() + ':' + newData.child('second').val() && newData.child('first').val() < newData.child('second').val() && ((newData.child('from').val() === newData.child('first').val() && newData.child('to').val() === newData.child('second').val()) || (newData.child('from').val() === newData.child('second').val() && newData.child('to').val() === newData.child('first').val()))",
+          "first": {
+            ".validate": "newData.isString() && newData.val().matches(/^[A-Za-z0-9_-]{1,128}$/)"
+          },
+          "second": {
+            ".validate": "newData.isString() && newData.val().matches(/^[A-Za-z0-9_-]{1,128}$/)"
+          },
+          "from": {
+            ".validate": "newData.isString()"
+          },
+          "to": {
+            ".validate": "newData.isString()"
+          },
+          "state": {
+            ".validate": "newData.val() === 'pending' || newData.val() === 'accepted'"
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      },
+      "messages": {
+        "$pair": {
+          ".read": "auth != null && query.limitToLast != null && query.limitToLast <= 100 && root.child('social/friendships').child($pair).child('state').val() === 'accepted' && (root.child('social/friendships').child($pair).child('first').val() === auth.uid || root.child('social/friendships').child($pair).child('second').val() === auth.uid) && !root.child('blocks').child(root.child('social/friendships').child($pair).child('first').val()).child(root.child('social/friendships').child($pair).child('second').val()).exists() && !root.child('blocks').child(root.child('social/friendships').child($pair).child('second').val()).child(root.child('social/friendships').child($pair).child('first').val()).exists()",
+          "$id": {
+            ".write": "auth != null && !data.exists() && newData.exists() && newData.child('from').val() === auth.uid && root.child('social/friendships').child($pair).child('state').val() === 'accepted' && (root.child('social/friendships').child($pair).child('first').val() === auth.uid || root.child('social/friendships').child($pair).child('second').val() === auth.uid) && !root.child('blocks').child(root.child('social/friendships').child($pair).child('first').val()).child(root.child('social/friendships').child($pair).child('second').val()).exists() && !root.child('blocks').child(root.child('social/friendships').child($pair).child('second').val()).child(root.child('social/friendships').child($pair).child('first').val()).exists()",
+            ".validate": "$id.matches(/^[A-Za-z0-9_-]{20}$/) && newData.hasChildren(['from', 'text', 'sentAt'])",
+            "from": {
+              ".validate": "newData.isString() && newData.val() === auth.uid"
+            },
+            "text": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 1000"
+            },
+            "sentAt": {
+              ".validate": "newData.isNumber() && newData.val() === now"
+            },
+            "$other": {
+              ".validate": false
+            }
+          }
+        }
+      },
+      "presence": {
+        "$uid": {
+          ".read": "auth != null && (auth.uid === $uid || root.child('social/friendships').child(auth.uid + ':' + $uid).child('state').val() === 'accepted' || root.child('social/friendships').child($uid + ':' + auth.uid).child('state').val() === 'accepted') && !root.child('blocks').child($uid).child(auth.uid).exists() && !root.child('blocks').child(auth.uid).child($uid).exists()",
+          "$connection": {
+            ".write": "auth != null && auth.uid === $uid",
+            ".validate": "$connection.matches(/^[A-Za-z0-9_-]{20}$/) && newData.isNumber() && newData.val() === now"
+          }
+        }
+      },
+      "status": {
+        "v1": {
+          ".read": true
+        }
+      }
+    }
+  }
+}
