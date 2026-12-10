@@ -1,16 +1,19 @@
 window.BANCO_QUESTOES = [
   {
     "tema": "rede",
-    "topico": "Rede de urgência",
-    "enunciado": "Qual número aciona o SAMU no Brasil?",
+    "topico": "Classificação de risco",
+    "source": "FGV · EBSERH 2025 · técnico, tipo 1, questão 46 (adaptada)",
+    "link": "https://arquivos.qconcursos.com/prova/arquivo_prova/129222/fgv-2025-ebserh-grupo-tecnico-em-enfermagem-prova.pdf#page=12",
+    "enunciado": "Qual critério diferencia uma emergência de uma condição que pode aguardar avaliação conforme classificação de risco?",
     "opcoes": [
-      "192",
-      "190",
-      "193",
-      "188"
+      "Ameaça iminente à vida ou sofrimento intenso exigindo intervenção imediata",
+      "Necessidade de investigação diagnóstica independentemente da estabilidade",
+      "Presença de doença crônica independentemente de descompensação",
+      "Encaminhamento por ambulância independentemente do quadro clínico"
     ],
     "correta": 0,
-    "explicacao": "O SAMU 192 é o serviço de atendimento móvel de urgência."
+    "explicacao": "A emergência exige atendimento imediato pela gravidade ou sofrimento intenso; transporte e diagnóstico prévio não definem isoladamente a prioridade.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "rede",
@@ -281,16 +284,19 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "avaliacao",
-    "topico": "Avaliação inicial e secundária",
-    "enunciado": "No XABCDE, a letra A significa?",
+    "topico": "Avaliação cardiovascular",
+    "source": "FGV · EBSERH 2025 · tipo 1, questão 47 (adaptada)",
+    "link": "https://arquivos.qconcursos.com/prova/arquivo_prova/129209/fgv-2025-ebserh-grupo-enfermagem-prova.pdf#page=13",
+    "enunciado": "Paciente com dor precordial irradiada, palidez e sudorese. Qual conjunto de dados melhor orienta a avaliação inicial de enfermagem?",
     "opcoes": [
-      "Via aérea com proteção cervical",
-      "Avaliação abdominal",
-      "Ausculta cardíaca",
-      "Administração de antibiótico"
+      "Consciência, perfusão, ausculta cardiopulmonar e evolução da dor",
+      "Ausculta pulmonar e história alérgica, sem avaliação circulatória",
+      "Débito urinário e edema, adiando avaliação da dor",
+      "Frequência respiratória e temperatura, sem investigar sintomas associados"
     ],
     "correta": 0,
-    "explicacao": "A prioridade é garantir via aérea e restringir movimento cervical quando indicado."
+    "explicacao": "A avaliação integra perfusão, estado neurológico, sinais cardiovasculares e respiratórios e história dos sintomas. A adaptação não conserva as alternativas originais.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "avaliacao",
@@ -530,16 +536,19 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "suporte",
-    "topico": "suporte",
-    "enunciado": "Adulto inconsciente, sem respiração normal e sem pulso definido em até 10 segundos: qual ação?",
+    "topico": "Padrões respiratórios",
+    "source": "FGV · EBSERH 2025 · tipo 1, questão 54 (adaptada)",
+    "link": "https://arquivos.qconcursos.com/prova/arquivo_prova/129209/fgv-2025-ebserh-grupo-enfermagem-prova.pdf#page=14",
+    "enunciado": "Em paciente com insuficiência cardíaca, a amplitude respiratória cresce gradualmente, depois diminui, intercalando pausas de apneia. Qual padrão está presente?",
     "opcoes": [
-      "Iniciar RCP e solicitar DEA",
-      "Aguardar radiografia",
-      "Oferecer água",
-      "Medir temperatura antes"
+      "Cheyne-Stokes",
+      "Kussmaul",
+      "Biot",
+      "Respiração apnêustica"
     ],
     "correta": 0,
-    "explicacao": "A RCP deve ser iniciada prontamente."
+    "explicacao": "Cheyne-Stokes apresenta crescendo e decrescendo ventilatório com apneias. Kussmaul é profunda e sustentada; Biot é irregular; a apnêustica apresenta inspiração prolongada.",
+    "dificuldade": "avancada"
   },
   {
     "tema": "suporte",
