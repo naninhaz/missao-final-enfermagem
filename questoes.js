@@ -1041,81 +1041,100 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "balanco",
-    "topico": "balanco",
-    "enunciado": "Entradas de 1600 mL e saídas de 1480 mL resultam em qual balanço?",
+    "topico": "Balanço hídrico",
+    "enunciado": "Paciente anúrico ingeriu 900 mL, recebeu 40 mL IV e teve ultrafiltração de 4 L. Sem perdas insensíveis, qual o saldo?",
     "opcoes": [
-      "+120 mL",
-      "−120 mL",
-      "+3080 mL",
-      "Zero"
+      "−3060 mL",
+      "−3000 mL",
+      "+900 mL",
+      "+1000 mL",
+      "+4900 mL"
     ],
     "correta": 0,
-    "explicacao": "1600 − 1480 = +120 mL."
+    "explicacao": "940 − 4000 = −3060 mL. A ultrafiltração é uma saída; a anúria não acrescenta diurese. −3000 ignora parte das entradas; os valores positivos invertem ou omitem as perdas.",
+    "source": "AOCP • UFMT/EBSERH • 2014",
+    "link": "https://www.qconcursos.com/questoes-de-concursos/provas/instituto-aocp-2014-ebserh-enfermeiro-assistencial/questoes?discipline_ids%5B%5D=172",
+    "adaptada": true
   },
   {
     "tema": "balanco",
-    "topico": "balanco",
-    "enunciado": "O que significa balanço hídrico negativo?",
+    "topico": "Balanço hídrico",
+    "enunciado": "Em 24 horas, as entradas foram 1000, 300, 200 e 500 mL; as perdas foram 1350, 200 e 150 mL. Qual o saldo?",
     "opcoes": [
-      "Saídas maiores que entradas",
-      "Entradas maiores que saídas",
-      "Entradas iguais às saídas",
-      "Ausência de diurese"
+      "+300 mL",
+      "−300 mL",
+      "+1700 mL",
+      "+2000 mL"
     ],
     "correta": 0,
-    "explicacao": "O saldo é negativo quando as perdas superam os ganhos."
+    "explicacao": "Entradas = 2000; saídas = 1700; diferença = +300 mL. Os totais isolados não representam saldo.",
+    "source": "Rede SARAH • 2026 • Q4459746",
+    "link": "https://questoes.grancursosonline.com.br/questoes-de-concursos/enfermagem-balanco-hidrico-428187",
+    "adaptada": true
   },
   {
     "tema": "balanco",
-    "topico": "balanco",
-    "enunciado": "Qual item é registrado como entrada?",
+    "topico": "Balanço hídrico",
+    "enunciado": "Em UTI, qual a finalidade central do controle hídrico em paciente com dieta enteral, infusões e diurese variável?",
     "opcoes": [
-      "Soro intravenoso",
-      "Vômito",
-      "Urina",
-      "Drenagem"
+      "Avaliar o equilíbrio entre ganhos e perdas e subsidiar avaliação clínica",
+      "Calcular automaticamente doses de todos os medicamentos",
+      "Determinar isoladamente indicação de transfusão",
+      "Medir absorção de nutrientes"
     ],
     "correta": 0,
-    "explicacao": "Fluidos intravenosos integram as entradas."
+    "explicacao": "O balanço quantifica fluxos de líquidos e auxilia a avaliação renal, cardíaca e volêmica. Não determina isoladamente transfusão, doses ou absorção.",
+    "source": "FUNDATEC • 2026 • Q4469888",
+    "link": "https://questoes.grancursosonline.com.br/questoes-de-concursos/enfermagem-balanco-hidrico-428187",
+    "adaptada": true
   },
   {
     "tema": "balanco",
-    "topico": "balanco",
-    "enunciado": "Qual item é registrado como saída?",
+    "topico": "Balanço hídrico",
+    "enunciado": "Em 24 horas, registram-se 2100 mL de ganhos e 2650 mL de perdas. Qual o saldo?",
     "opcoes": [
-      "Volume de dreno",
-      "Dieta enteral",
-      "Água oral",
-      "Soro intravenoso"
+      "−550 mL",
+      "+550 mL",
+      "−4750 mL",
+      "+4750 mL"
     ],
     "correta": 0,
-    "explicacao": "O volume drenado integra as perdas mensuráveis."
+    "explicacao": "2100 − 2650 = −550 mL. Somar os volumes produz 4750, que não é o saldo. O sinal negativo indica perdas superiores às entradas.",
+    "source": "Avança SP • Itapecerica da Serra • 2026 • Q4806256",
+    "link": "https://questoes.grancursosonline.com.br/questoes-de-concursos/enfermagem-balanco-hidrico-428187",
+    "adaptada": true
   },
   {
     "tema": "balanco",
-    "topico": "balanco",
-    "enunciado": "Entradas de 2100 mL e saídas de 1700 mL: qual saldo?",
+    "topico": "Balanço hídrico",
+    "enunciado": "Em 12 horas, entradas IV, dieta e água pela sonda somam 900, 600 e 200 mL. Urina, dreno e vômito somam 1100, 250 e 150 mL. Qual o saldo?",
     "opcoes": [
-      "+400 mL",
-      "−400 mL",
-      "+3800 mL",
-      "Zero"
+      "+200 mL",
+      "−200 mL",
+      "+300 mL",
+      "−300 mL"
     ],
     "correta": 0,
-    "explicacao": "2100 − 1700 = 400 mL."
+    "explicacao": "1700 − 1500 = +200 mL. Todos os volumes mensuráveis devem ser incluídos.",
+    "source": "IDESG • Água Doce do Norte • 2026 • Q4799175",
+    "link": "https://questoes.grancursosonline.com.br/questoes-de-concursos/enfermagem-balanco-hidrico-428187",
+    "adaptada": true
   },
   {
     "tema": "balanco",
-    "topico": "balanco",
-    "enunciado": "Entradas de 900 mL e saídas de 1250 mL: qual saldo?",
+    "topico": "Balanço hídrico",
+    "enunciado": "Qual interpretação do balanço hídrico é correta?",
     "opcoes": [
-      "−350 mL",
-      "+350 mL",
-      "2150 mL",
-      "Zero"
+      "Saldo negativo significa eliminação superior à administração",
+      "Somente líquidos IV entram no cálculo",
+      "Restrição hídrica dispensa controle",
+      "Saldo positivo significa perdas superiores aos ganhos"
     ],
     "correta": 0,
-    "explicacao": "900 − 1250 = −350 mL."
+    "explicacao": "O saldo é a diferença entre ganhos e perdas. Restrição hídrica pode exigir controle rigoroso; entradas orais e enterais também contam.",
+    "source": "UFSM • 2020 • questão 34",
+    "link": "https://www.ufsm.br/app/uploads/sites/341/2021/05/TEC_ENFERMAGEM.pdf",
+    "adaptada": true
   },
   {
     "tema": "balanco",
