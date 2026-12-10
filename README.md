@@ -6,7 +6,7 @@ A plataforma usa o Firebase Authentication e o Realtime Database. A aba **Amigos
 
 1. No projeto `missao-final-enfermagem` do Firebase, abra **Realtime Database → Regras**.
 2. Compare as regras em vigor com [database.rules.json](./database.rules.json). Se houver mudanças posteriores nas regras em vigor, acrescente somente o bloco `social` dentro de `rules`. Preserve os outros blocos e a negativa de acesso geral na raiz.
-3. Publique as regras e depois a atualização do site. A aba usa o caminho `social`; os caminhos anteriores permanecem disponíveis. O caminho vazio `social/status/v1` permite verificar se as novas regras foram publicadas sem consultar dados de usuários.
+3. Publique as regras. A aba aparece ao carregar o site com a versão do recurso e as regras ativas. A aba usa o caminho `social`; os caminhos anteriores permanecem disponíveis. O caminho vazio `social/status/v1` permite verificar se as novas regras foram publicadas sem consultar dados de usuários.
 
 Com uma sessão administrativa do Firebase CLI, o equivalente ao passo de publicar as regras é:
 
