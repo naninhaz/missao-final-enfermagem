@@ -1,1 +1,17 @@
-# missao-final-enfermagem
+# Missão Final Enfermagem
+
+A plataforma usa o Firebase Authentication e o Realtime Database. A aba **Amigos** usa o mesmo login. Ela permite compartilhar um código de amizade, aceitar pedidos, conversar em particular e consultar o status de conexão dos contatos aceitos.
+
+## Ativar a aba Amigos
+
+1. No projeto `missao-final-enfermagem` do Firebase, abra **Realtime Database → Regras**.
+2. Compare as regras em vigor com [database.rules.json](./database.rules.json). Se houver mudanças posteriores nas regras em vigor, acrescente somente o bloco `social` dentro de `rules`. Preserve os outros blocos e a negativa de acesso geral na raiz.
+3. Publique as regras e depois a atualização do site. A aba usa o caminho `social`; os caminhos anteriores permanecem disponíveis. O caminho vazio `social/status/v1` permite verificar se as novas regras foram publicadas sem consultar dados de usuários.
+
+Com uma sessão administrativa do Firebase CLI, o equivalente ao passo de publicar as regras é:
+
+```sh
+firebase deploy --only database --project missao-final-enfermagem
+```
+
+Aplique esse comando somente depois de comparar as regras atuais com o arquivo. As mensagens são acessíveis apenas a participantes de amizades aceitas e observam os bloqueios do banco. A presença usa uma conexão por aba e se encerra quando a última conexão é fechada ou fica inativa.
