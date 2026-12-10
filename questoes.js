@@ -263,16 +263,21 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "avaliacao",
-    "topico": "Avaliação inicial e secundária",
-    "enunciado": "No XABCDE do trauma, o X representa o quê?",
+    "topico": "Avaliação clínica",
+    "source": "FGV • EBSERH 2025 • tipo 1, questão 47",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-4-enfermageme3cnsgp04-tipo-1.pdf#page=13",
+    "adaptada": true,
+    "dificuldade": "avancada",
+    "enunciado": "Homem de 58 anos apresenta dor torácica irradiada para braço esquerdo, palidez, sudorese e taquipneia. Considere: I — avaliar perfusão, consciência, ausculta e débito urinário; II — investigar evolução da dor e sintomas associados à isquemia; III — concentrar avaliação em asma e solicitar broncodilatador para tratar a dor. Quais afirmativas são adequadas?",
     "opcoes": [
-      "Controle de hemorragia externa exsanguinante",
-      "Exame radiológico",
-      "Exposição do paciente",
-      "Exame neurológico"
+      "I e II",
+      "I e III",
+      "II e III",
+      "Somente I",
+      "Somente III"
     ],
     "correta": 0,
-    "explicacao": "Hemorragia externa maciça deve ser controlada imediatamente."
+    "explicacao": "I e II contemplam avaliação cardiovascular e investigação de possível isquemia. III direciona inadequadamente a avaliação para asma sem evidências suficientes. Adaptação da questão 47, cuja alternativa E consta no gabarito preliminar da FGV."
   },
   {
     "tema": "avaliacao",
@@ -1036,7 +1041,7 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "dva",
-    "enunciado": "Noradrenalina 8 mg diluída em volume final de 250 mL. Prescrição 0,12 mcg/kg/min para paciente de 80 kg. Qual vazão?",
+    "enunciado": "Confira a prescrição na bomba de infusão. Qual vazão deve ser programada?",
     "opcoes": [
       "18 mL/h",
       "9 mL/h",
@@ -1045,7 +1050,13 @@ window.BANCO_QUESTOES = [
     ],
     "correta": 0,
     "explicacao": "Concentração 8000/250 = 32 mcg/mL. Dose 9,6 mcg/min = 576 mcg/h. Vazão 576/32 = 18 mL/h.",
-    "dificuldade": "avancada"
+    "dificuldade": "avancada",
+    "infusao": {
+      "med": "Noradrenalina",
+      "peso": "80 kg",
+      "solucao": "8 mg / 250 mL",
+      "dose": "0,12 mcg/kg/min"
+    }
   },
   {
     "tema": "balanco",
@@ -1841,7 +1852,7 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Trauma torácico",
-    "enunciado": "Após trauma fechado, paciente apresenta PA 76/48, dispneia grave, murmúrio abolido unilateral e turgência jugular. Qual hipótese prioritária?",
+    "enunciado": "Após trauma fechado, paciente apresenta dispneia grave, murmúrio abolido unilateral e turgência jugular. Observe os sinais vitais do monitor. Qual hipótese prioritária?",
     "opcoes": [
       "Pneumotórax hipertensivo",
       "Hemotórax simples",
@@ -1850,7 +1861,13 @@ window.BANCO_QUESTOES = [
     ],
     "correta": 0,
     "explicacao": "O conjunto sugere choque obstrutivo por pneumotórax hipertensivo; a equipe deve acionar tratamento emergencial sem aguardar imagem se clinicamente indicado.",
-    "dificuldade": "avancada"
+    "dificuldade": "avancada",
+    "monitor": {
+      "fc": 132,
+      "pa": "76/48",
+      "spo2": 84,
+      "fr": 34
+    }
   },
   {
     "tema": "abdomen",
@@ -2365,7 +2382,7 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "Trauma abdominal e craniano",
-    "enunciado": "Paciente com TCE apresenta PIC 24 mmHg e PAM 82 mmHg. Qual pressão de perfusão cerebral?",
+    "enunciado": "Paciente com TCE em monitorização invasiva. Observe os valores e calcule a pressão de perfusão cerebral.",
     "opcoes": [
       "58 mmHg",
       "106 mmHg",
@@ -2374,7 +2391,11 @@ window.BANCO_QUESTOES = [
     ],
     "correta": 0,
     "explicacao": "PPC = PAM − PIC = 58 mmHg. A interpretação e metas dependem do contexto clínico.",
-    "dificuldade": "avancada"
+    "dificuldade": "avancada",
+    "monitor": {
+      "pam": 82,
+      "pic": 24
+    }
   },
   {
     "tema": "musculo",
