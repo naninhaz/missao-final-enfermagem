@@ -46,14 +46,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "rede",
     "topico": "Regulação inter-hospitalar",
-    "enunciado": "Uma unidade sem neurocirurgia atende vítima de queda com deterioração neurológica. Diante dos recursos apresentados, qual encaminhamento é adequado?",
+    "enunciado": "Durante a observação de uma vítima de queda, o Glasgow cai de 14 para 10. O mapa mostra os recursos disponíveis na unidade e na referência. Considerando a deterioração e a organização da RUE, assinale a estratégia de transferência adequada.",
     "opcoes": [
       "Pedir transporte familiar imediato ao hospital mais próximo",
-      "Prestar suporte local e acionar a regulação para transferência monitorizada a serviço de referência",
       "Manter observação local até recuperação espontânea da consciência",
-      "Transferir diretamente sem comunicar o quadro ou confirmar o destino"
+      "Solicitar remoção após nova tomografia local, ainda que o exame atrase o acesso à neurocirurgia",
+      "Prestar suporte local e acionar a regulação para transferência monitorizada a serviço de referência",
+      "Transferir para a unidade de menor tempo de viagem, ainda que ela também não disponha do recurso necessário"
     ],
-    "correta": 1,
+    "correta": 3,
     "explicacao": "A unidade mantém o suporte enquanto articula destino e transporte proporcional ao risco pela regulação.",
     "dificuldade": "avancada",
     "visual": {
@@ -75,12 +76,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "rede",
     "topico": "Regulação assistencial",
-    "enunciado": "Uma UPA recebe paciente com dor abdominal, rigidez involuntária e hipotensão. Após medidas iniciais, permanece com necessidade de avaliação cirúrgica indisponível na unidade. À luz da organização da RUE, assinale a alternativa correta.",
+    "enunciado": "Uma pessoa com abdome rígido e hipotensão melhora apenas transitoriamente após o atendimento inicial na UPA. Consulte o monitor. Qual articulação entre a assistência local e a regulação é adequada diante da indisponibilidade de avaliação cirúrgica?",
     "opcoes": [
-      "Manter observação até confirmação etiológica por tomografia na própria unidade.",
-      "Acionar regulação, manter estabilização e organizar transporte com suporte adequado.",
-      "Solicitar transferência somente após suspensão de todo suporte intravenoso.",
-      "Encaminhar para ambulatório cirúrgico após melhora transitória da pressão."
+      "Manter observação até confirmação etiológica por tomografia na própria unidade",
+      "Acionar regulação, manter estabilização e organizar transporte com suporte adequado",
+      "Solicitar transferência somente após suspensão de todo suporte intravenoso",
+      "Destinar o paciente à unidade capaz de fazer tomografia mais rapidamente, mesmo sem retaguarda cirúrgica",
+      "Pactuar transferência regulada após obter diagnóstico etiológico fechado e descontinuar as medidas de suporte"
     ],
     "correta": 1,
     "explicacao": "A transferência regulada deve ocorrer em paralelo à estabilização, com continuidade do suporte e comunicação entre equipes.",
@@ -130,62 +132,135 @@ window.BANCO_QUESTOES = [
   {
     "tema": "rede",
     "topico": "Rede de urgência",
-    "enunciado": "Na sala de espera, quatro pacientes aguardam avaliação. Qual deve receber atendimento imediato?",
+    "enunciado": "Na reavaliação da classificação de risco, cinco pacientes evoluíram conforme as alternativas. Considere ameaça imediata às funções vitais. Assinale o quadro que deve ser atendido primeiro.",
     "opcoes": [
-      "Adulto com dor lombar intensa, sinais vitais estáveis e sem déficit motor.",
-      "Idoso com dispneia, confusão recente e saturação de 82%.",
-      "Adulto com febre há dois dias, orientado e com perfusão preservada.",
-      "Paciente com fratura fechada de punho e perfusão distal preservada."
-    ],
-    "correta": 1,
-    "explicacao": "Hipoxemia grave associada à alteração de consciência indica ameaça imediata à vida.",
-    "dificuldade": "avancada",
-    "autoral": true
-  },
-  {
-    "tema": "rede",
-    "topico": "Rede de urgência",
-    "enunciado": "Após cirurgia abdominal, paciente necessita de ventilação invasiva e noradrenalina titulada continuamente. Qual destino assistencial é mais adequado após estabilização inicial?",
-    "opcoes": [
-      "Enfermaria cirúrgica com avaliação a cada quatro horas.",
-      "Unidade de recuperação pós-anestésica como destino definitivo.",
-      "UTI com monitorização contínua e suporte de órgãos.",
-      "Unidade de cuidados intermediários sem capacidade de ventilação invasiva."
+      "Adulto com dor lombar intensa, sinais vitais estáveis e sem déficit motor",
+      "Adulto com febre há dois dias, orientado e com perfusão preservada",
+      "Idoso com dispneia, confusão recente e saturação de 82%",
+      "Pessoa com queimadura pequena de mão, dor intensa e respiração espontânea eficaz",
+      "Adulto com pressão de 182/106 mmHg, orientado, sem sintomas e sem evidência de lesão aguda de órgão-alvo"
     ],
     "correta": 2,
-    "explicacao": "A necessidade simultânea de suporte ventilatório e hemodinâmico exige unidade capaz de oferecer cuidados intensivos.",
+    "explicacao": "Hipoxemia grave associada à alteração de consciência indica ameaça imediata à vida.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Critérios de revisão da prioridade",
+      "entries": [
+        [
+          "Ventilação",
+          "Esforço e oxigenação"
+        ],
+        [
+          "Consciência",
+          "Mudança recente"
+        ],
+        [
+          "Circulação",
+          "Perfusão e estabilidade"
+        ]
+      ]
+    }
   },
   {
     "tema": "rede",
     "topico": "Rede de urgência",
-    "enunciado": "A central do SAMU recebe simultaneamente chamados por queda sem sinais de gravidade e por adulto inconsciente com respiração agônica. Qual atribuição da regulação médica melhor se aplica?",
+    "enunciado": "No pós-operatório, a pessoa mantém ventilação invasiva e precisa de titulação contínua de noradrenalina. Julgue as afirmativas.\nI. A dependência de suporte de órgãos indica terapia intensiva.\nII. A transferência exige preservar a ventilação e a infusão monitorizadas.\nIII. Uma medida isolada de pressão normal autoriza encaminhamento à enfermaria como destino definitivo.\nEstá correto o que se afirma em",
     "opcoes": [
-      "Distribuir ambulâncias exclusivamente por ordem cronológica.",
-      "Estabelecer prioridade clínica, orientar solicitantes e mobilizar recursos compatíveis com cada ocorrência.",
-      "Encaminhar ambos diretamente à mesma unidade sem avaliação da demanda.",
-      "Delegar a definição da prioridade exclusivamente ao condutor."
+      "I e III, apenas",
+      "I e II, apenas",
+      "II e III, apenas",
+      "I, II e III",
+      "I, apenas"
     ],
     "correta": 1,
-    "explicacao": "A regulação avalia gravidade, orienta intervenções iniciais e coordena recursos conforme necessidades.",
+    "explicacao": "A dependência de ventilação invasiva e de droga vasoativa titulada exige terapia intensiva. A normalização transitória de uma medida não elimina essa necessidade nem libera a suspensão do suporte no transporte.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Suporte no pós-operatório",
+      "entries": [
+        [
+          "Via aérea",
+          "Ventilação invasiva"
+        ],
+        [
+          "Circulação",
+          "Noradrenalina em titulação"
+        ],
+        [
+          "Transferência",
+          "Após estabilização inicial"
+        ]
+      ]
+    }
   },
   {
     "tema": "rede",
     "topico": "Rede de urgência",
-    "enunciado": "Paciente com insuficiência respiratória estabilizada inicialmente na UPA permanece dependente de ventilação invasiva. Analise: I. A melhora inicial não elimina necessidade de cuidado intensivo. II. A transferência deve preservar suporte e monitorização. III. A regulação pode ser dispensada quando há melhora da saturação. Estão corretas:",
+    "enunciado": "A regulação do SAMU recebe dois chamados com a mesma distância até a base. Um informa queda com dor no punho e perfusão preservada. O outro, inconsciência com respiração agônica em adulto. Qual resposta regula adequadamente a prioridade e os recursos?",
     "opcoes": [
-      "I e III.",
-      "II e III.",
-      "I e II.",
-      "I, II e III."
+      "Distribuir ambulâncias exclusivamente por ordem cronológica",
+      "Encaminhar ambos diretamente à mesma unidade sem avaliação da demanda",
+      "Enviar primeiro a unidade que estiver mais perto de cada endereço, definindo a prioridade apenas após avaliação presencial",
+      "Reservar a unidade avançada até confirmar pulso por avaliação profissional no local e orientar os dois solicitantes a aguardar",
+      "Estabelecer prioridade clínica, orientar solicitantes e mobilizar recursos compatíveis com cada ocorrência"
+    ],
+    "correta": 4,
+    "explicacao": "A regulação avalia gravidade, orienta intervenções iniciais e coordena recursos conforme necessidades.",
+    "dificuldade": "avancada",
+    "autoral": true,
+    "visual": {
+      "type": "image",
+      "image": "rede",
+      "title": "Chamadas simultâneas à regulação",
+      "entries": [
+        [
+          "Chamado 1",
+          "Queda, dor no punho e perfusão preservada"
+        ],
+        [
+          "Chamado 2",
+          "Inconsciência e respiração agônica"
+        ]
+      ]
+    }
+  },
+  {
+    "tema": "rede",
+    "topico": "Rede de urgência",
+    "enunciado": "Uma UPA estabiliza a saturação de um paciente à custa de ventilação invasiva. Julgue as afirmativas.\nI. A dependência ventilatória mantém a indicação de cuidado intensivo.\nII. A transferência requer continuidade do suporte e monitorização durante o trajeto.\nIII. A normalização da saturação autoriza a remoção sem regulação, se houver vaga verbalmente informada.\nEstá correto o que se afirma em",
+    "opcoes": [
+      "I e III",
+      "II e III",
+      "I e II",
+      "II, apenas",
+      "I, II e III"
     ],
     "correta": 2,
     "explicacao": "Estabilização não significa resolução da condição crítica. A transferência deve ser coordenada e manter suporte adequado.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Resumo assistencial da UPA",
+      "entries": [
+        [
+          "Suporte atual",
+          "Ventilação invasiva"
+        ],
+        [
+          "Resposta",
+          "Saturação normalizou com o suporte"
+        ],
+        [
+          "Vaga",
+          "Precisa ser regulada"
+        ]
+      ]
+    }
   },
   {
     "tema": "rede",
@@ -226,14 +301,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "rede",
     "topico": "Trabalho em equipe",
-    "enunciado": "O painel da sala de emergência registra as tarefas simultâneas durante um atendimento crítico. Qual ação reduz a chance de omissão ou duplicação?",
+    "enunciado": "Na sala de emergência, duas ordens verbais são emitidas simultaneamente, e o registro ainda não identifica quem executará cada tarefa. Qual dinâmica aplica o princípio da comunicação em circuito fechado?",
     "opcoes": [
       "Distribuir todas as tarefas de uma vez sem identificar destinatários",
       "Aguardar o fim do atendimento para verificar se as ações foram executadas",
+      "Distribuir as tarefas aos profissionais nominados e considerar a ordem concluída assim que for repetida pelo destinatário",
       "Designar responsáveis e confirmar verbalmente o recebimento e a execução das tarefas",
-      "Permitir que dois profissionais administrem a mesma medicação para confirmar a dose"
+      "Usar um registrador para anotar as ordens emitidas e deixar a confirmação de execução exclusivamente para a auditoria posterior"
     ],
-    "correta": 2,
+    "correta": 3,
     "explicacao": "A comunicação em circuito fechado diminui ambiguidades em tarefas críticas e facilita a coordenação.",
     "dificuldade": "avancada",
     "visual": {
@@ -258,14 +334,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "rede",
     "topico": "Documentação de transferência",
-    "enunciado": "Antes do transporte, a equipe percebe lacunas no formulário clínico. Qual complemento favorece a continuidade imediata do cuidado?",
+    "enunciado": "Durante a transferência de um paciente com suspeita de sepse, a unidade receptora tem acesso à prescrição, mas o formulário indicado no painel ainda está incompleto. Qual informação deve acompanhar o paciente desde a saída?",
     "opcoes": [
       "Incluir apenas a hipótese diagnóstica e o destino",
       "Anexar somente a ficha administrativa e o nome da ambulância",
-      "Omitir medicações já administradas para evitar repetição no destino",
-      "Incluir evolução, intervenções com horários, alergias e último conjunto de sinais vitais"
+      "Incluir evolução, intervenções com horários, alergias e último conjunto de sinais vitais",
+      "Enviar a prescrição vigente com os resultados iniciais, limitando o relato verbal à indicação da transferência",
+      "Registrar o último conjunto de sinais vitais e a alergia, deixando o horário das doses já administradas para uma atualização posterior"
     ],
-    "correta": 3,
+    "correta": 2,
     "explicacao": "A equipe receptora precisa conhecer a evolução e as intervenções realizadas para evitar omissões ou duplicações.",
     "dificuldade": "avancada",
     "visual": {
@@ -290,12 +367,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "rede",
     "topico": "Capacidade assistencial",
-    "enunciado": "Após estabilização inicial, um paciente necessita de cirurgia abdominal e vigilância intensiva. Com base no mapa, qual destino atende ao perfil?",
+    "enunciado": "O mapa da rede mostra três portas de entrada e um hospital de referência. Para uma pessoa estabilizada que ainda precisa de cirurgia abdominal e vigilância intensiva, selecione o destino e o fluxo adequados.",
     "opcoes": [
       "Hospital com centro cirúrgico e terapia intensiva, por fluxo regulado",
       "Unidade básica com consultórios e sala de vacinação",
       "UPA com observação, sem capacidade cirúrgica",
-      "Serviço ambulatorial de especialidades sem internação"
+      "Escolher hospital com leitos de terapia intensiva, ainda que o centro cirúrgico não ofereça a especialidade necessária no plantão",
+      "Encaminhar diretamente a um centro cirúrgico eletivo, pois a estabilização local elimina a necessidade de pactuar o cuidado pós-operatório"
     ],
     "correta": 0,
     "explicacao": "O destino deve corresponder à necessidade de cirurgia e vigilância intensiva, mantendo a coordenação pela rede.",
@@ -323,14 +401,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "rede",
     "topico": "Reavaliação na espera",
-    "enunciado": "Uma adulta aguardava por dor abdominal. A evolução da pressão sistólica consta no gráfico e ela passou a apresentar pele fria. Qual ação é indicada?",
+    "enunciado": "Uma adulta classificada inicialmente como pouco urgente apresenta pele fria na sala de espera. A série pressórica está no gráfico. Qual resposta da equipe é compatível com uma classificação de risco dinâmica?",
     "opcoes": [
       "Repetir a pressão apenas no horário de rotina",
-      "Reavaliar imediatamente, atualizar a prioridade e acionar a assistência conforme o quadro",
       "Manter a classificação inicial até ser chamada",
-      "Solicitar avaliação ambulatorial após a alta da recepção"
+      "Repetir a pressão em repouso e alterar a prioridade somente se a dor referida também aumentar",
+      "Reavaliar imediatamente, atualizar a prioridade e acionar a assistência conforme o quadro",
+      "Comunicar a queda à recepção e manter a classificação até que um exame determine a causa da hipotensão"
     ],
-    "correta": 1,
+    "correta": 3,
     "explicacao": "Queda progressiva de pressão acompanhada de pele fria sugere deterioração circulatória e invalida a prioridade inicial.",
     "dificuldade": "avancada",
     "visual": {
@@ -356,15 +435,16 @@ window.BANCO_QUESTOES = [
   {
     "tema": "rede",
     "topico": "Segurança no transporte",
-    "enunciado": "Um paciente em infusão vasoativa contínua será transferido. O inventário da ambulância apresenta os itens abaixo. Qual decisão antecede a saída?",
+    "enunciado": "O transporte foi regulado e o paciente depende de vasopressor contínuo. Analise.\nI. A vazão prescrita deve poder ser mantida durante o trajeto.\nII. O monitor pode ser dispensado se a pessoa estiver estável na última leitura.\nIII. A equipe de transporte deve estar apta a responder à deterioração.\nEstá correto o que se afirma em",
     "opcoes": [
-      "Transportar com infusão por gotejamento livre no mesmo acesso",
-      "Suspender a infusão até a chegada para dispensar equipamento",
-      "Providenciar bomba, monitorização e equipe compatíveis com a instabilidade",
-      "Usar apenas um acompanhante para observar o frasco"
+      "I e II, apenas",
+      "II e III, apenas",
+      "I e III, apenas",
+      "I, II e III",
+      "I, apenas"
     ],
     "correta": 2,
-    "explicacao": "A transferência deve permitir manter terapias críticas e responder a alterações clínicas durante o trajeto.",
+    "explicacao": "A segurança do transporte depende da continuidade das terapias prescritas e de equipe e equipamentos capazes de reconhecer e tratar deterioração. Uma pressão momentaneamente estável não substitui a monitorização.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
@@ -388,12 +468,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "rede",
     "topico": "Identificação segura",
-    "enunciado": "A leitura da pulseira é ilegível e a prescrição pertence a uma pessoa com o mesmo primeiro nome. Qual medida deve anteceder a administração?",
+    "enunciado": "O profissional encontra uma pulseira ilegível junto a uma prescrição de medicamento de uso imediato. Há homonímia parcial e o leito foi trocado. Qual conduta reduz o risco de erro sem perder a rastreabilidade?",
     "opcoes": [
-      "Reestabelecer a identificação e conferir dois identificadores válidos com a prescrição",
+      "Restabelecer a identificação e conferir dois identificadores válidos com a prescrição",
       "Confirmar apenas o número do leito e a medicação",
       "Usar o primeiro nome em conjunto com o diagnóstico",
-      "Confirmar pela localização do prontuário no posto"
+      "Confirmar nome completo e leito com dois profissionais e registrar que houve dupla conferência",
+      "Usar data de nascimento e diagnóstico no prontuário do leito e confirmar a prescrição sem reidentificar a pessoa"
     ],
     "correta": 0,
     "explicacao": "Dois identificadores institucionais válidos reduzem trocas. Localização e diagnóstico não identificam univocamente a pessoa.",
@@ -420,14 +501,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "rede",
     "topico": "Passagem de plantão",
-    "enunciado": "Um paciente de terapia intensiva tem débito urinário em queda e exame pendente. Qual passagem de plantão permite agir sobre o risco?",
+    "enunciado": "Na troca de plantão, a prescrição está disponível, mas ainda há um exame pendente e a diurese tem a trajetória do gráfico. Qual relato permite à equipe receptora reconhecer o problema e agir sobre ele?",
     "opcoes": [
       "Entregar apenas a lista de diagnósticos do turno",
-      "Relatar situação, contexto, tendência, pendência e a ação esperada da equipe receptora",
       "Relatar o último débito sem mencionar a tendência ou o exame",
-      "Registrar a pendência somente depois da troca de equipe"
+      "Informar os três volumes registrados e o exame pendente, deixando à equipe seguinte a tarefa de descobrir por que o exame foi solicitado",
+      "Comunicar a queda na diurese e enfatizar apenas a ação planejada, sem identificar quando ocorreu a mudança ou o que já foi feito",
+      "Relatar situação, contexto, tendência, pendência e a ação esperada da equipe receptora"
     ],
-    "correta": 1,
+    "correta": 4,
     "explicacao": "Uma comunicação estruturada conecta os dados à avaliação e explicita o que precisa ser monitorado ou feito.",
     "dificuldade": "avancada",
     "visual": {
@@ -453,12 +535,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "rede",
     "topico": "Continuidade do cuidado",
-    "enunciado": "Na alta após exacerbação respiratória, o paciente usa novos medicamentos, precisa de retorno e relata dificuldade de acesso à unidade. Qual plano atende ao princípio da integralidade?",
+    "enunciado": "Uma pessoa tem alta após exacerbação respiratória. Parte das medicações mudou durante a internação e há uma barreira de acesso à UBS. Qual plano dá continuidade ao cuidado entre os pontos da rede?",
     "opcoes": [
       "Entregar a receita e deixar o retorno a critério do paciente sem orientação",
       "Manter o paciente indefinidamente vinculado à emergência",
       "Orientar e reconciliar as medicações, comunicar a equipe de seguimento e pactuar retorno viável",
-      "Encaminhar para um serviço qualquer sem informar necessidades de seguimento"
+      "Enviar o resumo e o prazo ideal de retorno à UBS, sem conciliar duplicidades entre as prescrições domiciliar e hospitalar",
+      "Revisar as medicações com a pessoa e deixar o agendamento exclusivamente sob sua responsabilidade, apesar da barreira relatada"
     ],
     "correta": 2,
     "explicacao": "A transição precisa associar as necessidades clínicas às condições de acesso e à coordenação com a rede.",
@@ -486,14 +569,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "rede",
     "topico": "Resposta a alarmes",
-    "enunciado": "Um alarme de dessaturação é acionado durante a mobilização. O painel mostra perda da onda e valor intermitente. Qual conduta inicial é segura?",
+    "enunciado": "Durante mobilização, o monitor indica uma saturação baixa e a onda pletismográfica perde qualidade. A equipe consegue acessar o sensor e a pessoa ao mesmo tempo. Qual sequência reduz o risco de interpretar artefato como deterioração clínica?",
     "opcoes": [
+      "Avaliar o paciente de imediato e verificar a qualidade do sinal e o sensor",
       "Silenciar o alarme e documentar a saturação mais baixa como definitiva",
       "Trocar o monitor antes de examinar o paciente",
-      "Presumir hipoxemia grave exclusivamente pelo valor numérico",
-      "Avaliar o paciente de imediato e verificar a qualidade do sinal e o sensor"
+      "Repetir a leitura em outro dedo e examinar a pessoa somente se o segundo valor confirmar o alarme",
+      "Avaliar a respiração da pessoa e usar o primeiro número como medida válida, ainda que a onda permaneça inadequada"
     ],
-    "correta": 3,
+    "correta": 0,
     "explicacao": "A avaliação da pessoa precede a interpretação do aparelho. Sinal ruim pode distorcer a leitura e precisa ser corrigido.",
     "dificuldade": "avancada",
     "visual": {
@@ -518,14 +602,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "rede",
     "topico": "Deterioração durante triagem",
-    "enunciado": "Um usuário em espera torna-se confuso. O gráfico mostra as medidas sucessivas de glicemia capilar. Qual conduta deve ser priorizada?",
+    "enunciado": "Um usuário previamente orientado torna-se confuso na espera. Compare as glicemias seriadas e assinale a intervenção prioritária à luz do novo risco.",
     "opcoes": [
-      "Acionar avaliação imediata e manejo da hipoglicemia conforme protocolo",
       "Repetir a glicemia ao final da espera e manter a classificação",
       "Oferecer solução oral sem avaliar a segurança da deglutição",
-      "Priorizar apenas o preenchimento do prontuário"
+      "Corrigir a glicemia exclusivamente por via oral e só então avaliar o nível de consciência",
+      "Acionar avaliação imediata e manejo da hipoglicemia conforme protocolo",
+      "Confirmar o resultado apenas por exame laboratorial antes de iniciar o manejo, apesar dos sintomas e da tendência"
     ],
-    "correta": 0,
+    "correta": 3,
     "explicacao": "Confusão associada a glicemia baixa requer ação imediata. A segurança da via oral precisa ser avaliada.",
     "dificuldade": "avancada",
     "visual": {
@@ -551,12 +636,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "rede",
     "topico": "Gravidade comparada",
-    "enunciado": "Dois usuários chegam juntos. O primeiro relata dor intensa no tornozelo. O segundo tem dispneia, confusão e os dados do oxímetro abaixo. Qual fundamentação orienta a prioridade?",
+    "enunciado": "Dois usuários chegam simultaneamente e a triagem obtém os dados do oxímetro. O primeiro tem dor intensa no tornozelo e o segundo, dispneia com confusão. Qual critério determina a prioridade imediata?",
     "opcoes": [
       "Priorizar o primeiro exclusivamente pela intensidade da dor referida",
       "Priorizar o segundo pela ameaça respiratória e alteração de consciência",
       "Priorizar o primeiro porque a avaliação do segundo exige equipamento",
-      "Atender ambos pela ordem administrativa sem reclassificação"
+      "Usar o maior escore de dor para definir a prioridade e aguardar a confirmação da saturação antes de examinar o segundo usuário",
+      "Interpretar a saturação apenas em função da intensidade da dispneia referida, sem incorporar a alteração da consciência"
     ],
     "correta": 1,
     "explicacao": "Dispneia com baixa saturação e alteração de consciência indica ameaça imediata que supera o critério isolado de dor.",
@@ -616,14 +702,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "avaliacao",
     "topico": "Avaliação cardiovascular",
-    "enunciado": "Um homem com dor precordial irradiada para a mandíbula apresenta sudorese. Quais dados devem ser priorizados na avaliação à beira-leito enquanto se aciona o fluxo para dor torácica?",
+    "enunciado": "Um homem com dor precordial irradiada e sudorese chega à emergência. O ECG já foi solicitado. Assinale o conjunto de dados que permite avaliar a gravidade clínica enquanto o exame é providenciado.",
     "opcoes": [
-      "Sinais vitais, perfusão, consciência e características da dor",
       "Apenas refluxo prévio, última refeição e hábito intestinal",
       "Apenas antecedentes familiares e informações administrativas",
-      "Somente intensidade da dor, sem sinais vitais ou exame"
+      "Horário de início, antecedentes coronarianos e intensidade da dor, com aferição dos sinais vitais após receber o ECG",
+      "Sinais vitais, perfusão, consciência e características da dor",
+      "Frequência cardíaca, oximetria e antecedentes familiares, deixando a avaliação de perfusão para após o primeiro marcador cardíaco"
     ],
-    "correta": 0,
+    "correta": 3,
     "explicacao": "A avaliação inicial identifica instabilidade e caracteriza a queixa em paralelo ao encaminhamento diagnóstico previsto.",
     "dificuldade": "avancada",
     "visual": {
@@ -648,12 +735,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "avaliacao",
     "topico": "Escala de Glasgow",
-    "enunciado": "Após queda, o examinador reúne os achados na ficha interativa. Qual registro de Glasgow corresponde à melhor resposta em cada domínio?",
+    "enunciado": "Em exame sem interferência de sedação, o paciente apresenta as três melhores respostas da ficha. Assinale o registro completo que atribui um escore a cada domínio e o total correspondente.",
     "opcoes": [
       "E4 V4 M6, total 14",
       "E3 V4 M6, total 13",
       "E3 V3 M5, total 11",
-      "E2 V4 M6, total 12"
+      "E3 V4 M5, total 12",
+      "E3 V5 M6, total 14"
     ],
     "correta": 1,
     "explicacao": "Abertura ao som vale 3, conversa confusa vale 4 e obediência a comandos vale 6.",
@@ -680,90 +768,189 @@ window.BANCO_QUESTOES = [
   {
     "tema": "avaliacao",
     "topico": "XABCDE",
-    "enunciado": "Após colisão, adulto apresenta hemorragia externa volumosa em membro inferior, fala espontaneamente e tem expansão torácica simétrica. Considerando o XABCDE, qual intervenção tem prioridade?",
+    "enunciado": "Uma vítima de colisão responde verbalmente, tem expansão torácica simétrica e apresenta perda sanguínea externa volumosa em um membro. Antes de avançar no XABCDE, qual ação reduz o risco imediato identificado?",
     "opcoes": [
-      "Avaliar pupilas e calcular Glasgow.",
-      "Obter história AMPLA antes da intervenção.",
-      "Controlar imediatamente a hemorragia externa ameaçadora à vida.",
-      "Realizar exame secundário completo antes de controlar o sangramento."
+      "Avaliar pupilas e calcular Glasgow",
+      "Obter história AMPLA antes da intervenção",
+      "Obter acesso venoso e iniciar reposição antes de interromper o sangramento visível",
+      "Completar a avaliação do componente B e então retornar ao membro para quantificar a perda",
+      "Controlar imediatamente a hemorragia externa ameaçadora à vida"
     ],
-    "correta": 2,
+    "correta": 4,
     "explicacao": "O X precede a avaliação de via aérea quando há hemorragia externa exsanguinante.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "image",
+      "image": "membro",
+      "title": "Inspeção na avaliação primária",
+      "entries": [
+        [
+          "Membro inferior",
+          "Hemorragia externa volumosa"
+        ],
+        [
+          "Voz",
+          "Preservada"
+        ],
+        [
+          "Tórax",
+          "Expansão simétrica"
+        ]
+      ]
+    }
   },
   {
     "tema": "avaliacao",
     "topico": "Avaliação inicial e secundária",
-    "enunciado": "Após controle de hemorragia e avaliação respiratória e circulatória, vítima de trauma abre os olhos à dor, emite sons incompreensíveis e retira o membro ao estímulo doloroso. Na etapa D, qual registro é correto?",
+    "enunciado": "Depois de avaliar as ameaças imediatas à circulação e à ventilação, a equipe documenta abertura ocular apenas à pressão, emissão de sons e retirada em flexão normal. Qual registro da etapa D combina adequadamente o escore e a avaliação complementar?",
     "opcoes": [
-      "E2 V2 M4 = 8, com avaliação pupilar e glicemia.",
-      "E2 V3 M4 = 9, com avaliação pupilar.",
-      "E3 V2 M5 = 10, com avaliação glicêmica.",
-      "E2 V2 M5 = 9, com avaliação pupilar."
+      "E2 V3 M4 = 9, com avaliação pupilar",
+      "E3 V2 M5 = 10, com avaliação glicêmica",
+      "E2 V2 M4 = 8, com avaliação pupilar e glicemia",
+      "E2 V2 M3 = 7, com exame pupilar e glicemia",
+      "E3 V2 M4 = 9, com avaliação pupilar e glicemia"
     ],
-    "correta": 0,
+    "correta": 2,
     "explicacao": "Abertura à dor = 2; sons incompreensíveis = 2; retirada = 4. Total 8. A etapa D inclui avaliação neurológica breve.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Registro do componente D",
+      "entries": [
+        [
+          "Olhos",
+          "Abertura à pressão"
+        ],
+        [
+          "Verbal",
+          "Sons incompreensíveis"
+        ],
+        [
+          "Resposta motora",
+          "Retirada em flexão normal"
+        ]
+      ]
+    }
   },
   {
     "tema": "avaliacao",
     "topico": "Avaliação inicial e secundária",
-    "enunciado": "Paciente politraumatizado apresenta temperatura de 35 °C após exposição para exame. Analise: I. Inspecionar regiões ainda não avaliadas. II. Cobrir regiões já examinadas e reduzir perda térmica. III. Manter exposição integral até terminar todos os exames complementares. Estão corretas:",
+    "enunciado": "Durante a etapa E, um politraumatizado recém-exposto apresenta temperatura de 35 °C. Julgue.\nI. A inspeção prossegue nas regiões ainda não examinadas.\nII. As regiões já avaliadas devem ser protegidas da perda de calor.\nIII. A exposição completa deve ser mantida até a realização de todos os exames de imagem.\nEstá correto o que se afirma em",
     "opcoes": [
-      "II e III.",
-      "I e III.",
-      "I, II e III.",
-      "I e II."
+      "II e III",
+      "I e II",
+      "I e III",
+      "II, apenas",
+      "I, II e III"
     ],
-    "correta": 3,
+    "correta": 1,
     "explicacao": "A exposição deve permitir identificação de lesões sem prolongar desnecessariamente a perda de calor; hipotermia agrava coagulopatia.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Controle térmico no trauma",
+      "entries": [
+        [
+          "Temperatura medida",
+          "35 °C"
+        ],
+        [
+          "Exame",
+          "Exposição em andamento"
+        ],
+        [
+          "Ambiente",
+          "Sala de trauma"
+        ]
+      ]
+    }
   },
   {
     "tema": "avaliacao",
     "topico": "Avaliação inicial e secundária",
-    "enunciado": "Vítima de acidente apresenta amputação parcial com sangramento pulsátil volumoso, fala frases completas e mantém expansão torácica bilateral. No CABCDE, qual prioridade se justifica?",
+    "enunciado": "Na abordagem CABCDE, uma amputação parcial ainda sangra de forma pulsátil. O paciente fala frases completas e a ventilação é bilateral. Assinale a conduta condizente com a sequência de prioridades.",
     "opcoes": [
-      "Controlar hemorragia catastrófica imediatamente, antes de prosseguir com a sequência.",
-      "Concluir exame cervical e neurológico antes de controlar a hemorragia.",
-      "Priorizar oxigênio e adiar controle hemorrágico até obter pressão arterial.",
-      "Iniciar avaliação secundária para localizar todas as lesões."
+      "Controlar hemorragia catastrófica imediatamente, antes de prosseguir com a sequência",
+      "Concluir exame cervical e neurológico antes de controlar a hemorragia",
+      "Priorizar oxigênio e adiar controle hemorrágico até obter pressão arterial",
+      "Completar o C de circulação com pulso arterial e acesso venoso, deixando o controle local para depois da reposição",
+      "Iniciar exame de imagem da extremidade após o primeiro conjunto de sinais vitais e controlar a hemorragia ao retornar"
     ],
     "correta": 0,
     "explicacao": "Hemorragia externa exsanguinante pode causar morte rapidamente e deve ser controlada na etapa inicial.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "image",
+      "image": "membro",
+      "title": "Avaliação imediatamente após o acidente",
+      "entries": [
+        [
+          "Extremidade",
+          "Amputação parcial e sangramento pulsátil"
+        ],
+        [
+          "Via aérea",
+          "Fala preservada"
+        ],
+        [
+          "Ventilação",
+          "Expansão bilateral"
+        ]
+      ]
+    }
   },
   {
     "tema": "avaliacao",
     "topico": "Avaliação inicial e secundária",
-    "enunciado": "Durante avaliação secundária de vítima de colisão, ocorre queda abrupta da saturação e alteração da consciência. Qual conduta é indicada?",
+    "enunciado": "Pouco depois de iniciada a avaliação secundária, a vítima de colisão apresenta dessaturação súbita e alteração da consciência. Qual ação corresponde à natureza dinâmica da avaliação inicial?",
     "opcoes": [
-      "Completar história AMPLA antes de intervir.",
-      "Solicitar exames de imagem e manter a avaliação secundária.",
-      "Concluir exame dos membros para evitar perda de informações.",
-      "Interromper avaliação secundária e retornar à avaliação primária das ameaças à vida."
+      "Completar história AMPLA antes de intervir",
+      "Solicitar exames de imagem e manter a avaliação secundária",
+      "Voltar à etapa D pelo rebaixamento, adiando a avaliação da via aérea até excluir causa neurológica",
+      "Interromper avaliação secundária e retornar à avaliação primária das ameaças à vida",
+      "Repetir a oximetria e, se o número se confirmar, completar o exame segmentar enquanto se providencia a avaliação respiratória"
     ],
     "correta": 3,
     "explicacao": "A avaliação primária deve ser repetida diante de deterioração clínica; a avaliação secundária não precede estabilização.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "graph",
+      "title": "Saturação durante a avaliação secundária",
+      "unit": "%",
+      "entries": [
+        [
+          "Início",
+          97
+        ],
+        [
+          "3 min",
+          94
+        ],
+        [
+          "5 min",
+          83
+        ]
+      ]
+    }
   },
   {
     "tema": "avaliacao",
     "topico": "SAMPLE e alergias",
-    "enunciado": "Na avaliação secundária de um adulto estabilizado, o prontuário descreve urticária após administração antiga de antibiótico. Em qual campo do SAMPLE o achado deve ser registrado?",
+    "enunciado": "Na coleta do SAMPLE, constam urticária após antibiótico usado no passado, anti-hipertensivo diário e uma queda ocorrida há uma hora. Analise.\nI. Registrar a urticária relacionada ao antibiótico no campo A.\nII. Registrar o tratamento diário no campo M.\nIII. Registrar a circunstância da queda no campo de última ingestão.\nEstá correto o que se afirma em",
     "opcoes": [
-      "Alergias, com o medicamento e a reação relatada",
-      "Medicamentos em uso, como antibiótico de rotina",
-      "Última ingestão oral, como substância consumida",
-      "Eventos associados, como mecanismo do trauma atual"
+      "I e III, apenas",
+      "I e II, apenas",
+      "II e III, apenas",
+      "I, II e III",
+      "I, apenas"
     ],
-    "correta": 0,
-    "explicacao": "O campo A reúne alergias e reações relevantes para evitar reexposição indevida.",
+    "correta": 1,
+    "explicacao": "A corresponde a alergias, M aos medicamentos em uso e E aos eventos associados. A última ingestão é anotada em L.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
@@ -787,14 +974,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "avaliacao",
     "topico": "SAMPLE e antecedentes",
-    "enunciado": "A equipe encontra o cartão de identificação clínica apresentado na figura. O paciente informa que toma um anti-hipertensivo diariamente e que já teve um AVC. Qual informação pertence ao campo P do SAMPLE?",
+    "enunciado": "Ao organizar o histórico SAMPLE de um paciente após queda, a equipe encontra o cartão clínico representado na figura. Qual dado pertence ao campo de antecedentes pertinentes e não ao campo de medicamentos em uso?",
     "opcoes": [
       "O nome do medicamento em uso diário",
-      "O antecedente de AVC",
       "A hora da última refeição",
-      "O horário da queda"
+      "A dose e o horário habitual do anti-hipertensivo",
+      "O esquema terapêutico usado na manhã do trauma",
+      "O antecedente de AVC"
     ],
-    "correta": 1,
+    "correta": 4,
     "explicacao": "P representa antecedentes pertinentes. A medicação atual é registrada no campo M.",
     "dificuldade": "avancada",
     "visual": {
@@ -926,14 +1114,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "avaliacao",
     "topico": "Melhor resposta no Glasgow",
-    "enunciado": "O profissional observa abertura ocular espontânea, conversa orientada e cumprimento de comandos. Qual registro preserva os componentes e o total?",
+    "enunciado": "A abertura ocular é espontânea, o paciente responde de forma orientada e obedece a comandos. O prontuário apresenta cinco registros candidatos. Assinale a combinação que pontua corretamente os três componentes.",
     "opcoes": [
       "E4 V6 M5, total 15",
-      "E4 V5 M6, total 15",
       "E3 V5 M6, total 14",
-      "E4 V4 M6, total 14"
+      "E4 V5 M6, total 15",
+      "E4 V5 M5, total 14",
+      "E3 V4 M6, total 13"
     ],
-    "correta": 1,
+    "correta": 2,
     "explicacao": "As melhores respostas ocular, verbal e motora recebem 4, 5 e 6 pontos, respectivamente.",
     "dificuldade": "avancada",
     "visual": {
@@ -959,14 +1148,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "avaliacao",
     "topico": "Resposta neurológica mínima",
-    "enunciado": "Em avaliação válida, sem sedação nem impedimento para o exame, um paciente não abre os olhos, não verbaliza e não apresenta resposta motora ao estímulo apropriado. Qual total deve ser documentado?",
+    "enunciado": "Em um exame válido, o avaliador observa três domínios sem qualquer resposta e confirma que todos são testáveis. Assinale o registro numérico mínimo previsto pela escala.",
     "opcoes": [
+      "3, com um ponto para cada componente",
       "0, com zero em todos os componentes",
       "1, pela ausência de resposta global",
-      "3, com um ponto para cada componente",
-      "6, com dois pontos para cada componente"
+      "4, atribuindo dois pontos ao componente motor ausente",
+      "2, pontuando apenas olhos e resposta verbal"
     ],
-    "correta": 2,
+    "correta": 0,
     "explicacao": "O mínimo numérico da escala é E1 V1 M1, total 3, quando todos os componentes são testáveis.",
     "dificuldade": "avancada",
     "visual": {
@@ -991,14 +1181,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "avaliacao",
     "topico": "Componente não testável",
-    "enunciado": "O paciente intubado abre os olhos espontaneamente e obedece a comandos. Como registrar a avaliação de Glasgow?",
+    "enunciado": "Um paciente intubado está sem sedação, abre os olhos de forma espontânea e obedece a comandos. Assinale o registro que distingue uma limitação técnica de ausência de resposta ao estímulo.",
     "opcoes": [
-      "Documentar E4, M6 e verbal não testável por intubação",
       "Atribuir V1 e apresentar 11 como total plenamente comparável",
       "Presumir V5 e registrar total 15",
-      "Omitir todos os componentes até a extubação"
+      "Registrar E4 V1 M6 como total 11 para fins de comparação com uma avaliação verbal testável",
+      "Registrar E4 e M6 com estimativa verbal baseada em gestos e apresentar um total presumido",
+      "Documentar E4, M6 e verbal não testável por intubação"
     ],
-    "correta": 0,
+    "correta": 4,
     "explicacao": "O tubo impede testar o componente verbal. Os componentes observados devem ser documentados individualmente.",
     "dificuldade": "avancada",
     "visual": {
@@ -1024,15 +1215,16 @@ window.BANCO_QUESTOES = [
   {
     "tema": "avaliacao",
     "topico": "Componente ocular",
-    "enunciado": "Durante observação, o paciente mantém os olhos fechados em repouso e os abre ao chamado, antes de qualquer pressão. Qual pontuação ocular corresponde à melhor resposta?",
+    "enunciado": "Em duas verificações, o paciente abre os olhos apenas ao chamado e não estava com os olhos abertos espontaneamente. Qual associação entre achado e pontuação ocular é correta?",
     "opcoes": [
-      "E4",
-      "E3",
-      "E2",
-      "E1"
+      "E2, porque qualquer abertura induzida recebe dois pontos",
+      "E4, porque a pressão não foi necessária",
+      "E3, porque a abertura ocorre ao som",
+      "E1, porque não surgem movimentos oculares antes do chamado",
+      "ENT, porque o examinador não aplicou pressão"
     ],
-    "correta": 1,
-    "explicacao": "A abertura ao som recebe três pontos. O examinador registra a melhor resposta observada.",
+    "correta": 2,
+    "explicacao": "A abertura ao som corresponde a E3. E4 requer abertura espontânea, E2 exige estímulo por pressão e E1 indica ausência de abertura quando testável.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
@@ -1056,14 +1248,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "avaliacao",
     "topico": "Componente verbal",
-    "enunciado": "Um adulto mantém diálogo compreensível, mas informa local e mês incorretos. Considerando a melhor resposta verbal, qual registro é adequado?",
+    "enunciado": "Ao exame, a pessoa conversa em frases compreensíveis, mas erra o mês e o local em que se encontra. Qual registro verbal se aplica à melhor resposta descrita?",
     "opcoes": [
+      "V4, conversa confusa",
       "V5, conversa orientada",
       "V3, palavras sem conversa",
-      "V4, conversa confusa",
-      "V2, emissão apenas de sons"
+      "V1, porque não respondeu corretamente aos itens de orientação",
+      "V4 somente se houver emissão de palavras isoladas sem diálogo"
     ],
-    "correta": 2,
+    "correta": 0,
     "explicacao": "A conversa compreensível com desorientação caracteriza resposta verbal confusa, V4.",
     "dificuldade": "avancada",
     "visual": {
@@ -1089,15 +1282,16 @@ window.BANCO_QUESTOES = [
   {
     "tema": "avaliacao",
     "topico": "Soma dos componentes",
-    "enunciado": "Observe a ficha neurológica e assinale o total de Glasgow. Não há fatores que impeçam a avaliação.",
+    "enunciado": "As melhores respostas em cada domínio estão descritas na ficha. Para fins de comparação em avaliações seriadas, assinale a combinação e o total que correspondem aos achados.",
     "opcoes": [
-      "7 pontos",
-      "10 pontos",
-      "11 pontos",
-      "9 pontos"
+      "E2 V2 M4, total 8",
+      "E3 V3 M4, total 10",
+      "E2 V3 M5, total 10",
+      "E2 V3 M4, total 9",
+      "E3 V2 M3, total 8"
     ],
     "correta": 3,
-    "explicacao": "Abertura à pressão é E2, palavras isoladas são V3 e retirada em flexão normal é M4. A soma é 9.",
+    "explicacao": "A abertura à pressão vale 2, palavras isoladas valem 3 e retirada em flexão normal vale 4. Documentar os componentes preserva a informação quando totais iguais correspondem a respostas diferentes.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
@@ -1214,14 +1408,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "suporte",
     "topico": "Qualidade das compressões",
-    "enunciado": "Durante treinamento de RCP, o dispositivo registra profundidade e frequência abaixo. Qual correção atende aos parâmetros usuais para adultos?",
+    "enunciado": "Uma estação de treinamento de RCP registra simultaneamente frequência, profundidade e retorno torácico. Qual ajuste corrige os três desvios observados no visor?",
     "opcoes": [
       "Manter 136 compressões por minuto e aumentar a profundidade para 8 cm",
       "Reduzir para 80 por minuto e usar 4 cm de profundidade",
-      "Ajustar para 100 a 120 compressões por minuto, profundidade de cerca de 5 a 6 cm e retorno completo",
-      "Manter a profundidade atual e aumentar a frequência para 150 por minuto"
+      "Ajustar para 100 a 120/min, manter 3,8 cm de profundidade e eliminar o apoio residual",
+      "Ajustar para 100 a 120/min, aprofundar para 5 a 6 cm e manter leve pressão durante o retorno para estabilizar as mãos",
+      "Ajustar para 100 a 120 compressões por minuto, profundidade de cerca de 5 a 6 cm e retorno completo"
     ],
-    "correta": 2,
+    "correta": 4,
     "explicacao": "Compressões eficazes em adultos combinam frequência de 100 a 120 por minuto, profundidade adequada e retorno completo do tórax.",
     "dificuldade": "avancada",
     "visual": {
@@ -1246,17 +1441,36 @@ window.BANCO_QUESTOES = [
   {
     "tema": "suporte",
     "topico": "Qualidade da RCP",
-    "enunciado": "Durante RCP em adulto, a equipe registra 115 compressões/min, profundidade de 4 cm e apoio residual sobre o tórax entre compressões. Qual ajuste melhora a qualidade?",
+    "enunciado": "Durante RCP adulta, a frequência é de 115/min, a profundidade média é de 4 cm e a equipe mantém peso sobre o esterno ao aliviar a pressão. Assinale a correção que mantém o parâmetro já adequado e ajusta os demais.",
     "opcoes": [
-      "Reduzir frequência para 80/min e manter profundidade.",
-      "Aumentar profundidade para 7 cm, mantendo apoio residual.",
-      "Manter profundidade e aumentar frequência para 140/min.",
-      "Manter frequência, atingir aproximadamente 5–6 cm e permitir retorno completo do tórax."
+      "Reduzir frequência para 80/min e manter profundidade",
+      "Aumentar profundidade para 7 cm, mantendo apoio residual",
+      "Manter frequência, atingir aproximadamente 5–6 cm e permitir retorno completo do tórax",
+      "Manter 115/min e liberar o retorno, preservando 4 cm para evitar lesão torácica",
+      "Manter 115/min e aprofundar até cerca de 5–6 cm, permitindo retorno parcial para reduzir pausas"
     ],
-    "correta": 3,
+    "correta": 2,
     "explicacao": "A frequência de 100–120/min está adequada; profundidade e retorno torácico precisam de correção.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Feedback durante RCP",
+      "entries": [
+        [
+          "Frequência",
+          "115 compressões/min"
+        ],
+        [
+          "Profundidade média",
+          "4 cm"
+        ],
+        [
+          "Descompressão",
+          "Apoio residual entre compressões"
+        ]
+      ]
+    }
   },
   {
     "tema": "suporte",
@@ -1297,62 +1511,146 @@ window.BANCO_QUESTOES = [
   {
     "tema": "suporte",
     "topico": "suporte",
-    "enunciado": "Durante RCP, dispositivo de feedback mostra 110 compressões/min, profundidade de 5,5 cm e retorno incompleto em 40% das compressões. Qual correção é indicada?",
+    "enunciado": "O feedback da RCP mostra 110 compressões/min, profundidade de 5,5 cm e retorno incompleto em 40% delas. Julgue.\nI. A frequência encontra-se na faixa usual para adultos.\nII. A profundidade requer redução para cerca de 4 cm.\nIII. O apoio residual deve ser reduzido para permitir retorno completo.\nEstá correto o que se afirma em",
     "opcoes": [
-      "Aumentar frequência para 130/min.",
-      "Reduzir profundidade para 4 cm.",
-      "Eliminar apoio residual entre compressões, mantendo frequência e profundidade.",
-      "Reduzir frequência para 85/min."
+      "I e II, apenas",
+      "II e III, apenas",
+      "I, II e III",
+      "I e III, apenas",
+      "I, apenas"
     ],
-    "correta": 2,
-    "explicacao": "Frequência e profundidade estão adequadas para adulto; o retorno completo favorece enchimento cardíaco.",
+    "correta": 3,
+    "explicacao": "Frequência de 110/min e profundidade de 5,5 cm são compatíveis com as metas usuais em adultos. O retorno incompleto prejudica o enchimento entre compressões.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Parâmetros do compressor",
+      "entries": [
+        [
+          "Frequência",
+          "110/min"
+        ],
+        [
+          "Profundidade",
+          "5,5 cm"
+        ],
+        [
+          "Retorno incompleto",
+          "40% das compressões"
+        ]
+      ]
+    }
   },
   {
     "tema": "suporte",
     "topico": "suporte",
-    "enunciado": "Adulto inconsciente, sem pulso, apresenta atividade elétrica caótica, irregular, sem complexos QRS identificáveis. Qual interpretação orienta o atendimento?",
+    "enunciado": "Um adulto está sem pulso e o traçado, após conferência dos cabos, mostra atividade irregular e caótica sem QRS identificáveis. Qual par ritmo–conduta é compatível com a análise?",
     "opcoes": [
-      "Fibrilação ventricular: desfibrilação e RCP conforme algoritmo.",
-      "Atividade elétrica sem pulso: adrenalina sem indicação de choque.",
-      "Taquicardia ventricular com pulso: cardioversão sincronizada.",
-      "Assistolia: desfibrilação imediata."
+      "Atividade elétrica sem pulso: adrenalina sem indicação de choque",
+      "Taquicardia ventricular com pulso: cardioversão sincronizada",
+      "Fibrilação ventricular: desfibrilação e RCP conforme algoritmo",
+      "Fibrilação ventricular, com cardioversão sincronizada antes de retomar RCP",
+      "Taquicardia ventricular sem pulso, identificada pela presença de complexos largos regulares"
     ],
-    "correta": 0,
+    "correta": 2,
     "explicacao": "A fibrilação ventricular é ritmo chocável; assistolia e AESP não são.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Leitura do monitor durante a parada",
+      "entries": [
+        [
+          "Complexos QRS",
+          "Não identificáveis"
+        ],
+        [
+          "Traçado",
+          "Caótico e irregular"
+        ],
+        [
+          "Pulso central",
+          "Ausente"
+        ],
+        [
+          "Cabos",
+          "Conferidos"
+        ]
+      ]
+    }
   },
   {
     "tema": "suporte",
     "topico": "suporte",
-    "enunciado": "Em PCR adulta, o DEA identifica ritmo chocável e administra choque. Não há sinais evidentes de retorno da circulação. Qual ação deve ocorrer imediatamente?",
+    "enunciado": "Compare duas etapas do atendimento. O DEA acabou de administrar o primeiro choque e nenhum sinal de circulação surgiu. A próxima análise será anunciada pelo aparelho. Assinale a conduta que minimiza o tempo sem compressões.",
     "opcoes": [
-      "Verificar pulso carotídeo por 30 segundos.",
-      "Retomar compressões e seguir o ciclo de RCP até nova análise indicada.",
-      "Realizar nova análise do DEA sem compressões intermediárias.",
-      "Administrar ventilações isoladas durante dois minutos."
+      "Retomar compressões e seguir o ciclo de RCP até nova análise indicada",
+      "Verificar pulso carotídeo por 30 segundos",
+      "Realizar nova análise do DEA sem compressões intermediárias",
+      "Fazer nova análise imediatamente após o choque para confirmar que o ritmo deixou de ser chocável",
+      "Checar pulso imediatamente após cada choque e retomar compressões apenas após confirmação do ritmo pelo DEA"
     ],
-    "correta": 1,
+    "correta": 0,
     "explicacao": "Após choque, retoma-se RCP imediatamente, minimizando interrupções, salvo sinais claros de retorno da circulação.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Sequência do DEA",
+      "entries": [
+        [
+          "Análise",
+          "Ritmo chocável"
+        ],
+        [
+          "Descarga",
+          "Primeiro choque aplicado"
+        ],
+        [
+          "Sinais de retorno circulatório",
+          "Ausentes"
+        ]
+      ]
+    }
   },
   {
     "tema": "suporte",
     "topico": "suporte",
-    "enunciado": "Durante atendimento de adulto inconsciente, o DEA informa choque não indicado. O paciente permanece sem pulso e sem respiração normal. Qual interpretação é correta?",
+    "enunciado": "O DEA informa “choque não indicado” em uma pessoa inconsciente, sem respiração normal e sem pulso detectável na avaliação breve. Qual conclusão deve orientar o próximo ciclo?",
     "opcoes": [
-      "O aviso confirma retorno da circulação espontânea.",
-      "O DEA identificou necessariamente assistolia, excluindo AESP.",
-      "A ausência de indicação de choque não exclui PCR; deve-se continuar RCP conforme protocolo.",
-      "A análise do DEA substitui a avaliação clínica do retorno da circulação."
+      "O aviso confirma retorno da circulação espontânea",
+      "O DEA identificou necessariamente assistolia, excluindo AESP",
+      "Interpretar o aviso como confirmação de AESP e adiar compressões até identificar a causa reversível",
+      "A ausência de indicação de choque não exclui PCR; deve-se continuar RCP conforme protocolo",
+      "Iniciar ventilação isolada por um ciclo e repetir a análise antes de decidir se há parada circulatória"
     ],
-    "correta": 2,
+    "correta": 3,
     "explicacao": "O DEA distingue ritmos chocáveis dos não chocáveis; assistolia e AESP exigem RCP e manejo conforme algoritmo.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Observação durante uso do DEA",
+      "entries": [
+        [
+          "Mensagem",
+          "Choque não indicado"
+        ],
+        [
+          "Consciência",
+          "Ausente"
+        ],
+        [
+          "Pulso",
+          "Não identificado"
+        ],
+        [
+          "Respiração",
+          "Anormal"
+        ]
+      ]
+    }
   },
   {
     "tema": "suporte",
@@ -1402,14 +1700,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "suporte",
     "topico": "Assistolia confirmada",
-    "enunciado": "Em paciente sem pulso, o traçado permanece em linha de base após checagem dos cabos, ganho e derivações. Qual conduta se alinha ao algoritmo?",
+    "enunciado": "O gráfico mostra o traçado depois de verificados eletrodos, ganho e derivações. A pessoa permanece sem pulso. Assinale a conduta compatível com o ritmo confirmado.",
     "opcoes": [
-      "Manter RCP, administrar adrenalina conforme protocolo e buscar causas reversíveis",
       "Desfibrilar de imediato e repetir choques a cada ciclo",
       "Realizar cardioversão sincronizada e observar o pulso",
-      "Suspender compressões para obter ECG de doze derivações"
+      "Tratar como fibrilação ventricular fina pela falta de complexos QRS e aplicar choque imediato",
+      "Administrar adrenalina e atrasar a retomada das compressões até reavaliar a resposta farmacológica",
+      "Manter RCP, administrar adrenalina conforme protocolo e buscar causas reversíveis"
     ],
-    "correta": 0,
+    "correta": 4,
     "explicacao": "Assistolia confirmada é ritmo não chocável. RCP e busca de causas reversíveis permanecem centrais.",
     "dificuldade": "avancada",
     "visual": {
@@ -1509,14 +1808,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "suporte",
     "topico": "Tamponamento e PCR",
-    "enunciado": "Após trauma penetrante, o ultrassom feito sem prolongar a pausa mostra líquido pericárdico em paciente que evolui para AESP. Qual hipótese reversível deve ser comunicada à equipe?",
+    "enunciado": "Em parada após trauma penetrante, um ultrassom obtido durante a pausa já programada mostra líquido no compartimento ilustrado. O ritmo é organizado, sem pulso. Qual causa reversível tem maior apoio nos dados?",
     "opcoes": [
+      "Tamponamento cardíaco",
       "Hipoglicemia isolada",
       "Hipotermia ambiental",
-      "Trombose coronariana isolada",
-      "Tamponamento cardíaco"
+      "Pneumotórax hipertensivo, porque o ritmo organizado indica pressão pleural elevada",
+      "Hipovolemia isolada, porque o líquido pericárdico é insuficiente para levantar suspeita de obstrução ao enchimento"
     ],
-    "correta": 3,
+    "correta": 0,
     "explicacao": "Nesse contexto, líquido pericárdico associado a colapso circulatório sugere tamponamento e demanda intervenção da equipe de trauma.",
     "dificuldade": "avancada",
     "visual": {
@@ -1538,14 +1838,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "suporte",
     "topico": "Ventilação após via aérea avançada",
-    "enunciado": "Durante RCP adulta com tubo confirmado, a equipe ventila 22 vezes por minuto. Qual ajuste é adequado?",
+    "enunciado": "O paciente adulto foi intubado, o tubo está confirmado e as compressões prosseguem. A série do gráfico mostra a ventilação que a equipe vem oferecendo. Qual ajuste é apropriado?",
     "opcoes": [
-      "Manter compressões contínuas e ventilar cerca de 10 vezes por minuto",
       "Interromper após 15 compressões e administrar 5 ventilações",
       "Aumentar a frequência de ventilação para 30 por minuto",
-      "Suspender toda ventilação até o retorno de pulso"
+      "Manter compressões contínuas e ventilar a cada três segundos para corrigir a hipoxemia",
+      "Manter compressões contínuas e ventilar cerca de 10 vezes por minuto",
+      "Voltar à proporção de 30:2 e interromper as compressões a cada duas ventilações, apesar da via aérea avançada"
     ],
-    "correta": 0,
+    "correta": 3,
     "explicacao": "Com via aérea avançada, usa-se em geral uma ventilação a cada seis segundos, com compressões contínuas e evitando hiperventilação.",
     "dificuldade": "avancada",
     "visual": {
@@ -1608,15 +1909,16 @@ window.BANCO_QUESTOES = [
   {
     "tema": "suporte",
     "topico": "Segurança na desfibrilação",
-    "enunciado": "O DEA recomenda choque. Uma pessoa ainda apoia a mão sobre o tórax. Qual passo é indispensável antes de acionar o choque?",
+    "enunciado": "O aparelho recomenda descarga, mas a inspeção mostra um profissional ainda em contato com o tórax. Assinale a ação de segurança que deve ocorrer entre a recomendação e a aplicação do choque.",
     "opcoes": [
-      "Autorizar o choque mantendo a mão do compressor no tórax",
-      "Remover os eletrodos antes de acionar o DEA",
       "Anunciar o afastamento, conferir visualmente que ninguém toca o paciente e então aplicar o choque",
-      "Solicitar que todos se afastem apenas após o choque"
+      "Aplicar a descarga após o aviso verbal se o compressor estiver protegido por luvas de procedimento",
+      "Dar aviso verbal e acionar a descarga com a mão do compressor ainda em contato com o tórax, desde que ninguém mais o toque",
+      "Aguardar o compressor levantar a mão e disparar sem conferir outras pessoas perto do leito",
+      "Verificar o afastamento antes da análise e assumir que ele permanece válido até a descarga"
     ],
-    "correta": 2,
-    "explicacao": "A verificação visual do afastamento reduz a exposição da equipe e deve preceder a descarga.",
+    "correta": 0,
+    "explicacao": "A equipe deve anunciar e verificar o afastamento efetivo antes da descarga, reduzindo exposição acidental e mantendo a pausa curta.",
     "dificuldade": "avancada",
     "visual": {
       "type": "image",
@@ -1637,14 +1939,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "suporte",
     "topico": "Obstrução de via aérea",
-    "enunciado": "Uma adulta não gestante permanece consciente após engasgo, mas não consegue falar nem tossir eficazmente. Conforme suporte básico atual, qual sequência deve ser iniciada?",
+    "enunciado": "Durante uma refeição, uma adulta não gestante mantém-se responsiva e apresenta os achados do painel. Qual sequência corresponde à intervenção inicial em obstrução grave da via aérea por corpo estranho?",
     "opcoes": [
-      "Alternar cinco golpes dorsais e cinco compressões abdominais, acionando ajuda",
       "Estimular somente tosse mesmo após constatar que ela é ineficaz",
       "Fazer varredura digital às cegas antes de pedir ajuda",
-      "Iniciar compressões torácicas de RCP com a pessoa em pé e responsiva"
+      "Acionar ajuda e alternar cinco golpes dorsais com duas ventilações de resgate enquanto ela está em pé",
+      "Alternar cinco golpes dorsais e cinco compressões abdominais, acionando ajuda",
+      "Acionar ajuda e fazer apenas compressões abdominais contínuas, sem intercalar golpes dorsais"
     ],
-    "correta": 0,
+    "correta": 3,
     "explicacao": "Os sinais indicam obstrução grave. Para adultos conscientes, a sequência atual inclui golpes dorsais alternados com compressões abdominais.",
     "dificuldade": "avancada",
     "visual": {
@@ -1669,12 +1972,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "suporte",
     "topico": "Reconhecimento da PCR",
-    "enunciado": "Uma pessoa torna-se inconsciente em sala de espera. Apresenta apenas gasping, e o profissional não identifica pulso em até 10 segundos. Qual é a conduta?",
+    "enunciado": "Um profissional encontra uma pessoa inconsciente, com movimentos respiratórios espaçados e sem pulso identificável na checagem de até dez segundos. Qual combinação de ações deve ser priorizada?",
     "opcoes": [
       "Considerar o gasping ventilação suficiente e aguardar",
       "Acionar resposta de emergência, iniciar RCP e solicitar DEA",
       "Administrar líquidos por via oral antes de reavaliar",
-      "Manter observação até que a respiração cesse totalmente"
+      "Acionar a equipe e iniciar ventilações isoladas, deixando as compressões para depois da confirmação pelo DEA",
+      "Pedir o DEA e reavaliar o pulso por mais 30 segundos para distinguir baixo débito de parada antes de iniciar compressões"
     ],
     "correta": 1,
     "explicacao": "Gasping não é respiração normal. Inconsciência, respiração anormal e ausência de pulso indicam RCP imediata.",
@@ -1701,15 +2005,16 @@ window.BANCO_QUESTOES = [
   {
     "tema": "suporte",
     "topico": "Conduta pós-choque",
-    "enunciado": "O desfibrilador aplicou um choque por fibrilação ventricular. O cronômetro indica o momento imediatamente posterior, sem sinais de retorno circulatório. Qual ação é indicada?",
+    "enunciado": "Em uma PCR por fibrilação ventricular, a equipe já reiniciou as compressões após a descarga. Sem sinais de retorno circulatório, quando deve ocorrer a próxima análise prevista no algoritmo?",
     "opcoes": [
-      "Fazer checagem prolongada de pulso antes de retomar compressões",
-      "Aplicar uma série automática de três novos choques sem reanalisar",
-      "Retomar compressões imediatamente e seguir o ciclo de RCP",
-      "Pausar a assistência para registrar os parâmetros do choque"
+      "Imediatamente após o primeiro bloco de 30 compressões",
+      "Após 30 segundos de RCP, desde que não haja sinais de circulação",
+      "No meio do ciclo de dois minutos, assim que as pás puderem ser levantadas",
+      "Somente após cinco minutos de compressões, mesmo com o desfibrilador pronto para analisar",
+      "Ao término de aproximadamente dois minutos de RCP, reservando a pausa para a análise"
     ],
-    "correta": 2,
-    "explicacao": "Após o choque, retomam-se as compressões imediatamente. A reavaliação do ritmo é feita no momento previsto pelo algoritmo.",
+    "correta": 4,
+    "explicacao": "Após o choque, a RCP é retomada de imediato e a análise de rotina ocorre ao fim do ciclo de cerca de dois minutos. A equipe evita pausas desnecessárias e acompanha sinais de retorno circulatório.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
@@ -1733,14 +2038,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "suporte",
     "topico": "Ritmo organizado sem perfusão",
-    "enunciado": "Durante uma pausa programada da RCP, surge ritmo organizado. O traçado arterial segue sem pulsatividade e não se palpa pulso. Qual resposta é adequada?",
+    "enunciado": "Na pausa programada da RCP, o ECG mostra complexos organizados. Confira o traçado arterial no gráfico e considere que a palpação central foi negativa. Qual diagnóstico operacional e ação decorrem desses dados?",
     "opcoes": [
       "Manter observação porque ritmo organizado confirma circulação espontânea",
       "Aplicar choque só porque o traçado elétrico mudou",
-      "Adiar compressões até medir a pressão com manguito",
-      "Retomar as compressões e tratar como AESP"
+      "Retomar as compressões e tratar como AESP",
+      "Retorno circulatório com pressão baixa, com pausa prolongada para validar o cateter arterial",
+      "Ritmo organizado presumivelmente perfusor, com ventilação isolada enquanto se aguarda uma medida pelo manguito"
     ],
-    "correta": 3,
+    "correta": 2,
     "explicacao": "A atividade elétrica por si só não comprova perfusão. Sem pulso e sem pulsatividade, a RCP deve ser retomada.",
     "dificuldade": "avancada",
     "visual": {
@@ -1770,14 +2076,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "Conversão de dose e vazão",
-    "enunciado": "Confira a prescrição simulada de noradrenalina. Qual vazão corresponde à dose prescrita, considerando o volume final informado?",
+    "enunciado": "Na dupla checagem de uma prescrição de noradrenalina, a dose está em mcg/kg/min e o painel informa peso e concentração após diluição. Assinale a vazão em mL/h a ser programada com o volume final indicado.",
     "opcoes": [
-      "18 mL/h",
       "9 mL/h",
+      "18 mL/h",
       "12 mL/h",
-      "24 mL/h"
+      "6 mL/h",
+      "30 mL/h"
     ],
-    "correta": 0,
+    "correta": 1,
     "explicacao": "A solução tem 20 mcg/mL. A dose de 0,12 × 50 = 6 mcg/min equivale a 360 mcg/h, ou 18 mL/h.",
     "dificuldade": "avancada",
     "visual": {
@@ -1839,17 +2146,36 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "Drogas vasoativas",
-    "enunciado": "Paciente com choque séptico permanece hipotenso após reposição inicial individualizada. A noradrenalina é titulada e a PAM chega a 67 mmHg, porém persistem sinais de hipoperfusão e disfunção cardíaca documentada. Qual fármaco pode ser considerado pela equipe médica como suporte inotrópico adicional?",
+    "enunciado": "Após reposição inicial e titulação de noradrenalina, um paciente em choque séptico tem PAM de 67 mmHg. O ecocardiograma mostra disfunção ventricular e persistem extremidades frias e baixa diurese. Entre as opções, qual fármaco tem o perfil inotrópico para o objetivo descrito?",
     "opcoes": [
-      "Dobutamina.",
-      "Vasopressina.",
-      "Fenilefrina.",
-      "Nitroglicerina."
+      "Vasopressina",
+      "Fenilefrina",
+      "Dobutamina",
+      "Nitroprussiato de sódio",
+      "Esmolol"
     ],
-    "correta": 0,
+    "correta": 2,
     "explicacao": "A dobutamina pode ser considerada em disfunção cardíaca com hipoperfusão persistente apesar de volume e pressão adequados; requer monitorização.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Reavaliação após noradrenalina",
+      "entries": [
+        [
+          "PAM",
+          "67 mmHg"
+        ],
+        [
+          "Ecocardiograma",
+          "Disfunção ventricular"
+        ],
+        [
+          "Perfusão",
+          "Extremidades frias e diurese baixa"
+        ]
+      ]
+    }
   },
   {
     "tema": "dva",
@@ -1887,59 +2213,118 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "dva",
-    "enunciado": "No choque séptico, a equipe considera associar um vasopressor não adrenérgico à noradrenalina. Qual associação fármaco–mecanismo está correta?",
+    "enunciado": "Ao revisar o plano de um paciente em choque séptico, a equipe busca um vasopressor adjuvante cuja ação vascular não dependa de receptores adrenérgicos. Assinale a associação correta entre fármaco e mecanismo.",
     "opcoes": [
-      "Dobutamina — agonismo V1 vascular.",
-      "Vasopressina — ativação de receptores V1a e vasoconstrição.",
-      "Milrinona — agonismo alfa-1 direto.",
-      "Nitroprussiato — ativação de receptores V1a."
+      "Dobutamina — agonismo V1 vascular",
+      "Milrinona — agonismo alfa-1 direto",
+      "Norepinefrina — ativação predominante de receptores V1a no músculo liso vascular",
+      "Vasopressina — ativação de receptores V1a e vasoconstrição",
+      "Fenilefrina — agonismo de receptores V2 como mecanismo principal da vasoconstrição"
     ],
-    "correta": 1,
+    "correta": 3,
     "explicacao": "A vasopressina promove vasoconstrição por receptores V1a, por mecanismo distinto dos agonistas adrenérgicos.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Objetivo clínico da associação",
+      "entries": [
+        [
+          "Medicação em uso",
+          "Noradrenalina"
+        ],
+        [
+          "Efeito desejado",
+          "Vasoconstrição adicional"
+        ],
+        [
+          "Mecanismo procurado",
+          "Independente de receptores adrenérgicos"
+        ]
+      ]
+    }
   },
   {
     "tema": "dva",
     "topico": "dva",
-    "enunciado": "Durante PCR adulta em assistolia, acesso venoso está disponível. Qual prescrição é compatível com o algoritmo de suporte avançado?",
+    "enunciado": "Assistolia foi confirmada após checagem do monitor em uma PCR adulta. A equipe mantém compressões e já dispõe de acesso venoso. Assinale a prescrição compatível com esse momento do algoritmo.",
     "opcoes": [
-      "Amiodarona 300 mg como primeira droga para assistolia.",
-      "Atropina 1 mg a cada 3–5 minutos como rotina.",
-      "Adrenalina 1 mg IV/IO somente após três choques.",
-      "Adrenalina 1 mg IV/IO o quanto antes, repetida a cada 3–5 minutos."
+      "Amiodarona 300 mg como primeira droga para assistolia",
+      "Atropina 1 mg a cada 3–5 minutos como rotina",
+      "Adrenalina 1 mg IV/IO somente após completar o primeiro ciclo, ainda que o acesso já esteja funcionando",
+      "Adrenalina 1 mg IV/IO o quanto antes, repetida a cada 3–5 minutos",
+      "Adrenalina 1 mg IV/IO a cada dois minutos, sincronizada com todas as checagens de ritmo"
     ],
     "correta": 3,
     "explicacao": "Na assistolia, adrenalina deve ser administrada precocemente durante RCP, sem indicação de desfibrilação para esse ritmo.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Ficha de ressuscitação",
+      "entries": [
+        [
+          "Ritmo confirmado",
+          "Assistolia"
+        ],
+        [
+          "Acesso intravenoso",
+          "Funcionante"
+        ],
+        [
+          "Compressões",
+          "Em andamento"
+        ]
+      ]
+    }
   },
   {
     "tema": "dva",
     "topico": "dva",
-    "enunciado": "Paciente com baixo débito cardíaco recebe prescrição de milrinona. Qual combinação de mecanismo e efeito adverso merece atenção?",
+    "enunciado": "Para uma pessoa com baixo débito cardíaco, a prescrição inclui milrinona. Ao planejar a vigilância, a equipe deve relacionar o mecanismo farmacológico ao efeito hemodinâmico. Qual combinação está correta?",
     "opcoes": [
-      "Inibição da fosfodiesterase 3, aumento da contratilidade e vasodilatação, com risco de hipotensão.",
-      "Agonismo V1a, vasoconstrição e risco predominante de hipertensão.",
-      "Bloqueio beta-1, redução da contratilidade e bradicardia.",
-      "Agonismo alfa-1 seletivo, aumento da resistência vascular sem efeito inotrópico."
+      "Agonismo V1a, vasoconstrição e risco predominante de hipertensão",
+      "Inibição da fosfodiesterase 3, aumento da contratilidade e vasodilatação, com risco de hipotensão",
+      "Bloqueio beta-1, redução da contratilidade e bradicardia",
+      "Inibição da fosfodiesterase 3, vasoconstrição periférica e risco de elevação da pós-carga",
+      "Agonismo beta-1 direto, inotropia sem vasodilatação clinicamente relevante e risco predominante de bradicardia"
     ],
-    "correta": 0,
+    "correta": 1,
     "explicacao": "A milrinona é inodilatadora por inibição da PDE3; hipotensão e arritmias são riscos relevantes.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "image",
+      "image": "equipamento",
+      "title": "Monitorização no baixo débito",
+      "entries": [
+        [
+          "Infusão prescrita",
+          "Milrinona"
+        ],
+        [
+          "Objetivo",
+          "Suporte inotrópico"
+        ],
+        [
+          "Acompanhar",
+          "Pressão arterial e ritmo"
+        ]
+      ]
+    }
   },
   {
     "tema": "dva",
     "topico": "dva",
-    "enunciado": "Durante infusão de dobutamina, frequência cardíaca aumenta de 92 para 148 bpm, com extrassístoles frequentes e queda da pressão. Qual resposta de enfermagem é adequada?",
+    "enunciado": "Após aumento prescrito da dobutamina, a frequência sobe de 92 para 148 bpm, com ectopias e queda de pressão. Qual conduta de enfermagem diferencia um efeito desejado de uma resposta potencialmente adversa?",
     "opcoes": [
-      "Aumentar a infusão para compensar a hipotensão sem avaliação adicional.",
-      "Considerar taquicardia evidência suficiente de melhora do débito.",
-      "Manter a dose até o próximo horário de registro, independentemente dos sintomas.",
-      "Avaliar perfusão e ritmo, comunicar prontamente e seguir protocolo de titulação prescrito."
+      "Aumentar a infusão para compensar a hipotensão sem avaliação adicional",
+      "Considerar taquicardia evidência suficiente de melhora do débito",
+      "Manter a vazão até o próximo horário programado de titulação e comunicar somente se as ectopias evoluírem para ritmo sustentado",
+      "Validar a programação da bomba e usar a pressão arterial isolada para ajustar a droga, sem correlacionar o achado com ritmo e perfusão",
+      "Avaliar perfusão e ritmo, comunicar prontamente e seguir protocolo de titulação prescrito"
     ],
-    "correta": 3,
+    "correta": 4,
     "explicacao": "Dobutamina pode precipitar taquiarritmias; deterioração hemodinâmica exige avaliação e ajuste conforme prescrição.",
     "dificuldade": "avancada",
     "autoral": true,
@@ -1952,14 +2337,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "Efeito do nitroprussiato",
-    "enunciado": "Em ambiente monitorizado, inicia-se nitroprussiato por indicação da equipe. Qual efeito cardiovascular deve ser reconhecido?",
+    "enunciado": "Durante uso de nitroprussiato de sódio em ambiente monitorizado, observe o contexto hemodinâmico. Qual perfil de ação explica tanto a redução da resistência arterial quanto o risco de queda do retorno venoso?",
     "opcoes": [
       "Vasoconstrição exclusivamente arterial, com elevação da pós-carga",
-      "Vasodilatação arterial e venosa, com redução da pós-carga e da pré-carga",
       "Estimulação direta do nó sinusal como mecanismo primário",
-      "Aumento seletivo da resistência pulmonar sem efeito sistêmico"
+      "Vasodilatação arterial e venosa, com redução da pós-carga e da pré-carga",
+      "Vasodilatação predominantemente venosa, sem redução relevante da pós-carga",
+      "Vasodilatação arterial com venoconstrição compensatória como ação farmacológica direta"
     ],
-    "correta": 1,
+    "correta": 2,
     "explicacao": "O nitroprussiato dilata artérias e veias. A queda da pressão pode ser rápida e exige monitorização.",
     "dificuldade": "avancada",
     "visual": {
@@ -1984,14 +2370,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "Efeito da nitroglicerina",
-    "enunciado": "A equipe acompanha paciente congesto após iniciar nitroglicerina em baixa dose. Qual efeito predomina nessa faixa?",
+    "enunciado": "A prescrição de nitroglicerina começa em baixa dose para um paciente congesto. No acompanhamento, qual relação entre leito vascular e carga ventricular melhor caracteriza a ação inicial?",
     "opcoes": [
+      "Venodilatação com redução do retorno venoso e da pré-carga",
       "Vasoconstrição venosa com aumento do retorno venoso",
       "Vasoconstrição arterial com elevação da pós-carga",
-      "Venodilatação com redução do retorno venoso e da pré-carga",
-      "Aumento direto da contratilidade ventricular"
+      "Dilatação arteriolar com redução predominante da pós-carga e pouco efeito sobre as veias",
+      "Venodilatação com aumento da pré-carga pela mobilização de sangue dos reservatórios periféricos"
     ],
-    "correta": 2,
+    "correta": 0,
     "explicacao": "Em doses menores, a dilatação venosa predomina e reduz a pré-carga.",
     "dificuldade": "avancada",
     "visual": {
@@ -2017,14 +2404,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "Titulação segura",
-    "enunciado": "A meta individual de PAM no caso é de pelo menos 65 mmHg. As três leituras após ajuste constam no gráfico. Qual avaliação sustenta a próxima decisão?",
+    "enunciado": "O plano define PAM de pelo menos 65 mmHg. Após ajuste de vasopressor, o gráfico mostra uma medida dentro da meta entre duas leituras abaixo dela. Qual avaliação deve orientar a próxima decisão dentro do protocolo prescrito?",
     "opcoes": [
-      "Conferir qualidade da medida, tendência da PAM e perfusão antes de seguir a titulação prescrita",
       "Usar apenas a frequência cardíaca para decidir a titulação",
       "Ignorar a tendência e trabalhar somente com a média do plantão",
-      "Suspender monitorização assim que uma medida ultrapassar a meta"
+      "Considerar a medida de 66 mmHg como resposta sustentada e encerrar a vigilância de perfusão periférica",
+      "Efetuar novo ajuste com base na menor leitura da série sem confirmar a qualidade da medida nem examinar o paciente",
+      "Conferir qualidade da medida, tendência da PAM e perfusão antes de seguir a titulação prescrita"
     ],
-    "correta": 0,
+    "correta": 4,
     "explicacao": "A titulação utiliza medidas confiáveis de pressão e a resposta clínica, como consciência, perfusão periférica e diurese.",
     "dificuldade": "avancada",
     "visual": {
@@ -2050,14 +2438,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "Bomba de infusão",
-    "enunciado": "A equipe precisa administrar uma droga vasoativa de ação rápida em vazão baixa e titulável. Qual configuração favorece a segurança?",
+    "enunciado": "Ao trocar a bomba de uma infusão vasoativa, o rótulo da seringa traz uma concentração diferente da solução anterior. Qual checagem protege contra erro de dose e interrupção inadvertida?",
     "opcoes": [
       "Usar gotejamento gravitacional e contar gotas só no início",
-      "Programar bomba de infusão, conferir concentração, vazão e linha conforme protocolo",
       "Misturar no mesmo equipo de soluções em bolus sem checar compatibilidade",
-      "Manter a bomba programada pela prescrição do leito anterior"
+      "Programar bomba de infusão, conferir concentração, vazão e linha conforme protocolo",
+      "Manter a vazão antiga porque o princípio ativo é o mesmo e registrar posteriormente a nova concentração",
+      "Programar a dose prescrita sem traçar a linha até o acesso, desde que o rótulo da seringa esteja correto"
     ],
-    "correta": 1,
+    "correta": 2,
     "explicacao": "A bomba permite manter vazão precisa. Conferir programação e trajeto da linha reduz erros de dose e interrupções.",
     "dificuldade": "avancada",
     "visual": {
@@ -2082,15 +2471,16 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "Extravasamento",
-    "enunciado": "Durante infusão periférica de vasopressor, surgem dor, palidez e edema ao redor do cateter. Qual conduta inicial é apropriada?",
+    "enunciado": "Durante infusão periférica de vasopressor, surgem palidez, dor e edema junto ao acesso. Julgue as ações iniciais.\nI. Interromper a infusão nesse sítio.\nII. Lavar o acesso para dispersar a droga extravasada.\nIII. Manter o cateter para possível aspiração, conforme o protocolo, e acionar a equipe.\nEstá correto o que se afirma em",
     "opcoes": [
-      "Aumentar a vazão para testar a permeabilidade",
-      "Lavar com solução para dispersar a droga infiltrada",
-      "Interromper a infusão no local, evitar lavagem, manter o cateter para manejo inicial e acionar o protocolo",
-      "Massagear vigorosamente e continuar a infusão"
+      "I e III, apenas",
+      "I e II, apenas",
+      "II e III, apenas",
+      "I, II e III",
+      "I, apenas"
     ],
-    "correta": 2,
-    "explicacao": "O quadro sugere extravasamento. A lavagem pode ampliar a exposição. O cateter pode ser usado para aspiração conforme o protocolo.",
+    "correta": 0,
+    "explicacao": "A interrupção limita a exposição ao medicamento. A lavagem pode ampliar o extravasamento. Manter o cateter para a avaliação inicial ajuda quando o protocolo prevê aspiração.",
     "dificuldade": "avancada",
     "visual": {
       "type": "image",
@@ -2111,12 +2501,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "Acesso periférico e vasopressor",
-    "enunciado": "O protocolo admite início periférico supervisionado enquanto se define o acesso definitivo. Qual condição favorece essa estratégia?",
+    "enunciado": "A droga vasoativa precisa ser iniciada antes da obtenção de acesso central. O protocolo institucional permite uso periférico supervisionado. Comparando os sítios mostrados, qual acesso oferece a melhor combinação entre permeabilidade e vigilância?",
     "opcoes": [
       "Cateter distal em veia de difícil visualização, coberto por curativo opaco",
       "Acesso com resistência à lavagem, desde que a bomba não alarme",
-      "Mesmo acesso para bolus repetidos sem controle de compatibilidade",
-      "Cateter patente em veia adequada e proximal, com inspeção frequente do sítio"
+      "Veia da mão com cateter patente, considerada equivalente à opção proximal desde que a pressão da bomba seja monitorizada",
+      "Cateter patente em veia adequada e proximal, com inspeção frequente do sítio",
+      "Veia proximal com curativo que impede inspeção, deixando a verificação tecidual para o momento da troca programada"
     ],
     "correta": 3,
     "explicacao": "Quando a via periférica é usada, a seleção de um acesso adequado e sua vigilância frequente reduzem o risco de lesão por extravasamento.",
@@ -2140,14 +2531,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "Perfusão periférica",
-    "enunciado": "Após o ajuste da droga vasoativa, a PAM atinge a meta. Segundo o gráfico, o tempo de enchimento capilar aumenta e as extremidades estão frias. Qual interpretação é adequada?",
+    "enunciado": "A PAM atingiu a meta após titulação, mas o gráfico registra aumento do tempo de enchimento capilar e o exame mostra extremidades frias. Qual conclusão integra medidas macrocirculatórias e sinais periféricos?",
     "opcoes": [
-      "Persistem sinais clínicos de hipoperfusão, apesar da pressão na meta",
       "A perfusão está necessariamente adequada porque a pressão melhorou",
+      "Persistem sinais clínicos de hipoperfusão, apesar da pressão na meta",
       "A tendência é esperada e dispensa observação das extremidades",
-      "O enchimento capilar isolado confirma a causa exata do choque"
+      "O tempo prolongado indica apenas vasoconstrição farmacológica e deve ser desconsiderado enquanto a PAM estiver na meta",
+      "A PAM na meta exclui hipoperfusão sistêmica, embora ainda seja necessário registrar a cor da pele"
     ],
-    "correta": 0,
+    "correta": 1,
     "explicacao": "Valores pressóricos não substituem a avaliação tecidual. Extremidades frias e enchimento capilar prolongado merecem reavaliação.",
     "dificuldade": "avancada",
     "visual": {
@@ -2173,14 +2565,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "Monitorização com inotrópico",
-    "enunciado": "Durante infusão de dobutamina, o monitor mostra taquicardia e ectopias novas. Qual justificativa sustenta a monitorização eletrocardiográfica contínua?",
+    "enunciado": "O monitor registra ectopias novas após início de dobutamina. Para que serve a vigilância eletrocardiográfica contínua na avaliação da segurança dessa infusão?",
     "opcoes": [
-      "Substituir completamente a avaliação clínica de perfusão",
       "Detectar arritmias e correlacioná-las à resposta hemodinâmica e ao tratamento",
+      "Substituir completamente a avaliação clínica de perfusão",
       "Determinar a concentração da solução na seringa",
-      "Calcular com exatidão a pressão arterial apenas pelo ECG"
+      "Distinguir a resposta elétrica da mecânica sem necessidade de correlacionar a ectopia com a pressão ou a perfusão",
+      "Definir a titulação apenas pela frequência mostrada, já que o tipo de arritmia não altera a avaliação hemodinâmica"
     ],
-    "correta": 1,
+    "correta": 0,
     "explicacao": "A dobutamina pode aumentar frequência cardíaca e provocar arritmias. O ECG ajuda a reconhecê-las cedo.",
     "dificuldade": "avancada",
     "visual": {
@@ -2205,14 +2598,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "Vasodilatação excessiva",
-    "enunciado": "Durante infusão vasodilatadora, a pressão do gráfico cai e o paciente apresenta lipotimia. Qual interpretação orienta a reavaliação?",
+    "enunciado": "Uma pessoa hipertensa apresenta lipotimia durante infusão vasodilatadora. A pressão segue a trajetória do gráfico. Qual interpretação relaciona de modo mais adequado a sequência temporal e o risco assistencial?",
     "opcoes": [
       "A trajetória é benigna sempre que o paciente tinha hipertensão antes",
       "Lipotimia indica exclusivamente reação alérgica sem repercussão circulatória",
+      "A queda confirma a resposta desejada e autoriza manter a mesma vazão até atingir a próxima meta, apesar dos sintomas",
       "A vasodilatação excessiva pode provocar hipotensão e comprometer a perfusão",
-      "A resposta confirma aumento do débito sem precisar exame clínico"
+      "Atribuir a queda à posição do paciente e confirmar somente com nova medida após o fim da infusão"
     ],
-    "correta": 2,
+    "correta": 3,
     "explicacao": "Queda pressórica com sintomas sugere perda de perfusão e exige avaliação da pessoa e da infusão conforme protocolo.",
     "dificuldade": "avancada",
     "visual": {
@@ -2238,14 +2632,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "Toxicidade do nitroprussiato",
-    "enunciado": "Em infusão prolongada de nitroprussiato em dose elevada, surge acidose láctica sem outra explicação evidente. Qual complicação medicamentosa precisa ser considerada?",
+    "enunciado": "Após infusão prolongada de nitroprussiato em dose alta, aparece acidose láctica importante apesar de pressão arterial aceitável e sem outra causa definida. Qual toxicidade associada ao medicamento merece suspeita imediata?",
     "opcoes": [
-      "Toxicidade por cianeto relacionada ao nitroprussiato",
       "Reação extrapiramidal por bloqueio dopaminérgico",
+      "Toxicidade por cianeto relacionada ao nitroprussiato",
       "Hipoglicemia por ação insulinotrópica direta",
-      "Hipercalcemia por aumento da absorção intestinal"
+      "Acúmulo de tiocianato, interpretando a acidose láctica aguda como seu sinal mais característico",
+      "Metemoglobinemia, presumida pela acidose mesmo sem alteração da oxigenação ou discrepância na oximetria"
     ],
-    "correta": 0,
+    "correta": 1,
     "explicacao": "O metabolismo do nitroprussiato libera cianeto. Dose elevada e exposição prolongada aumentam o risco e exigem avaliação urgente.",
     "dificuldade": "avancada",
     "visual": {
@@ -2270,14 +2665,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dva",
     "topico": "Dose administrada",
-    "enunciado": "Consulte o visor simulado de dobutamina. Qual dose é administrada ao paciente em mcg/kg/min?",
+    "enunciado": "A bomba informa a vazão real de dobutamina. Use a concentração preparada, o peso e a conversão para minutos. Assinale a dose efetiva que deve ser registrada em mcg/kg/min.",
     "opcoes": [
-      "2 mcg/kg/min",
       "4 mcg/kg/min",
+      "2 mcg/kg/min",
       "6 mcg/kg/min",
-      "8 mcg/kg/min"
+      "0,4 mcg/kg/min",
+      "14,4 mcg/kg/min"
     ],
-    "correta": 1,
+    "correta": 0,
     "explicacao": "A concentração é 1.000 mcg/mL. A vazão entrega 14.400 mcg/h, equivalentes a 240 mcg/min. Dividindo por 60 kg, obtém-se 4.",
     "dificuldade": "avancada",
     "visual": {
@@ -2338,15 +2734,16 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Diálise e balanço",
-    "enunciado": "No plantão, um paciente anúrico recebeu 1.150 mL por via oral e 80 mL IV. Considere todas as saídas indicadas no painel e ignore perdas insensíveis. Qual é o balanço do período?",
+    "enunciado": "Na revisão de um plantão dialítico, a ultrafiltração consta no equipamento e o painel discrimina os ganhos do paciente anúrico. Desconsidere perdas insensíveis. Qual valor representa ganhos menos saídas do período?",
     "opcoes": [
-      "−1.350 mL",
-      "+1.270 mL",
-      "−2.500 mL",
-      "−1.270 mL"
+      "−1.350 mL, excluindo o volume intravenoso informado",
+      "+1.270 mL, tomando a ultrafiltração como entrada",
+      "−1.270 mL, incluindo volumes oral e intravenoso e subtraindo a ultrafiltração",
+      "−2.500 mL, contabilizando apenas a ultrafiltração",
+      "+1.230 mL, registrando os ganhos sem incluir a ultrafiltração"
     ],
-    "correta": 3,
-    "explicacao": "Entradas de 1.230 mL menos ultrafiltração de 2.500 mL resultam em −1.270 mL.",
+    "correta": 2,
+    "explicacao": "Ganhos de 1.150 + 80 mL = 1.230 mL. A ultrafiltração de 2.500 mL é saída; o saldo é −1.270 mL.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
@@ -2374,12 +2771,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Consolidação em 24 horas",
-    "enunciado": "O painel apresenta todas as fontes de entrada e saída de um paciente em 24 horas. Qual saldo deve constar no prontuário?",
+    "enunciado": "Durante auditoria, o painel de 24 horas reúne dieta, soluções IV, urina, drenagem e vômitos. Nenhuma anotação pertence a outro período. Assinale o saldo consolidado após classificar todas as vias.",
     "opcoes": [
       "+350 mL",
       "−350 mL",
       "+150 mL",
-      "+600 mL"
+      "+450 mL, omitindo os vômitos",
+      "+650 mL, descontando apenas a urina"
     ],
     "correta": 0,
     "explicacao": "As entradas somam 1.900 mL. As saídas somam 1.550 mL. A diferença é +350 mL.",
@@ -2414,29 +2812,57 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Balanço hídrico",
-    "enunciado": "Em seis horas, um paciente recebe 500 mL de cristaloide, 240 mL de dieta enteral e 120 mL de água. Elimina 410 mL de urina e 90 mL por dreno. Sem estimar perdas insensíveis, qual balanço registrado?",
+    "enunciado": "No fechamento de seis horas, o paciente recebeu 500 mL de cristaloide, 240 mL de dieta e 120 mL de água. Houve 410 mL de urina e 90 mL por dreno. A equipe contabiliza todas as perdas medidas. Qual saldo deve passar ao turno seguinte?",
     "opcoes": [
       "−360 mL",
       "+450 mL",
+      "+240 mL, excluindo a água dos ganhos",
       "+360 mL",
-      "+270 mL"
+      "+120 mL, excluindo a dieta dos ganhos"
     ],
-    "correta": 2,
+    "correta": 3,
     "explicacao": "Entradas: 860 mL. Saídas mensuradas: 500 mL. Saldo: +360 mL.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Folha do balanço em seis horas",
+      "entries": [
+        [
+          "Cristaloide",
+          "500 mL"
+        ],
+        [
+          "Dieta",
+          "240 mL"
+        ],
+        [
+          "Água",
+          "120 mL"
+        ],
+        [
+          "Urina",
+          "410 mL"
+        ],
+        [
+          "Dreno",
+          "90 mL"
+        ]
+      ]
+    }
   },
   {
     "tema": "balanco",
     "topico": "Interpretação do sinal",
-    "enunciado": "Um auditor verifica que o saldo foi registrado como positivo. Com base no volume total do gráfico, qual correção cabe?",
+    "enunciado": "A auditoria compara as colunas de ganhos e perdas com um saldo digitado de sinal positivo. Considere os volumes do gráfico. Qual correção combina o número e sua interpretação?",
     "opcoes": [
       "+620 mL, pois as saídas excederam as entradas",
-      "−1.780 mL, pois o volume administrado é sempre negativo",
       "−620 mL, pois as saídas excederam as entradas",
-      "+2.400 mL, pois a eliminação é anotada como saldo final"
+      "−1.780 mL, pois o volume administrado é sempre negativo",
+      "−620 mL, porque os ganhos excederam as perdas",
+      "−2.400 mL, porque somente as perdas integram o saldo"
     ],
-    "correta": 2,
+    "correta": 1,
     "explicacao": "O saldo é a diferença entre ganhos e perdas. 1.780 − 2.400 = −620 mL.",
     "dificuldade": "avancada",
     "visual": {
@@ -2459,74 +2885,155 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Balanço hídrico",
-    "enunciado": "Em 12 horas foram administrados 900 mL IV, 600 mL de dieta e 200 mL de água. Registraram-se 1100 mL de urina, 250 mL de dreno e 150 mL de vômito. A meta prescrita era saldo de −300 mL. Qual resultado e diferença em relação à meta?",
+    "enunciado": "Em 12 horas houve 900 mL IV, 600 mL de dieta e 200 mL de água. Foram anotados 1.100 mL de urina, 250 mL de dreno e 150 mL de vômito. Em relação à meta de −300 mL, assinale o saldo obtido e a diferença com o sinal interpretado corretamente.",
     "opcoes": [
-      "+200 mL; 500 mL acima da meta.",
-      "+200 mL; 100 mL acima da meta.",
-      "−200 mL; 100 mL acima da meta.",
-      "−200 mL; 500 mL abaixo da meta."
+      "+200 mL; 100 mL acima da meta",
+      "−200 mL; 100 mL acima da meta",
+      "+200 mL, 500 mL abaixo da meta",
+      "+350 mL, 650 mL acima da meta",
+      "+200 mL; 500 mL acima da meta"
     ],
-    "correta": 0,
+    "correta": 4,
     "explicacao": "Entradas 1700, saídas 1500: saldo +200 mL. Diferença para −300 = +500 mL.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Conferência do plantão",
+      "entries": [
+        [
+          "Entradas",
+          "900 mL IV, 600 mL de dieta e 200 mL de água"
+        ],
+        [
+          "Saídas",
+          "1.100 mL de urina, 250 mL de dreno e 150 mL de vômito"
+        ],
+        [
+          "Meta",
+          "−300 mL"
+        ]
+      ]
+    }
   },
   {
     "tema": "balanco",
     "topico": "Balanço hídrico",
-    "enunciado": "Paciente em UTI apresenta saldo registrado de −800 mL, edema periférico persistente e pressão arterial em queda. Qual interpretação é adequada?",
+    "enunciado": "Um paciente na UTI apresenta o saldo e os sinais clínicos do painel. Julgue.\nI. O sinal negativo indica que as perdas registradas excederam as entradas.\nII. A presença de edema exclui depleção intravascular.\nIII. A tendência da pressão exige correlacionar o saldo com o exame de perfusão.\nEstá correto o que se afirma em",
     "opcoes": [
-      "O saldo comprova resolução da sobrecarga hídrica.",
-      "O edema exclui depleção intravascular.",
-      "O saldo indica saídas registradas superiores às entradas, mas não define isoladamente volemia.",
-      "A pressão em queda confirma erro aritmético no balanço."
+      "I e II, apenas",
+      "II e III, apenas",
+      "I, II e III",
+      "I e III, apenas",
+      "I, apenas"
     ],
-    "correta": 2,
-    "explicacao": "Balanço mensurado não equivale diretamente a volume intravascular; edema e hipoperfusão podem coexistir.",
+    "correta": 3,
+    "explicacao": "O saldo é uma diferença registrada entre ganhos e perdas. Edema e depleção intravascular podem coexistir. A pressão em queda requer avaliação da perfusão e do contexto clínico.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Evolução hídrica em UTI",
+      "entries": [
+        [
+          "Saldo registrado",
+          "−800 mL"
+        ],
+        [
+          "Exame",
+          "Edema periférico persistente"
+        ],
+        [
+          "Circulação",
+          "Pressão em queda"
+        ]
+      ]
+    }
   },
   {
     "tema": "balanco",
     "topico": "Balanço hídrico",
-    "enunciado": "Em seis horas, adulto de 70 kg recebeu 500 mL de cristaloide, 240 mL de dieta e 120 mL de diluentes. Eliminou 420 mL de urina e 150 mL pelo dreno. Qual o saldo e a diurese média por peso?",
+    "enunciado": "Um adulto de 70 kg recebe em seis horas 500 mL de cristaloide, 240 mL de dieta e 120 mL de diluentes. Há 420 mL de urina e 150 mL no dreno. Assinale o par saldo total e diurese média, respectivamente.",
     "opcoes": [
-      "+290 mL e 0,5 mL/kg/h.",
-      "+290 mL e 1,0 mL/kg/h.",
-      "+440 mL e 1,0 mL/kg/h.",
-      "−290 mL e 1,5 mL/kg/h."
+      "+290 mL e 0,5 mL/kg/h",
+      "+290 mL e 1,0 mL/kg/h",
+      "+440 mL e 1,0 mL/kg/h",
+      "+290 mL e 1,36 mL/kg/h",
+      "+170 mL e 1,0 mL/kg/h"
     ],
     "correta": 1,
     "explicacao": "Entradas 860, saídas 570: +290 mL. Diurese 420/(70×6) = 1 mL/kg/h.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Folha do balanço em seis horas",
+      "entries": [
+        [
+          "Peso",
+          "70 kg"
+        ],
+        [
+          "Entradas",
+          "500 mL de cristaloide, 240 mL de dieta e 120 mL de diluentes"
+        ],
+        [
+          "Urina",
+          "420 mL"
+        ],
+        [
+          "Dreno",
+          "150 mL"
+        ]
+      ]
+    }
   },
   {
     "tema": "balanco",
     "topico": "balanco",
-    "enunciado": "Paciente com irrigação vesical contínua recebeu 3000 mL de solução de irrigação e apresentou 3450 mL no coletor durante seis horas. Qual volume corresponde à diurese estimada, supondo ausência de outras perdas?",
+    "enunciado": "A câmara coletora acumula 3.450 mL em seis horas de irrigação contínua. A planilha confirma 3.000 mL instilados e nenhuma outra fonte para o coletor. Qual volume deve ser atribuído à urina e não ao irrigante?",
     "opcoes": [
-      "3450 mL.",
-      "3000 mL.",
-      "450 mL.",
-      "6450 mL."
+      "3450 mL",
+      "3000 mL",
+      "75 mL",
+      "−450 mL",
+      "450 mL"
     ],
-    "correta": 2,
+    "correta": 4,
     "explicacao": "O volume de irrigação deve ser descontado do volume coletado para estimar a produção urinária.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Irrigação vesical em seis horas",
+      "entries": [
+        [
+          "Volume instilado",
+          "3.000 mL"
+        ],
+        [
+          "Total no coletor",
+          "3.450 mL"
+        ],
+        [
+          "Outras fontes no coletor",
+          "Nenhuma"
+        ]
+      ]
+    }
   },
   {
     "tema": "balanco",
     "topico": "Balanço acumulado",
-    "enunciado": "O gráfico mostra o saldo individual de três turnos consecutivos, sem sobreposição. Qual valor deve ser registrado como acumulado desde o início do primeiro turno?",
+    "enunciado": "O turno da manhã fecha antes da abertura do turno seguinte, sem duplicidade de períodos. Usando os três saldos do gráfico, assinale o resultado acumulado e não o saldo de um único turno.",
     "opcoes": [
-      "+120 mL",
       "−120 mL",
       "−180 mL",
-      "+480 mL"
+      "+120 mL",
+      "+270 mL",
+      "−330 mL"
     ],
-    "correta": 0,
+    "correta": 2,
     "explicacao": "Somam-se os saldos com seus sinais. 450 − 180 − 150 = +120 mL.",
     "dificuldade": "avancada",
     "visual": {
@@ -2552,14 +3059,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Saldo parcial e final",
-    "enunciado": "A enfermeira recebe o fechamento da manhã e o resultado atualizado da tarde, ambos mostrados como saldos isolados. Qual é o saldo acumulado até então?",
+    "enunciado": "O primeiro turno foi encerrado e o segundo registrou um saldo parcial isolado. Consulte o gráfico. Qual valor corresponde ao saldo de ambos os períodos até o momento?",
     "opcoes": [
-      "+510 mL",
       "+190 mL",
+      "+510 mL",
       "−190 mL",
-      "+350 mL"
+      "−160 mL",
+      "+95 mL"
     ],
-    "correta": 1,
+    "correta": 0,
     "explicacao": "O saldo acumulado resulta de +350 − 160 = +190 mL.",
     "dificuldade": "avancada",
     "visual": {
@@ -2581,14 +3089,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Perdas insensíveis",
-    "enunciado": "O serviço separa perdas medidas de perdas insensíveis estimadas. Qual item deve ficar no segundo grupo?",
+    "enunciado": "Ao configurar uma planilha de balanço para um paciente crítico, a equipe distingue volumes eliminados e aferidos de perdas que só podem ser estimadas. Qual alternativa inclui apenas perdas insensíveis?",
     "opcoes": [
       "Urina medida no coletor",
       "Volume aspirado pela sonda gástrica",
-      "Evaporação cutânea e perda de água pela respiração",
-      "Líquido coletado em dreno graduado"
+      "Sudorese coletada e volume de aspiração em sistema graduado",
+      "Drenagem de ferida medida e perda de água por evaporação cutânea",
+      "Evaporação cutânea e perda de água pela respiração"
     ],
-    "correta": 2,
+    "correta": 4,
     "explicacao": "As perdas pela respiração e evaporação cutânea não são coletadas para mensuração direta no balanço de rotina.",
     "dificuldade": "avancada",
     "visual": {
@@ -2614,14 +3123,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Interpretação do saldo positivo",
-    "enunciado": "O gráfico mostra saldos positivos em dois dias, mas o exame clínico e o peso de hoje ainda não foram revistos. Qual interpretação é defensável?",
+    "enunciado": "Há dois dias de saldos positivos e a equipe considera modificar a meta diária. O peso padronizado e o exame de perfusão ainda não foram conferidos. Qual conclusão é justificável com os dados atuais?",
     "opcoes": [
-      "Correlacionar os saldos com exame, peso e completude dos registros antes de concluir sobrecarga",
       "Diagnosticar edema pulmonar apenas pelo saldo positivo",
       "Excluir retenção se a diurese do último turno estiver presente",
-      "Considerar o saldo irrelevante sempre que houver fluidoterapia"
+      "Concluir sobrecarga clinicamente significativa desde que o balanço dos dois dias seja positivo, mesmo sem verificar o peso",
+      "Correlacionar os saldos com exame, peso e completude dos registros antes de concluir sobrecarga",
+      "Usar a soma dos dois dias como estimativa exata da retenção, sem revisar volumes omitidos da ficha"
     ],
-    "correta": 0,
+    "correta": 3,
     "explicacao": "Balanço positivo sinaliza ganho líquido registrado. A interpretação clínica depende de dados complementares e da qualidade do registro.",
     "dificuldade": "avancada",
     "visual": {
@@ -2643,15 +3153,16 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Retenção de líquidos",
-    "enunciado": "A paciente apresenta edema maleolar novo. O peso foi coletado nas mesmas condições em dias consecutivos. Qual leitura do conjunto é mais apropriada?",
+    "enunciado": "A pesagem foi feita na mesma balança e em condições equivalentes. Examine a curva e considere edema maleolar novo. Qual interpretação deve ser registrada na evolução de enfermagem?",
     "opcoes": [
-      "O ganho é suficiente para diagnosticar caquexia",
+      "Atribuir todo o aumento a líquido intravascular, pois a pesagem padronizada diferencia os compartimentos",
       "O ganho rápido associado a edema sustenta suspeita de retenção hídrica",
-      "O edema é incompatível com ganho de peso por líquido",
-      "O ganho demonstra melhora da perfusão sem necessidade de exame"
+      "Considerar o ganho no intervalo curto um achado compatível com retenção, mas sem relação clínica possível com o edema",
+      "Interpretar o ganho como reposição tecidual, desde que o saldo diário não tenha sido anotado",
+      "Classificar o edema como sinal de hipervolemia intravascular confirmada pelo peso"
     ],
     "correta": 1,
-    "explicacao": "Ganho rápido de peso e edema são dados convergentes de retenção, ainda que a causa deva ser avaliada.",
+    "explicacao": "A tendência em condições padronizadas pode corroborar o exame clínico. O peso não distingue sozinho o compartimento ou a causa da retenção.",
     "dificuldade": "avancada",
     "visual": {
       "type": "graph",
@@ -2676,14 +3187,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Peso e balanço hídrico",
-    "enunciado": "Dois pesos de controle divergem e foram obtidos com técnicas diferentes. Qual rotina torna a comparação mais útil para acompanhamento hídrico?",
+    "enunciado": "A equipe recebe duas pesagens obtidas em horários e balanças diferentes. Para monitorar o efeito do plano hídrico, qual procedimento permite estabelecer uma série comparável nos dias seguintes?",
     "opcoes": [
       "Alternar entre peso estimado e medido conforme a disponibilidade",
       "Pesar sempre após infusão, sem registrar as condições",
-      "Pesar no mesmo horário, com a mesma balança e condições semelhantes",
-      "Comparar somente o valor mais alto de cada dia"
+      "Usar a mesma balança em horários alternados, desde que o volume de fluidos infundido seja conhecido",
+      "Usar o mesmo horário, alternar balanças e corrigir a divergência apenas a partir da média das medidas",
+      "Pesar no mesmo horário, com a mesma balança e condições semelhantes"
     ],
-    "correta": 2,
+    "correta": 4,
     "explicacao": "Padronização reduz variações de técnica e torna a medida seriada útil junto ao balanço.",
     "dificuldade": "avancada",
     "visual": {
@@ -2704,14 +3216,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Entradas e perdas mensuradas",
-    "enunciado": "Em um turno, a planilha reúne quatro volumes mensurados. Desconsidere outras perdas. Qual é o balanço hídrico?",
+    "enunciado": "Ao consolidar os dados do turno, o profissional encontra duas entradas e duas perdas medidas na planilha. Assinale o saldo que inclui o vômito e todas as infusões, sem estimar perdas adicionais.",
     "opcoes": [
       "−270 mL",
       "+390 mL",
-      "+1.300 mL",
-      "+270 mL"
+      "+270 mL",
+      "+510 mL, somando o vômito em vez de subtraí-lo",
+      "+1.300 mL, usando o total de entradas como saldo"
     ],
-    "correta": 3,
+    "correta": 2,
     "explicacao": "Entradas de 1.300 mL menos saídas de 1.030 mL resultam em +270 mL.",
     "dificuldade": "avancada",
     "visual": {
@@ -2740,14 +3253,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Padronização de unidades",
-    "enunciado": "Um plantão registra entrada de 1,25 L e saída de 900 mL, sem outras fontes. Qual saldo está corretamente convertido na unidade usual do balanço?",
+    "enunciado": "O formulário exige lançamento em mililitros, mas a entrada consta em litros. Use os volumes da figura e assinale o saldo após converter as unidades antes da subtração.",
     "opcoes": [
-      "+350 mL",
       "+0,35 mL",
+      "+350 mL",
       "+1.150 mL",
+      "−898,75 mL",
       "−350 mL"
     ],
-    "correta": 0,
+    "correta": 1,
     "explicacao": "Litros devem ser convertidos para mililitros antes de subtrair. 1.250 − 900 = +350 mL.",
     "dificuldade": "avancada",
     "visual": {
@@ -2773,14 +3287,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Lavagem de sonda",
-    "enunciado": "As entradas digitadas somam 1.500 mL e as saídas, 1.210 mL. O profissional confirma que 90 mL de água por sonda não foram registrados. Qual o saldo corrigido?",
+    "enunciado": "Antes de assinar o balanço, a enfermeira identifica uma lavagem enteral registrada fora do subtotal de entradas. Use os dados do painel e assinale o saldo após corrigir essa classificação.",
     "opcoes": [
       "+200 mL",
-      "+380 mL",
       "+290 mL",
-      "−380 mL"
+      "+1.590 mL",
+      "−380 mL",
+      "+380 mL"
     ],
-    "correta": 1,
+    "correta": 4,
     "explicacao": "A água administrada é uma entrada. O total corrigido é 1.590 mL, e o saldo é +380 mL.",
     "dificuldade": "avancada",
     "visual": {
@@ -2846,12 +3361,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Irrigação vesical",
-    "enunciado": "Durante irrigação contínua, foram instilados 2.400 mL e coletados 2.760 mL em 6 horas. O paciente pesa 75 kg. Qual diurese real média?",
+    "enunciado": "Em irrigação vesical, o volume coletado reúne irrigante e urina. Com os dados do painel, assinale a diurese média ponderal após excluir o volume instilado.",
     "opcoes": [
       "0,80 mL/kg/h",
       "0,60 mL/kg/h",
       "6,13 mL/kg/h",
-      "8,00 mL/kg/h"
+      "0,48 mL/kg/h",
+      "1,20 mL/kg/h"
     ],
     "correta": 0,
     "explicacao": "A produção de urina é 2.760 − 2.400 = 360 mL. 360 ÷ 6 ÷ 75 = 0,80 mL/kg/h.",
@@ -2882,14 +3398,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "balanco",
     "topico": "Balanço e diurese em conjunto",
-    "enunciado": "Consulte a planilha de 10 horas de uma pessoa de 64 kg. Qual par representa saldo hídrico e diurese média, respectivamente?",
+    "enunciado": "Durante a entrega de plantão, o cálculo da diurese ponderal deve excluir dreno e vômitos, embora esses volumes componham o balanço. Assinale o par correto na ordem solicitada: saldo e diurese média.",
     "opcoes": [
       "+620 mL e 1,47 mL/kg/h",
-      "+620 mL e 1,00 mL/kg/h",
       "+1.560 mL e 1,00 mL/kg/h",
-      "−620 mL e 0,64 mL/kg/h"
+      "+920 mL e 1,00 mL/kg/h",
+      "+620 mL e 1,00 mL/kg/h",
+      "+620 mL e 0,94 mL/kg/h"
     ],
-    "correta": 1,
+    "correta": 3,
     "explicacao": "Entradas de 1.560 mL menos saídas de 940 mL dão +620 mL. Só a urina entra no cálculo de 640 ÷ 64 ÷ 10 = 1,00.",
     "dificuldade": "avancada",
     "visual": {
@@ -2918,12 +3435,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dreno",
     "topico": "Dobras no circuito",
-    "enunciado": "Após mudança de decúbito, um paciente com dreno pleural fica dispneico e a oscilação cessa. Em paralelo à avaliação respiratória, o que deve ser feito diante da inspeção representada?",
+    "enunciado": "Após mobilização do leito, o selo deixa de oscilar e surge dispneia. A figura identifica o ponto de compressão externa. Em paralelo à avaliação respiratória, qual ação imediata é adequada?",
     "opcoes": [
       "Elevar o coletor acima do tórax para reiniciar a drenagem",
       "Ordenhar o dreno com força até voltar a oscilar",
       "Liberar a compressão externa do tubo, reavaliar e acionar a equipe imediatamente",
-      "Clampear o dreno junto ao paciente para testar o selo"
+      "Corrigir o trajeto da tubulação e adiar a avaliação clínica até observar retorno de oscilação",
+      "Ajustar a sucção prescrita para compensar a perda de fluxo antes de retirar a compressão externa"
     ],
     "correta": 2,
     "explicacao": "Uma compressão visível pode interromper a drenagem. Corrigir a causa externa deve acompanhar a reavaliação clínica e o acionamento da equipe.",
@@ -2951,14 +3469,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dreno",
     "topico": "Registro da drenagem",
-    "enunciado": "Entre 8 h e 12 h, o nível acumulado subiu de 140 para 210 mL. O fluido permaneceu serossanguinolento. Qual registro é adequado?",
+    "enunciado": "O coletor tem marca cumulativa e foi aferido às 8 h e às 12 h. O aspecto manteve-se serossanguinolento. Qual registro distingue volume efetivamente drenado e nível da câmara?",
     "opcoes": [
+      "70 mL no intervalo, serossanguinolento, com horário e nível acumulado de 210 mL",
       "210 mL drenados no intervalo, sem informar o aspecto",
       "140 mL drenados no intervalo, com aspecto inespecífico",
-      "350 mL drenados no intervalo, com horário inicial apenas",
-      "70 mL no intervalo, serossanguinolento, com horário e nível acumulado de 210 mL"
+      "70 mL acumulados ao fim do período, com aspecto serossanguinolento",
+      "210 mL no intervalo, com marca acumulada de 210 mL e aspecto serossanguinolento"
     ],
-    "correta": 3,
+    "correta": 0,
     "explicacao": "Em coletor cumulativo, o volume do período é a diferença entre as marcas. Aspecto e horário completam o registro.",
     "dificuldade": "avancada",
     "visual": {
@@ -2984,27 +3503,48 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dreno",
     "topico": "Drenagem pleural",
-    "enunciado": "Paciente com dreno por pneumotórax apresenta borbulhamento contínuo na câmara de selo d’água, anteriormente intermitente. Está estável. Qual avaliação é mais apropriada?",
+    "enunciado": "Em drenagem por pneumotórax, o borbulhamento do selo antes seguia episódios de tosse e agora se tornou contínuo. O paciente permanece estável. Qual avaliação precede qualquer ajuste de sucção?",
     "opcoes": [
-      "Aumentar automaticamente a sucção até cessar as bolhas.",
-      "Avaliar paciente, conexões e sistema quanto a fuga aérea, comunicando alterações.",
-      "Interpretar o achado como prova de resolução do pneumotórax.",
-      "Retirar o dreno com base apenas no borbulhamento."
+      "Aumentar automaticamente a sucção até cessar as bolhas",
+      "Interpretar o achado como prova de resolução do pneumotórax",
+      "Confirmar a origem pulmonar da fuga pelo padrão contínuo de bolhas e postergar a inspeção da conexão",
+      "Avaliar paciente, conexões e sistema quanto a fuga aérea, comunicando alterações",
+      "Conferir o ajuste da parede e registrar a presença das bolhas, sem avaliar a junção ou o sítio de inserção"
     ],
-    "correta": 1,
+    "correta": 3,
     "explicacao": "Borbulhamento contínuo no selo pode indicar fuga aérea do paciente ou do sistema. A avaliação deve distinguir a câmara de selo da câmara de controle de sucção.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "image",
+      "image": "selo",
+      "title": "Câmara em observação",
+      "entries": [
+        [
+          "Padrão anterior",
+          "Bolhas aos episódios de tosse"
+        ],
+        [
+          "Padrão atual",
+          "Bolhas contínuas"
+        ],
+        [
+          "Clínica",
+          "Sem deterioração"
+        ]
+      ]
+    }
   },
   {
     "tema": "dreno",
     "topico": "Posicionamento do tubo",
-    "enunciado": "Na ronda, o tubo apresenta uma alça dependente carregada de líquido e tração junto ao curativo. Qual correção é apropriada?",
+    "enunciado": "A ronda identifica alça dependente cheia de líquido e tração do tubo junto à inserção. Qual correção resolve os dois problemas mantendo o sistema fechado?",
     "opcoes": [
       "Fixar o tubo sob o peso do paciente para impedir deslocamento",
       "Reorganizar o trajeto, remover a alça dependente e aliviar tração sem desconectar",
       "Erguer o coletor para esvaziar a alça em direção ao tórax",
-      "Clampear continuamente o tubo para impedir que o líquido se mova"
+      "Reposicionar o frasco abaixo do leito, deixando a alça cheia para impedir entrada de ar pelo circuito",
+      "Aliviar a tração junto ao curativo e elevar momentaneamente a alça acima do tórax, mantendo o coletor no nível da maca"
     ],
     "correta": 1,
     "explicacao": "O trajeto precisa permanecer pérvio e livre de tração. O sistema deve manter a integridade e posição seguras.",
@@ -3032,59 +3572,119 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dreno",
     "topico": "Transporte",
-    "enunciado": "Durante transporte de paciente com drenagem pleural em selo d’água, qual organização do sistema é adequada?",
+    "enunciado": "Um paciente estável irá para imagem com dreno em selo d’água. Julgue.\nI. O coletor deve permanecer vertical e abaixo do tórax.\nII. O circuito deve permanecer fechado e sem dobras.\nIII. O transporte, por si só, é indicação para clampear de rotina.\nEstá correto o que se afirma em",
     "opcoes": [
-      "Coletor sobre a maca à altura do tórax, com extensão dobrada.",
-      "Coletor vertical abaixo do tórax, tubulação sem dobras e sistema fechado.",
-      "Coletor abaixo do tórax com pinçamento sistemático durante transporte.",
-      "Coletor vertical acima do tórax para facilitar inspeção."
+      "I e II, apenas",
+      "I e III, apenas",
+      "II e III, apenas",
+      "I, II e III",
+      "I, apenas"
     ],
-    "correta": 1,
-    "explicacao": "A posição inferior e vertical reduz refluxo; pinçamento rotineiro pode impedir saída de ar.",
+    "correta": 0,
+    "explicacao": "A posição vertical abaixo do tórax reduz risco de refluxo. Manter o sistema fechado e pérvio preserva a drenagem. O transporte isoladamente não indica clampeamento.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "image",
+      "image": "dreno",
+      "title": "Preparação para o transporte",
+      "entries": [
+        [
+          "Sistema",
+          "Selo d’água"
+        ],
+        [
+          "Suporte para o frasco",
+          "Disponível na maca"
+        ],
+        [
+          "Orientação de clampeamento",
+          "Não prescrita"
+        ]
+      ]
+    }
   },
   {
     "tema": "dreno",
     "topico": "Ordenha",
-    "enunciado": "Dreno pleural apresenta redução do débito, sem piora clínica. Um profissional sugere ordenha vigorosa a cada hora. Qual avaliação é adequada?",
+    "enunciado": "O débito do dreno diminui em um paciente estável. Um membro da equipe propõe ordenha vigorosa programada. Qual avaliação distingue uma intervenção indicada de uma rotina desnecessária?",
     "opcoes": [
-      "Ordenhar vigorosamente sempre que o débito diminuir.",
-      "Aumentar sucção antes de verificar a tubulação.",
-      "Pinçar o dreno e aspirar manualmente como rotina.",
-      "Verificar dobras, conexões e condição clínica; evitar ordenha rotineira sem indicação específica."
+      "Ordenhar vigorosamente sempre que o débito diminuir",
+      "Aumentar sucção antes de verificar a tubulação",
+      "Confirmar a marca do coletor e ordenar manualmente a linha se a oscilação estiver presente",
+      "Avaliar dobras e conexões e usar ordenha de rotina se a vazão permanecer menor, ainda que não haja indicação específica",
+      "Verificar dobras, conexões e condição clínica; evitar ordenha rotineira sem indicação específica"
     ],
-    "correta": 3,
+    "correta": 4,
     "explicacao": "Manipulação vigorosa pode gerar pressões negativas excessivas. Avaliação clínica e do sistema precede intervenções específicas.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Revisão do circuito",
+      "entries": [
+        [
+          "Débito",
+          "Redução registrada"
+        ],
+        [
+          "Quadro clínico",
+          "Estável"
+        ],
+        [
+          "Tubo e conexões",
+          "A verificar"
+        ]
+      ]
+    }
   },
   {
     "tema": "dreno",
     "topico": "Curativo",
-    "enunciado": "No segundo dia após inserção de dreno pleural, observa-se hiperemia progressiva, secreção purulenta e dor local crescente. Qual conduta é mais adequada?",
+    "enunciado": "No segundo dia de drenagem pleural, há hiperemia em progressão, secreção purulenta e dor no sítio. Qual sequência permite reconhecer a complicação e iniciar a resposta assistencial?",
     "opcoes": [
-      "Avaliar sítio e sinais sistêmicos, registrar achados e comunicar suspeita de infecção.",
-      "Trocar apenas o coletor, pois a origem provável é a câmara de drenagem.",
-      "Retirar o dreno autonomamente para colher cultura da ponta.",
-      "Ocluir a saída do dreno até resolução da secreção."
+      "Trocar apenas o coletor, pois a origem provável é a câmara de drenagem",
+      "Retirar o dreno autonomamente para colher cultura da ponta",
+      "Avaliar sítio e sinais sistêmicos, registrar achados e comunicar suspeita de infecção",
+      "Registrar secreção como condição local e aguardar febre para comunicar a suspeita de infecção",
+      "Coletar amostra do frasco de drenagem como primeira ação e só examinar a inserção se o resultado confirmar infecção"
     ],
-    "correta": 0,
+    "correta": 2,
     "explicacao": "Sinais locais sugerem infecção e exigem avaliação, comunicação e cuidados assépticos conforme protocolo.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "image",
+      "image": "dreno",
+      "title": "Sítio de inserção no segundo dia",
+      "entries": [
+        [
+          "Pele",
+          "Hiperemia progressiva"
+        ],
+        [
+          "Secreção",
+          "Purulenta"
+        ],
+        [
+          "Dor",
+          "Em aumento"
+        ]
+      ]
+    }
   },
   {
     "tema": "dreno",
     "topico": "Hemorragia",
-    "enunciado": "Após trauma torácico, dreno previamente com débito de 40 mL/h passa a eliminar 350 mL de sangue em 30 minutos. Paciente apresenta palidez e hipotensão. Qual ação é prioritária?",
+    "enunciado": "A drenagem por trauma mudou de 40 mL/h para 350 mL de sangue em 30 minutos. Há palidez nova e hipotensão. Qual resposta combina interpretação da taxa e prioridade circulatória?",
     "opcoes": [
-      "Esvaziar coletor e reiniciar contagem antes de comunicar.",
-      "Aumentar sucção para reduzir acúmulo sanguíneo.",
-      "Pinçar o dreno para conter a hemorragia interna.",
-      "Acionar avaliação emergencial, monitorar perfusão e quantificar a drenagem."
+      "Acionar avaliação emergencial, monitorar perfusão e quantificar a drenagem",
+      "Esvaziar coletor e reiniciar contagem antes de comunicar",
+      "Aumentar sucção para reduzir acúmulo sanguíneo",
+      "Registrar 350 mL/h e comparar no próximo controle para evitar decisões baseadas em intervalo curto",
+      "Repetir a medida de pressão após completar uma hora de observação para confirmar que a mudança da taxa é sustentada"
     ],
-    "correta": 3,
+    "correta": 0,
     "explicacao": "Aumento abrupto de sangue associado à instabilidade sugere hemorragia significativa e requer resposta imediata.",
     "dificuldade": "avancada",
     "autoral": true,
@@ -3097,12 +3697,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dreno",
     "topico": "Cessação da drenagem",
-    "enunciado": "A drenagem cai a zero na última hora e o paciente fica dispneico. Qual interpretação e avaliação são adequadas?",
+    "enunciado": "Em drenagem pleural, o gráfico mostra cessação da eliminação coincidente com início de dispneia. Qual ação deve preceder a atribuição do achado à reexpansão pulmonar?",
     "opcoes": [
       "Concluir expansão pulmonar sem examinar o paciente",
       "Aumentar a sucção por conta própria para vencer possível coágulo",
-      "Retirar o dreno porque o fluxo chegou a zero",
-      "Considerar obstrução ou outra complicação, avaliar o paciente e inspecionar o circuito de imediato"
+      "Rever a última radiografia para confirmar expansão antes de avaliar o paciente no leito",
+      "Considerar obstrução ou outra complicação, avaliar o paciente e inspecionar o circuito de imediato",
+      "Reposicionar apenas o coletor e comunicar a alteração somente se o volume não voltar no próximo horário"
     ],
     "correta": 3,
     "explicacao": "A interrupção associada à piora respiratória exige avaliação imediata e verificação de dobras, coágulos e conexões.",
@@ -3130,14 +3731,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dreno",
     "topico": "Sucção prescrita",
-    "enunciado": "Uma câmara de sucção seca deve ser preparada conforme prescrição de −20 cmH₂O. O visor está em −10 cmH₂O. Qual conduta é apropriada?",
+    "enunciado": "O sistema de sucção seca está ajustado em −10 cmH₂O, mas a prescrição é de −20 cmH₂O. Qual intervenção distingue o regulador do coletor da fonte de vácuo?",
     "opcoes": [
-      "Conferir prescrição e instruções do sistema e ajustar até o indicador mostrar sucção efetiva no valor prescrito",
       "Fixar o vácuo da parede em −20 e ignorar o regulador do coletor",
+      "Conferir prescrição e instruções do sistema e ajustar até o indicador mostrar sucção efetiva no valor prescrito",
       "Aumentar sucção ao máximo até aparecer borbulhamento no selo",
-      "Substituir a sucção por clampeamento contínuo do dreno"
+      "Aumentar a fonte de vácuo até triplicar o fluxo, sem alterar o regulador de −10 cmH₂O",
+      "Ajustar o regulador para −20 cmH₂O e considerar o procedimento concluído mesmo com indicador de sucção inativo"
     ],
-    "correta": 0,
+    "correta": 1,
     "explicacao": "O mecanismo de ajuste depende do dispositivo. A prescrição deve ser conferida no regulador e no indicador apropriados.",
     "dificuldade": "avancada",
     "visual": {
@@ -3162,14 +3764,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dreno",
     "topico": "Oscilação no selo",
-    "enunciado": "Em respiração espontânea, a coluna do selo varia com os ciclos. O paciente está confortável e os sinais vitais mantêm-se estáveis. Qual interpretação é mais provável?",
+    "enunciado": "Um dreno em selo d’água oscila com a respiração espontânea. O paciente está confortável, o circuito está íntegro e a saturação permanece estável. O que se pode inferir dessa observação isolada?",
     "opcoes": [
-      "A oscilação sempre indica oclusão completa do tubo",
       "A oscilação acompanha variações de pressão e pode ocorrer em um sistema pérvio",
+      "A oscilação sempre indica oclusão completa do tubo",
       "A oscilação indica necessidade de clampear até estabilizar a coluna",
-      "A mudança da coluna comprova comunicação aberta com o ambiente"
+      "A oscilação demonstra fuga aérea contínua, ainda que não haja borbulhamento",
+      "A oscilação comprova expansão pulmonar completa e basta para indicar retirada do dreno"
     ],
-    "correta": 1,
+    "correta": 0,
     "explicacao": "A oscilação respiratória pode ser esperada. Seu significado deve ser interpretado com o quadro clínico e o tipo de sistema.",
     "dificuldade": "avancada",
     "visual": {
@@ -3195,14 +3798,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dreno",
     "topico": "Exteriorização acidental",
-    "enunciado": "Durante transferência ao leito, o dreno sai completamente. Qual resposta inicial é adequada?",
+    "enunciado": "O dreno foi exteriorizado completamente durante a transferência. A equipe tem ao alcance material de curativo e o paciente está sob monitorização. Qual resposta atende ao risco imediato?",
     "opcoes": [
       "Reintroduzir o mesmo tubo no orifício antes da avaliação",
       "Deixar o orifício exposto até a radiografia",
+      "Priorizar o curativo e adiar a avaliação ventilatória até a chegada da equipe médica",
       "Avaliar respiração, proteger o orifício com curativo estéril conforme protocolo e chamar ajuda imediatamente",
-      "Pinçar apenas o tubo já exteriorizado e aguardar o próximo plantão"
+      "Manter o material exteriorizado junto à abertura para preservar o trajeto até a obtenção da imagem"
     ],
-    "correta": 2,
+    "correta": 3,
     "explicacao": "A saída do tubo requer avaliação urgente e proteção do local conforme protocolo. A reinserção não deve ser improvisada.",
     "dificuldade": "avancada",
     "visual": {
@@ -3224,14 +3828,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dreno",
     "topico": "Transporte com dreno",
-    "enunciado": "Um paciente estável precisa ir à imagem com dreno pleural. Como transportar o sistema?",
+    "enunciado": "O exame de imagem exige transporte de paciente estável com dreno conectado à sucção. O plano prevê manejo específico da sucção no trajeto. Qual preparação preserva a drenagem e reduz o risco de refluxo?",
     "opcoes": [
-      "Manter coletor vertical e abaixo do tórax, com circuito seguro e manejo da sucção conforme plano",
       "Colocar coletor deitado sobre a maca, no nível do tórax",
+      "Manter coletor vertical e abaixo do tórax, com circuito seguro e manejo da sucção conforme plano",
       "Clampear rotineiramente até o retorno para facilitar o transporte",
-      "Desconectar o tubo e usar gaze para vedar sua extremidade"
+      "Manter o coletor abaixo do tórax, abrir a linha durante a troca de maca e reconectar após acomodar o paciente",
+      "Manter o sistema fechado e vertical no nível do tórax, com verificação da sucção ao retornar"
     ],
-    "correta": 0,
+    "correta": 1,
     "explicacao": "A posição evita refluxo e preserva o funcionamento. O transporte deve prever como manter ou manejar a sucção prescrita.",
     "dificuldade": "avancada",
     "visual": {
@@ -3257,14 +3862,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dreno",
     "topico": "Função do selo",
-    "enunciado": "A figura apresenta um sistema de drenagem com selo d’água. Qual função é desempenhada por essa barreira?",
+    "enunciado": "Observe o trajeto do ar entre a linha pleural e a câmara de selo d’água. Qual descrição explica como o sistema preserva a drenagem durante as variações respiratórias?",
     "opcoes": [
       "Impedir toda saída de ar do espaço pleural",
-      "Permitir a saída de ar do espaço pleural e dificultar seu retorno",
       "Substituir a fixação do tubo no tórax",
-      "Medir diretamente o débito cardíaco"
+      "Criar sucção ativa diretamente a partir do nível do selo, sem necessidade de regulador próprio",
+      "Equilibrar livremente a pressão nos dois sentidos, permitindo entrada e saída de ar a cada ciclo",
+      "Permitir a saída de ar do espaço pleural e dificultar seu retorno"
     ],
-    "correta": 1,
+    "correta": 4,
     "explicacao": "A coluna de água atua como válvula unidirecional no sistema de drenagem pleural.",
     "dificuldade": "avancada",
     "visual": {
@@ -3358,14 +3964,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dreno",
     "topico": "Conexões do circuito",
-    "enunciado": "A inspeção identifica uma junção frouxa e um novo borbulhamento no selo, sem piora clínica. Qual conduta inicial é adequada?",
+    "enunciado": "Surge borbulhamento contínuo novo e a inspeção mostra uma junção frouxa. A pessoa está estável. Qual resposta combina preservação do circuito e verificação da hipótese de entrada de ar?",
     "opcoes": [
-      "Avaliar o paciente e restabelecer a segurança da conexão conforme protocolo, reavaliando o borbulhamento",
       "Clampear o tubo próximo ao tórax e deixá-lo desse modo até troca de plantão",
       "Ignorar a junção enquanto o coletor estiver abaixo do tórax",
-      "Perfurar o tubo para igualar a pressão à do ambiente"
+      "Assumir fístula pulmonar e registrar a junção frouxa como achado secundário, sem corrigi-la antes de obter imagem",
+      "Reconectar conforme o protocolo e considerar o evento resolvido sem reavaliar borbulhamento ou sintomas",
+      "Avaliar o paciente e restabelecer a segurança da conexão conforme protocolo, reavaliando o borbulhamento"
     ],
-    "correta": 0,
+    "correta": 4,
     "explicacao": "Uma conexão frouxa pode admitir ar e causar borbulhamento. É preciso preservar o sistema fechado e reavaliar.",
     "dificuldade": "avancada",
     "visual": {
@@ -3391,14 +3998,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dreno",
     "topico": "Passagem de plantão do dreno",
-    "enunciado": "A marca foi de 320 mL às 7 h, 350 mL às 10 h e 410 mL às 13 h. Às 13 h o líquido passou a vermelho vivo. Qual passagem é mais informativa?",
+    "enunciado": "A evolução do coletor em seis horas é apresentada no gráfico. Às 13 h, o líquido torna-se vermelho vivo. Qual relato deve ser transmitido à equipe, considerando tendência, aspecto e necessidade de avaliação?",
     "opcoes": [
       "410 mL em seis horas, sem mudança relevante",
-      "90 mL em seis horas, 60 mL nas últimas três e mudança recente de aspecto, comunicada para avaliação",
       "60 mL em seis horas, com aspecto seroso",
-      "90 mL em seis horas, omitindo a alteração da cor até o próximo turno"
+      "90 mL nas últimas três horas e 60 mL no total, com mudança para sangue vivo",
+      "90 mL em seis horas, 60 mL nas últimas três e mudança recente de aspecto, comunicada para avaliação",
+      "90 mL no total e 30 mL nas últimas três horas, com alteração recente de aspecto"
     ],
-    "correta": 1,
+    "correta": 3,
     "explicacao": "As diferenças mostram aumento do volume no último trecho. A alteração de aspecto precisa ser comunicada.",
     "dificuldade": "avancada",
     "visual": {
@@ -3424,14 +4032,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dreno",
     "topico": "Dreno após mobilização",
-    "enunciado": "Pouco após sentar, um paciente com dreno apresenta dispneia e a coluna deixa de oscilar. O circuito ainda não foi inspecionado. Qual é a melhor interpretação?",
+    "enunciado": "Após sentar, uma pessoa com dreno fica dispneica e a oscilação desaparece. Como a equipe deve interpretar a ausência de oscilação quando há deterioração clínica simultânea?",
     "opcoes": [
       "A ausência de oscilação confirma reexpansão completa mesmo com dispneia",
-      "A posição sentada exclui dobra ou deslocamento do dreno",
       "Há suspeita de complicação mecânica ou pleural, exigindo avaliação imediata do paciente e do sistema",
-      "A coluna parada prova fuga no coletor, dispensando exame"
+      "A posição sentada exclui dobra ou deslocamento do dreno",
+      "Atribuir o desaparecimento à mudança fisiológica de pressão durante a mobilização e aguardar, desde que a marca do coletor não suba",
+      "Atribuir o achado a falha do coletor e providenciar troca antes de investigar deslocamento ou condição respiratória"
     ],
-    "correta": 2,
+    "correta": 1,
     "explicacao": "A ausência de oscilação tem várias causas. O sintoma novo torna obrigatória a reavaliação clínica e do circuito.",
     "dificuldade": "avancada",
     "visual": {
@@ -3456,14 +4065,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "dreno",
     "topico": "Fuga aérea",
-    "enunciado": "Surge borbulhamento contínuo na câmara de selo d’água. O paciente está estável e o sistema não foi revisto após troca de leito. Qual é a melhor primeira avaliação?",
+    "enunciado": "Após troca de leito, detecta-se borbulhamento contínuo no selo. Sem sinais de instabilidade, qual avaliação inicial ajuda a distinguir uma fuga do paciente de entrada de ar no circuito?",
     "opcoes": [
-      "Inspecionar inserção e conexões para avaliar fonte de fuga de ar e correlacionar com o paciente",
       "Assumir vazamento pulmonar definitivo sem verificar o circuito",
       "Aumentar a sucção até cessar o borbulhamento",
-      "Clampear continuamente o dreno para ocultar a fuga"
+      "Verificar apenas o nível da água e repor se estiver baixo, usando o volume como critério para descartar fuga",
+      "Inspecionar a conexão mais próxima do frasco e concluir origem pulmonar se essa conexão estiver firme, sem avaliar inserção e restante da linha",
+      "Inspecionar inserção e conexões para avaliar fonte de fuga de ar e correlacionar com o paciente"
     ],
-    "correta": 0,
+    "correta": 4,
     "explicacao": "O ar pode entrar pelo paciente ou por uma falha no sistema. A inspeção inicial ajuda a diferenciar as origens.",
     "dificuldade": "avancada",
     "visual": {
@@ -3488,14 +4098,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Choque no trauma torácico",
-    "enunciado": "Após ferimento precordial, o paciente apresenta hipotensão e turgência jugular. No mapa do exame, a ausculta pulmonar é simétrica e as bulhas estão abafadas. Qual hipótese reúne esses achados?",
+    "enunciado": "Após ferimento precordial, há hipotensão e turgência jugular. O mapa registra bulhas abafadas e ausculta respiratória bilateral preservada. Qual diagnóstico explica melhor a combinação, considerando as causas de choque obstrutivo e hemorrágico?",
     "opcoes": [
       "Hemotórax unilateral sem repercussão circulatória",
-      "Tamponamento cardíaco",
       "Pneumotórax simples sem comprometimento respiratório",
-      "Fratura isolada de costela"
+      "Pneumotórax hipertensivo, pois turgência jugular com hipotensão é suficiente mesmo com ventilação bilateral preservada",
+      "Tamponamento cardíaco",
+      "Choque hemorrágico por hemotórax maciço, com turgência jugular atribuída à perda de volume"
     ],
-    "correta": 1,
+    "correta": 3,
     "explicacao": "Hipotensão, turgência jugular e bulhas abafadas sugerem tamponamento no contexto de trauma precordial.",
     "dificuldade": "avancada",
     "visual": {
@@ -3521,14 +4132,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Mecanismo do pneumotórax",
-    "enunciado": "A figura representa ar acumulado entre as pleuras após trauma fechado. Qual consequência imediata explica a redução da expansão do pulmão afetado?",
+    "enunciado": "O corte esquemático mostra ar no espaço pleural e retração pulmonar após trauma. Qual alteração mecânica explica a redução da expansão do lado afetado?",
     "opcoes": [
       "Acúmulo de líquido dentro dos alvéolos por congestão cardíaca",
-      "Obstrução da artéria pulmonar por êmbolo",
       "Perda do gradiente transpulmonar que mantém o pulmão expandido",
-      "Aumento de produção de surfactante após o trauma"
+      "Obstrução da artéria pulmonar por êmbolo",
+      "Aumento do gradiente transpulmonar por queda da pressão pleural, que obstrui os bronquíolos do lado afetado",
+      "Pressão pleural mais negativa, com queda do volume pulmonar mesmo na presença de via aérea pérvia"
     ],
-    "correta": 2,
+    "correta": 1,
     "explicacao": "O ar no espaço pleural altera o gradiente de pressão e permite retração do pulmão do lado afetado.",
     "dificuldade": "avancada",
     "visual": {
@@ -3550,14 +4162,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Trauma torácico",
-    "enunciado": "Após trauma contuso, paciente apresenta hipotensão, redução unilateral do murmúrio vesicular e macicez à percussão do hemitórax afetado. Qual hipótese é mais compatível?",
+    "enunciado": "Na avaliação do B após trauma fechado, o murmúrio está reduzido à esquerda. A pressão sistólica cai e a percussão à esquerda é maciça. Diante da combinação de hipoventilação e instabilidade, qual hipótese é mais consistente?",
     "opcoes": [
-      "Pneumotórax simples.",
-      "Contusão pulmonar isolada.",
-      "Tamponamento cardíaco.",
-      "Hemotórax volumoso."
+      "Pneumotórax simples",
+      "Contusão pulmonar isolada",
+      "Pneumotórax hipertensivo, explicando a macicez pela presença de ar pleural sob pressão",
+      "Tamponamento cardíaco isolado, explicando a ausência de expansão e a macicez exclusivamente no hemitórax esquerdo",
+      "Hemotórax volumoso"
     ],
-    "correta": 3,
+    "correta": 4,
     "explicacao": "A macicez sugere líquido pleural; a instabilidade após trauma torna hemotórax volumoso uma hipótese prioritária.",
     "dificuldade": "avancada",
     "autoral": true,
@@ -3570,14 +4183,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Fratura costal",
-    "enunciado": "Após impacto lateral, uma pessoa apresenta dor focal que piora com inspiração ou tosse. O painel mostra os achados à palpação e na ausculta. Qual hipótese melhor explica o quadro inicial?",
+    "enunciado": "Uma pessoa sofre impacto lateral. O painel registra dor focal reproduzida à palpação, piora com tosse, ausculta simétrica e perfusão preservada. Qual hipótese tem maior apoio no exame inicial?",
     "opcoes": [
-      "Lesão da parede torácica, compatível com fratura de costela",
       "Tamponamento cardíaco com obstrução ao enchimento",
       "Hemotórax maciço com choque instalado",
-      "Obstrução aguda da via aérea superior"
+      "Lesão da parede torácica, compatível com fratura de costela",
+      "Pneumotórax hipertensivo como causa direta da dor, mesmo sem dispneia ou assimetria ventilatória neste momento",
+      "Tórax instável identificado pela dor à palpação, ainda que não se tenha observado instabilidade segmentar"
     ],
-    "correta": 0,
+    "correta": 2,
     "explicacao": "Dor localizada reproduzida à palpação e agravada pelo movimento respiratório aponta para lesão da parede, sem excluir complicações posteriores.",
     "dificuldade": "avancada",
     "visual": {
@@ -3602,29 +4216,46 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Trauma torácico",
-    "enunciado": "Após trauma contuso, observa-se segmento torácico que se desloca para dentro na inspiração espontânea e para fora na expiração. Qual interpretação é mais compatível?",
+    "enunciado": "Após impacto contuso, a inspeção mostra o movimento segmentar indicado na figura. Julgue.\nI. O movimento paradoxal é compatível com tórax instável.\nII. Contusão pulmonar associada pode contribuir para hipoxemia.\nIII. A inspeção isolada basta para excluir pneumotórax concomitante.\nEstá correto o que se afirma em",
     "opcoes": [
-      "Tórax instável, com possibilidade de contusão pulmonar associada.",
-      "Pneumotórax hipertensivo confirmado pelo movimento paradoxal.",
-      "Tamponamento cardíaco com movimento paradoxal localizado.",
-      "Hemotórax isolado confirmado pela inspeção."
+      "I e II, apenas",
+      "I e III, apenas",
+      "II e III, apenas",
+      "I, II e III",
+      "I, apenas"
     ],
     "correta": 0,
-    "explicacao": "O movimento paradoxal sugere instabilidade da parede torácica; contusão pulmonar associada pode comprometer oxigenação.",
+    "explicacao": "O segmento instável pode mover-se em sentido oposto ao restante do tórax. Lesões pulmonares ou pleurais podem coexistir e devem ser investigadas.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "image",
+      "image": "cavidade",
+      "title": "Inspeção da parede em respiração espontânea",
+      "entries": [
+        [
+          "Inspiração",
+          "Segmento desloca-se para dentro"
+        ],
+        [
+          "Expiração",
+          "Segmento desloca-se para fora"
+        ]
+      ]
+    }
   },
   {
     "tema": "torax",
     "topico": "Trauma torácico",
-    "enunciado": "Vítima de trauma apresenta redução unilateral dos sons respiratórios, hipertimpanismo e deterioração hemodinâmica. Qual hipótese deve ser priorizada?",
+    "enunciado": "Durante a abordagem de uma vítima de trauma, a ausculta torna-se unilateralmente reduzida, a percussão é hipertimpânica desse lado e surgem sinais de choque. Qual hipótese explica a progressão?",
     "opcoes": [
-      "Hemotórax volumoso.",
-      "Contusão pulmonar sem lesão pleural.",
-      "Pneumotórax hipertensivo.",
-      "Tamponamento cardíaco isolado."
+      "Hemotórax volumoso",
+      "Contusão pulmonar sem lesão pleural",
+      "Pneumotórax simples com ventilação preservada e repercussão circulatória independente do trauma pleural",
+      "Tamponamento cardíaco como causa única da assimetria auscultatória e do hipertimpanismo",
+      "Pneumotórax hipertensivo"
     ],
-    "correta": 2,
+    "correta": 4,
     "explicacao": "Hipertimpanismo, assimetria ventilatória e choque após trauma sugerem pneumotórax hipertensivo, que exige intervenção emergencial.",
     "dificuldade": "avancada",
     "autoral": true,
@@ -3637,44 +4268,80 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Trauma torácico",
-    "enunciado": "Após trauma torácico, paciente apresenta dispneia intensa, hipotensão, ausência unilateral de murmúrio vesicular e deterioração rápida. Qual estratégia é adequada diante de forte suspeita de pneumotórax hipertensivo?",
+    "enunciado": "Durante atendimento a trauma torácico, a pessoa apresenta insuficiência respiratória, ausência unilateral de murmúrio e hipotensão progressiva. Qual sequência atende ao risco quando a hipótese clínica é pneumotórax hipertensivo?",
     "opcoes": [
-      "Aguardar radiografia antes de acionar intervenção.",
-      "Acionar imediatamente equipe habilitada para descompressão emergencial, mantendo suporte e monitorização.",
-      "Priorizar tomografia para distinguir pneumotórax simples de hipertensivo.",
-      "Realizar observação após analgesia antes de reavaliar a circulação."
+      "Aguardar radiografia antes de acionar intervenção",
+      "Priorizar tomografia para distinguir pneumotórax simples de hipertensivo",
+      "Acionar imediatamente equipe habilitada para descompressão emergencial, mantendo suporte e monitorização",
+      "Solicitar confirmação ultrassonográfica e manter suporte, acionando a equipe de intervenção somente após laudo",
+      "Transferir para tomografia monitorizada antes de informar a suspeita para a equipe de procedimentos"
     ],
-    "correta": 1,
+    "correta": 2,
     "explicacao": "Pneumotórax hipertensivo com instabilidade é diagnóstico clínico emergencial; não se deve atrasar tratamento por imagem.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Reavaliação respiratória",
+      "entries": [
+        [
+          "Ventilação",
+          "Dispneia grave"
+        ],
+        [
+          "Ausculta",
+          "Murmúrio ausente de um lado"
+        ],
+        [
+          "Pressão",
+          "Hipotensão em progressão"
+        ]
+      ]
+    }
   },
   {
     "tema": "torax",
     "topico": "Trauma torácico",
-    "enunciado": "Paciente com pneumotórax recebe drenagem pleural. Qual mecanismo explica a melhora esperada da expansão pulmonar?",
+    "enunciado": "Após drenagem de um pneumotórax, a expansão do lado acometido melhora. Qual mecanismo relaciona a retirada do ar pleural à recuperação da mecânica respiratória?",
     "opcoes": [
-      "Aumento deliberado da pressão intrapleural positiva.",
-      "Remoção de secreções diretamente dos brônquios.",
-      "Evacuação de ar pleural, permitindo restabelecimento do gradiente de pressão favorável à expansão.",
-      "Redução da pressão arterial pulmonar por ação farmacológica do selo."
+      "Evacuação de ar pleural, permitindo restabelecimento do gradiente de pressão favorável à expansão",
+      "Aumento deliberado da pressão intrapleural positiva",
+      "Remoção de secreções diretamente dos brônquios",
+      "Aumento da pressão alveolar por sucção direta do conteúdo pulmonar através do dreno",
+      "Criação de pressão intrapleural positiva persistente, que empurra o pulmão em direção à parede torácica"
     ],
-    "correta": 2,
+    "correta": 0,
     "explicacao": "O dreno remove ar ou líquido do espaço pleural, favorecendo reexpansão quando as condições pulmonares permitem.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "image",
+      "image": "ar-pleural",
+      "title": "Mecânica antes e depois da drenagem",
+      "entries": [
+        [
+          "Antes",
+          "Ar pleural e expansão reduzida"
+        ],
+        [
+          "Depois",
+          "Melhora da expansão pulmonar"
+        ]
+      ]
+    }
   },
   {
     "tema": "torax",
     "topico": "Posição do coletor",
-    "enunciado": "Ao retornar da radiologia, a equipe identifica o coletor apoiado no colchão junto ao paciente. Qual reposicionamento protege o funcionamento do sistema?",
+    "enunciado": "Na volta da radiologia, o coletor está sobre o colchão e o paciente será reposicionado na cama. Qual correção restabelece posição segura de coleta sem interromper o circuito?",
     "opcoes": [
       "Erguer o coletor acima do ombro para vencer a gravidade",
       "Deitar o coletor na mesa ao lado do leito",
+      "Fixar o coletor vertical na grade à altura do tórax, desde que o selo continue com líquido",
       "Recolocar o coletor vertical em suporte abaixo do nível do tórax",
-      "Mantê-lo no mesmo nível e clampear o tubo continuamente"
+      "Fixar o coletor abaixo do tórax, apoiado lateralmente para evitar tração na linha"
     ],
-    "correta": 2,
+    "correta": 3,
     "explicacao": "Coletor vertical abaixo do tórax reduz risco de refluxo e ajuda a preservar o selo.",
     "dificuldade": "avancada",
     "visual": {
@@ -3696,14 +4363,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Clampeamento e fuga de ar",
-    "enunciado": "Durante transporte curto, há borbulhamento intermitente no selo e o coletor permanece íntegro. Por que o clampeamento de rotina representa risco?",
+    "enunciado": "Durante transporte breve, o selo d’água apresenta borbulhamento intermitente, compatível com saída de ar. O coletor está íntegro. Qual risco justifica evitar o clampeamento de rotina?",
     "opcoes": [
       "Pode acelerar a saída de ar e induzir hiperventilação",
+      "Pode impedir a saída de ar e favorecer pneumotórax hipertensivo se houver fuga ativa",
       "Pode aumentar a sucção sem alterar o escoamento",
-      "Pode produzir hemorragia por elevar diretamente a pressão sistêmica",
-      "Pode impedir a saída de ar e favorecer pneumotórax hipertensivo se houver fuga ativa"
+      "Perda da pressão de sucção do equipamento, que só gera risco se o paciente estiver em ventilação espontânea",
+      "Retenção de ar de baixo impacto, que deixa de ser relevante se o coletor continuar abaixo do tórax"
     ],
-    "correta": 3,
+    "correta": 1,
     "explicacao": "Se houver fuga aérea, o clampeamento pode aprisionar ar no espaço pleural e elevar a pressão intratorácica.",
     "dificuldade": "avancada",
     "visual": {
@@ -3729,14 +4397,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Mudança no débito torácico",
-    "enunciado": "Após trauma, o volume por hora sobe conforme o gráfico, o líquido torna-se vermelho vivo e o paciente fica pálido. Qual medida é prioritária?",
+    "enunciado": "No período mostrado no gráfico, a drenagem acelera, muda para sangue vermelho vivo e surge palidez. Qual resposta associa a tendência do débito ao estado circulatório?",
     "opcoes": [
-      "Reavaliar a circulação e comunicar imediatamente a suspeita de sangramento ativo",
       "Aguardar o fechamento do turno para confirmar a tendência",
+      "Reavaliar a circulação e comunicar imediatamente a suspeita de sangramento ativo",
       "Esvaziar o coletor sem registrar o volume",
-      "Reduzir a observação porque o dreno está pérvio"
+      "Conferir o débito e aguardar o resultado da hemoglobina para comunicar a suspeita de hemorragia",
+      "Atribuir a mudança à mobilização do líquido acumulado e repetir os sinais vitais somente após nova medida do coletor"
     ],
-    "correta": 0,
+    "correta": 1,
     "explicacao": "Volume crescente, sangue vivo e palidez sugerem hemorragia em atividade e demandam avaliação urgente.",
     "dificuldade": "avancada",
     "visual": {
@@ -3762,14 +4431,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Complicação respiratória",
-    "enunciado": "Paciente com dreno por pneumotórax apresenta a queda de saturação do gráfico, inicia esforço respiratório e refere dor súbita. Qual achado deve ser comunicado sem demora?",
+    "enunciado": "Durante mobilização, um paciente drenado por pneumotórax apresenta dor súbita e esforço ventilatório. A saturação evolui conforme o gráfico. Qual informação precisa liderar a comunicação à equipe?",
     "opcoes": [
       "A presença isolada da cicatriz de inserção",
-      "A deterioração respiratória aguda em paciente com dreno pleural",
       "A diferença entre as marcas de horários sem contexto clínico",
-      "A queixa de dor crônica previamente estável"
+      "A mobilização como evento isolado, pois constitui justificativa suficiente para aguardar recuperação espontânea da saturação",
+      "Uma provável desconexão como diagnóstico já confirmado, ainda que o sistema não tenha sido inspecionado",
+      "A deterioração respiratória aguda em paciente com dreno pleural"
     ],
-    "correta": 1,
+    "correta": 4,
     "explicacao": "A associação de dispneia, dor súbita e dessaturação exige avaliação imediata da pessoa e do sistema.",
     "dificuldade": "avancada",
     "visual": {
@@ -3795,12 +4465,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Pneumotórax hipertensivo",
-    "enunciado": "Após trauma fechado, o paciente apresenta ausência de murmúrio vesicular à direita, dispneia grave e pressão sistólica em queda. Qual hipótese orienta o acionamento imediato da equipe de trauma?",
+    "enunciado": "Após trauma fechado, há dispneia grave, abolição do murmúrio à direita e pressão sistólica em queda progressiva. Qual hipótese obriga resposta imediata sem depender da presença de desvio de traqueia?",
     "opcoes": [
       "Contusão de parede isolada",
       "Broncoespasmo difuso sem instabilidade",
       "Pneumotórax hipertensivo",
-      "Fratura costal sem complicação pleural"
+      "Pneumotórax simples, explicado pela perda de ventilação unilateral, mantendo a instabilidade como achado independente",
+      "Tamponamento cardíaco, interpretando a redução unilateral do murmúrio como marcador de derrame pericárdico"
     ],
     "correta": 2,
     "explicacao": "Instabilidade associada a perda unilateral de ventilação é compatível com pneumotórax hipertensivo e requer resposta imediata.",
@@ -3828,12 +4499,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Ferida torácica aberta",
-    "enunciado": "Em ferimento penetrante, observa-se passagem de ar pela abertura a cada ciclo respiratório. No atendimento pré-hospitalar, qual conduta é apropriada?",
+    "enunciado": "A inspeção mostra fluxo de ar por uma ferida torácica penetrante. Assinale a conduta pré-hospitalar que protege a ferida e permite identificar pneumotórax hipertensivo durante a evolução.",
     "opcoes": [
       "Acionar suporte, aplicar cobertura conforme protocolo local e reavaliar ventilação e sinais de tensão",
       "Introduzir gaze profundamente para preencher o trajeto",
       "Aguardar radiografia antes de iniciar suporte respiratório",
-      "Fechar hermeticamente sem reavaliar a respiração até o destino"
+      "Aplicar cobertura conforme protocolo e manter o curativo sem reavaliação ventilatória durante o transporte",
+      "Aguardar aumento do esforço ventilatório para acionar suporte, pois a passagem de ar indica descompressão suficiente"
     ],
     "correta": 0,
     "explicacao": "Ferida aspirativa pode corresponder a pneumotórax aberto. A cobertura deve seguir o protocolo e requer vigilância de deterioração.",
@@ -3894,12 +4566,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Hemotórax de grande volume",
-    "enunciado": "Após trauma, o coletor recebe rapidamente grande volume de sangue, e o paciente segue hipotenso. Qual resposta assistencial tem prioridade?",
+    "enunciado": "O painel registra grande volume de sangue imediatamente após inserção de dreno e hipotensão persistente. Qual decisão considera que a mensuração da perda não equivale ao controle da fonte?",
     "opcoes": [
       "Aguardar normalização espontânea porque o dreno removeu o sangue",
       "Clampear para impedir nova perda e manter observação isolada",
       "Ativar a equipe de trauma, monitorar e apoiar reanimação e avaliação do controle hemorrágico",
-      "Priorizar apenas analgesia antes de comunicar o débito"
+      "Documentar volume e solicitar hemoglobina em caráter de rotina antes de ativar a equipe de trauma",
+      "Manter monitorização e considerar controlada a hemorragia porque o sangue já está sendo coletado"
     ],
     "correta": 2,
     "explicacao": "Drenagem sanguínea volumosa com choque indica risco de hemorragia maior e exige reanimação e controle da fonte.",
@@ -3926,14 +4599,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Dor e ventilação",
-    "enunciado": "Paciente estável com fraturas costais evita inspirar profundamente e tossir pela dor. Qual plano reduz complicações respiratórias?",
+    "enunciado": "Após fraturas costais, o paciente está estável, mas inspira superficialmente e evita tossir por dor. Qual plano previne retenção de secreções sem impor restrição adicional à ventilação?",
     "opcoes": [
+      "Viabilizar analgesia conforme prescrição e orientar expansão pulmonar e tosse com monitorização",
       "Imobilizar o tórax com enfaixamento circunferencial apertado",
       "Desencorajar tosse e inspirações profundas até a alta",
-      "Priorizar repouso absoluto sem reavaliar a dor",
-      "Viabilizar analgesia conforme prescrição e orientar expansão pulmonar e tosse com monitorização"
+      "Aplicar medidas de expansão pulmonar e postergar analgesia para evitar mascarar a resposta respiratória",
+      "Priorizar analgesia e orientar evitar tosse e inspirações profundas enquanto persistir dor residual"
     ],
-    "correta": 3,
+    "correta": 0,
     "explicacao": "Analgesia adequada facilita ventilação e eliminação de secreções, reduzindo risco de atelectasia.",
     "dificuldade": "avancada",
     "visual": {
@@ -3958,14 +4632,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Assimetria da expansão",
-    "enunciado": "Durante a inspeção primária, o hemitórax esquerdo expande menos e há dispneia. Qual conduta de avaliação é indicada antes de atribuir o achado à dor?",
+    "enunciado": "Durante a avaliação primária, há menor expansão do hemitórax esquerdo e dispneia após impacto. Antes de atribuir o achado a dor, qual avaliação tem prioridade?",
     "opcoes": [
-      "Comparar ausculta e expansão bilateral, avaliar oxigenação e comunicar ameaça respiratória",
       "Concluir fratura isolada pelo achado de inspeção",
       "Avaliar exclusivamente a frequência cardíaca",
-      "Aguardar dor cessar espontaneamente para auscultar"
+      "Comparar a expansão com o exame anterior e adiar a ausculta até administrar a analgesia prescrita",
+      "Comparar ausculta e expansão bilateral, avaliar oxigenação e comunicar ameaça respiratória",
+      "Avaliar apenas a saturação; se estiver aceitável, registrar a assimetria como lesão de parede sem ampliar o exame"
     ],
-    "correta": 0,
+    "correta": 3,
     "explicacao": "Assimetria pode indicar comprometimento ventilatório importante. Inspeção, ausculta e oxigenação orientam a avaliação inicial.",
     "dificuldade": "avancada",
     "visual": {
@@ -4027,14 +4702,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "torax",
     "topico": "Instabilidade e confirmação por imagem",
-    "enunciado": "No atendimento após colisão, a pessoa apresenta dispneia intensa, hipotensão, turgência jugular e ausculta abolida em um hemitórax. Qual prioridade é adequada?",
+    "enunciado": "Na sala de trauma, o paciente apresenta hipotensão, turgência jugular, hipoxemia e ausência unilateral de murmúrio. Entre as estratégias, assinale a que concilia comunicação, suporte imediato e tempo até intervenção.",
     "opcoes": [
       "Aguardar tomografia para decidir se aciona a equipe",
       "Tratar a hipótese como contusão de parede e observar",
-      "Comunicar suspeita de pneumotórax hipertensivo e preparar resposta imediata conforme protocolo, sem aguardar imagem",
-      "Transferir para a radiologia sem monitorização"
+      "Acionar resposta de trauma e solicitar radiografia como condição para preparar a intervenção, apesar da piora clínica",
+      "Priorizar protocolo de choque hemorrágico e aguardar resposta à reposição para só então comunicar a hipótese obstrutiva",
+      "Comunicar suspeita de pneumotórax hipertensivo e preparar resposta imediata conforme protocolo, sem aguardar imagem"
     ],
-    "correta": 2,
+    "correta": 4,
     "explicacao": "A associação clínica indica possível pneumotórax hipertensivo. Em pessoa instável, a resposta não deve ser atrasada por exames de imagem.",
     "dificuldade": "avancada",
     "visual": {
@@ -4063,14 +4739,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "abdomen",
     "topico": "FAST e instabilidade",
-    "enunciado": "Após atropelamento, paciente com extremidades frias e hipotensão apresenta líquido livre no FAST. Qual prioridade orienta a enfermeira da sala de trauma?",
+    "enunciado": "O FAST mostra líquido livre em uma vítima de atropelamento com extremidades frias e hipotensão. Qual conduta da equipe é prioritária mesmo que o exame não identifique o órgão lesado?",
     "opcoes": [
-      "Ativar a resposta à hemorragia e apoiar reanimação e controle urgente da fonte",
       "Aguardar resultado de exame eletivo para só então comunicar a hipotensão",
       "Iniciar hidratação oral para avaliar tolerância",
-      "Observar até que o volume de líquido livre possa ser calculado com precisão"
+      "Solicitar quantificação do líquido e definição anatômica da lesão antes de ativar a resposta à hemorragia",
+      "Ativar a resposta à hemorragia e apoiar reanimação e controle urgente da fonte",
+      "Encaminhar para transporte não monitorizado à imagem porque o FAST já localizou a fonte do sangramento"
     ],
-    "correta": 0,
+    "correta": 3,
     "explicacao": "Instabilidade com líquido livre após trauma sugere hemorragia interna e pede resposta coordenada sem atrasos.",
     "dificuldade": "avancada",
     "visual": {
@@ -4092,12 +4769,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "abdomen",
     "topico": "Hemorragia oculta",
-    "enunciado": "Após colisão, a vítima está pálida e com abdome doloroso, sem sangramento externo visível. Qual interpretação é sustentada pelo gráfico de frequência cardíaca?",
+    "enunciado": "O abdome está doloroso e o paciente fica pálido sem sangramento externo visível. O gráfico mostra a evolução da frequência cardíaca. Qual interpretação usa a tendência sem atribuir etiologia definitiva ao dado isolado?",
     "opcoes": [
       "A ausência de sangue visível exclui perda relevante",
       "A taquicardia progressiva reforça suspeita de hemorragia interna e exige reavaliação imediata",
       "A progressão confirma apenas ansiedade sem necessidade de investigar perfusão",
-      "O valor inicial mais baixo elimina a hipótese de choque"
+      "A taquicardia, por si só, confirma hemorragia intraperitoneal e exclui fonte pélvica ou torácica",
+      "A frequência crescente é inespecífica e, por isso, só deve ser comunicada se houver primeiro hipotensão documentada"
     ],
     "correta": 1,
     "explicacao": "Lesão abdominal pode causar sangramento oculto. Evolução da frequência com sintomas e perfusão altera a suspeita clínica.",
@@ -4125,27 +4803,48 @@ window.BANCO_QUESTOES = [
   {
     "tema": "abdomen",
     "topico": "Trauma abdominal",
-    "enunciado": "Vítima de colisão apresenta hipotensão persistente, abdome distendido e FAST positivo para líquido livre. Qual estratégia é mais adequada?",
+    "enunciado": "Após colisão, uma pessoa permanece hipotensa apesar das medidas iniciais. Há distensão abdominal e líquido livre no FAST. Qual estratégia prioriza a condição hemodinâmica na investigação e no tratamento?",
     "opcoes": [
-      "Priorizar ressuscitação e avaliação cirúrgica urgente para controle hemorrágico.",
-      "Transportar para tomografia antes de acionar equipe cirúrgica.",
-      "Aguardar queda da hemoglobina para reconhecer hemorragia.",
-      "Realizar observação seriada como única medida inicial."
+      "Transportar para tomografia antes de acionar equipe cirúrgica",
+      "Aguardar queda da hemoglobina para reconhecer hemorragia",
+      "Repetir o FAST como etapa obrigatória para localizar o órgão antes de articular controle da hemorragia",
+      "Aguardar estabilização completa na sala de trauma antes de solicitar avaliação cirúrgica, mesmo com hipotensão persistente",
+      "Priorizar ressuscitação e avaliação cirúrgica urgente para controle hemorrágico"
     ],
-    "correta": 0,
+    "correta": 4,
     "explicacao": "Instabilidade com líquido livre após trauma sugere hemorragia intra-abdominal; controle hemorrágico não deve ser atrasado por exames dispensáveis.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "image",
+      "image": "janela-fast",
+      "title": "Avaliação no trauma abdominal",
+      "entries": [
+        [
+          "FAST",
+          "Líquido livre"
+        ],
+        [
+          "Abdome",
+          "Distensão"
+        ],
+        [
+          "Hemodinâmica",
+          "Hipotensão persistente"
+        ]
+      ]
+    }
   },
   {
     "tema": "abdomen",
     "topico": "Órgão sólido no trauma",
-    "enunciado": "O exame identifica lesão no quadrante superior esquerdo, no compartimento apontado na figura. Qual órgão sólido é a hipótese anatômica mais plausível?",
+    "enunciado": "Após impacto à esquerda, a imagem aponta órgão sólido intraperitoneal junto à face lateral do fundo gástrico, abaixo do hemidiafragma esquerdo. Assinale a estrutura compatível com a localização e o risco hemorrágico.",
     "opcoes": [
       "Apêndice",
       "Bexiga",
-      "Vesícula biliar",
-      "Baço"
+      "Rim esquerdo, órgão sólido retroperitoneal",
+      "Baço",
+      "Lobo direito do fígado, situado sob o hemidiafragma direito"
     ],
     "correta": 3,
     "explicacao": "O baço ocupa o quadrante superior esquerdo e pode ser fonte importante de hemorragia após impacto.",
@@ -4169,75 +4868,155 @@ window.BANCO_QUESTOES = [
   {
     "tema": "abdomen",
     "topico": "Trauma abdominal e craniano",
-    "enunciado": "Paciente com ferimento penetrante abdominal apresenta pequena lesão cutânea e sinais vitais inicialmente normais. Qual interpretação é correta?",
+    "enunciado": "Um ferimento penetrante tem pequena abertura cutânea e o primeiro conjunto de sinais vitais é normal. Ao organizar a vigilância, qual interpretação combina mecanismo e estabilidade inicial?",
     "opcoes": [
-      "A extensão cutânea permite estimar com segurança a profundidade.",
-      "A estabilidade inicial não exclui lesão visceral ou vascular; é necessária avaliação conforme trajetória e evolução.",
-      "A ausência de evisceração exclui violação peritoneal.",
-      "A ausência de dor intensa permite descartar lesão de víscera oca."
+      "A extensão cutânea permite estimar com segurança a profundidade",
+      "A estabilidade inicial não exclui lesão visceral ou vascular; é necessária avaliação conforme trajetória e evolução",
+      "A ausência de evisceração exclui violação peritoneal",
+      "Indicar observação apenas se houver piora dos sinais vitais, visto que lesões internas relevantes devem alterar o exame inicial",
+      "Avaliar a topografia da ferida, admitindo alta se a abertura for pequena, sem considerar trajetória ou exames seriados"
     ],
     "correta": 1,
     "explicacao": "Lesões externas pequenas podem ocultar dano profundo; estabilidade inicial não elimina necessidade de investigação.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "image",
+      "image": "abdome",
+      "title": "Achados na avaliação inicial",
+      "entries": [
+        [
+          "Pele",
+          "Pequena ferida penetrante"
+        ],
+        [
+          "Trajetória",
+          "Indeterminada"
+        ],
+        [
+          "Pressão inicial",
+          "Preservada"
+        ]
+      ]
+    }
   },
   {
     "tema": "abdomen",
     "topico": "Evisceração",
-    "enunciado": "Após trauma abdominal, paciente apresenta alças intestinais exteriorizadas. Analise: I. Proteger com cobertura estéril umedecida com solução salina. II. Evitar reintrodução das vísceras. III. Aplicar compressão direta sobre as alças para conter a evisceração. Estão corretas:",
+    "enunciado": "Ao preparar a vítima com evisceração para transferência, avalie as proposições.\nI. Proteger as alças com material estéril umedecido conforme protocolo.\nII. Evitar reintrodução das vísceras.\nIII. Comprimir diretamente as alças para limitar a exteriorização.\nEstá correto o que se afirma em",
     "opcoes": [
-      "I e III.",
-      "II e III.",
-      "I, II e III.",
-      "I e II."
+      "I e II",
+      "I e III",
+      "II e III",
+      "I, apenas",
+      "I, II e III"
     ],
-    "correta": 3,
+    "correta": 0,
     "explicacao": "Proteção úmida estéril reduz ressecamento e contaminação; não se deve reintroduzir ou comprimir as vísceras.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Preparação para a transferência",
+      "entries": [
+        [
+          "Lesão",
+          "Alças intestinais exteriorizadas"
+        ],
+        [
+          "Cobertura",
+          "Material estéril disponível"
+        ],
+        [
+          "Destino",
+          "Avaliação cirúrgica"
+        ]
+      ]
+    }
   },
   {
     "tema": "abdomen",
     "topico": "Empalamento",
-    "enunciado": "Paciente chega com objeto encravado no abdome, consciente e com sangramento ao redor da lesão. Qual conduta inicial é adequada?",
+    "enunciado": "O paciente apresenta objeto empalado no abdome, com sangramento ao redor. Considerando o risco de desestabilizar a lesão, assinale o manejo até avaliação cirúrgica.",
     "opcoes": [
-      "Estabilizar o objeto, controlar sangramento ao redor sem pressioná-lo e organizar avaliação cirúrgica.",
-      "Retirar o objeto para avaliar a profundidade da ferida.",
-      "Mobilizar o objeto para verificar se está aderido a órgãos.",
-      "Encurtar o objeto junto à pele sem avaliação especializada."
+      "Retirar o objeto para avaliar a profundidade da ferida",
+      "Mobilizar o objeto para verificar se está aderido a órgãos",
+      "Mobilizar o objeto para verificar profundidade e, se o sangramento aumentar, estabilizá-lo na nova posição",
+      "Estabilizar o objeto, controlar sangramento ao redor sem pressioná-lo e organizar avaliação cirúrgica",
+      "Proteger o objeto e comprimir diretamente sobre ele para obter hemostasia sem retirá-lo"
     ],
-    "correta": 0,
+    "correta": 3,
     "explicacao": "A retirada não controlada pode agravar hemorragia e lesões; deve-se estabilizar e encaminhar para abordagem especializada.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "image",
+      "image": "abdome",
+      "title": "Região da lesão",
+      "entries": [
+        [
+          "Abdome",
+          "Objeto empalado"
+        ],
+        [
+          "Sangramento",
+          "Ao redor da lesão"
+        ],
+        [
+          "Consciência",
+          "Preservada"
+        ]
+      ]
+    }
   },
   {
     "tema": "abdomen",
     "topico": "Cinto",
-    "enunciado": "Após colisão automobilística, paciente apresenta equimose transversal abdominal correspondente ao cinto de segurança, dor moderada e pressão inicialmente normal. Qual interpretação é adequada?",
+    "enunciado": "Após colisão, o paciente tem sinal do cinto, dor moderada e pressão normal na admissão. Qual interpretação deve orientar a investigação de lesões intra-abdominais durante a observação?",
     "opcoes": [
-      "A equimose confirma exclusivamente lesão de parede abdominal.",
-      "A pressão normal exclui hemorragia interna.",
-      "A ausência de defesa abdominal inicial exclui lesão intestinal.",
-      "O sinal do cinto aumenta suspeita de lesões intra-abdominais, exigindo investigação e reavaliação."
+      "A equimose confirma exclusivamente lesão de parede abdominal",
+      "O sinal do cinto aumenta suspeita de lesões intra-abdominais, exigindo investigação e reavaliação",
+      "A pressão normal exclui hemorragia interna",
+      "A estabilidade torna lesão de víscera oca improvável o bastante para dispensar exame abdominal seriado",
+      "O sinal confirma lesão de víscera oca e torna dispensável correlacionar os achados com a evolução"
     ],
-    "correta": 3,
+    "correta": 1,
     "explicacao": "Lesões de vísceras ocas ou mesentério podem ter manifestações tardias, mesmo com estabilidade inicial.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "image",
+      "image": "abdome",
+      "title": "Exame abdominal após colisão",
+      "entries": [
+        [
+          "Inspeção",
+          "Equimose transversal na região do cinto"
+        ],
+        [
+          "Dor",
+          "Moderada"
+        ],
+        [
+          "Pressão inicial",
+          "Normal"
+        ]
+      ]
+    }
   },
   {
     "tema": "abdomen",
     "topico": "Limites do FAST",
-    "enunciado": "No atendimento inicial, o FAST evidencia líquido livre na janela hepatorrenal. Qual informação o exame oferece diretamente neste contexto?",
+    "enunciado": "O FAST identifica líquido na janela hepatorrenal. Julgue.\nI. O exame demonstra líquido livre naquela janela.\nII. O achado, por si só, identifica o fígado como sede da lesão.\nIII. A interpretação precisa considerar o mecanismo e a estabilidade hemodinâmica.\nEstá correto o que se afirma em",
     "opcoes": [
-      "Medida exata da perda sanguínea total",
-      "Presença de líquido livre na janela, sem identificar necessariamente o órgão lesado",
-      "Confirmação de perfuração intestinal pelo aspecto do líquido",
-      "Exclusão de lesões em outros compartimentos"
+      "I e II, apenas",
+      "II e III, apenas",
+      "I, II e III",
+      "I, apenas",
+      "I e III, apenas"
     ],
-    "correta": 1,
-    "explicacao": "O FAST rastreia líquido em janelas específicas. Ele não localiza de modo confiável a fonte nem mede o volume total.",
+    "correta": 4,
+    "explicacao": "O FAST detecta líquido em janelas específicas. Mesmo após trauma, ele não identifica com segurança o órgão que sangrou. A estabilidade clínica orienta a urgência da resposta.",
     "dificuldade": "avancada",
     "visual": {
       "type": "image",
@@ -4258,12 +5037,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "abdomen",
     "topico": "Choque com FAST negativo",
-    "enunciado": "Um paciente politraumatizado tem FAST inicial negativo, mas mantém pele fria e queda progressiva da pressão. Qual ação é sustentada?",
+    "enunciado": "O FAST inicial foi negativo, mas o gráfico mostra pressão em queda acompanhada de pele fria. Qual estratégia considera corretamente a sensibilidade do exame no início do trauma?",
     "opcoes": [
       "Excluir hemorragia com base no primeiro FAST",
       "Aguardar nova avaliação apenas no dia seguinte",
       "Manter reanimação e investigar outras fontes de sangramento, com reavaliação seriada",
-      "Priorizar alta após um segundo exame físico breve"
+      "Repetir o FAST até obter um achado positivo antes de investigar focos torácico ou pélvico",
+      "Interpretar a pressão em queda como prova de choque não hemorrágico e suspender a avaliação de sangramento oculto"
     ],
     "correta": 2,
     "explicacao": "FAST negativo não exclui sangramento, particularmente retroperitoneal ou inicial. A instabilidade orienta a continuidade da avaliação.",
@@ -4328,14 +5108,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "abdomen",
     "topico": "Irritação peritoneal",
-    "enunciado": "A vítima de trauma evolui com dor difusa e defesa involuntária à palpação suave. Qual significado assistencial é apropriado?",
+    "enunciado": "Uma vítima de trauma passa a ter dor difusa e defesa involuntária durante observação. Ao exame, a contração persiste com palpação suave. Qual interpretação deve orientar a prioridade?",
     "opcoes": [
-      "Reconhecer possível irritação peritoneal e comunicar para avaliação cirúrgica urgente",
       "Interpretar como contração voluntária em todos os casos",
       "Oferecer alimentação para distinguir fome de dor peritoneal",
-      "Encerrar observação porque sinais peritoneais são esperados"
+      "Considerar a defesa suficiente para identificar qual víscera foi perfurada e encaminhar diretamente para um único diagnóstico",
+      "Interpretar o achado como efeito da dor de parede e adiar avaliação de peritonismo até surgirem alterações na pressão",
+      "Reconhecer possível irritação peritoneal e comunicar para avaliação cirúrgica urgente"
     ],
-    "correta": 0,
+    "correta": 4,
     "explicacao": "Defesa involuntária e rigidez após trauma sugerem irritação do peritônio e podem acompanhar lesão intra-abdominal grave.",
     "dificuldade": "avancada",
     "visual": {
@@ -4357,14 +5138,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "abdomen",
     "topico": "Lesão de víscera oca",
-    "enunciado": "Horas após impacto por guidão, o paciente desenvolve defesa abdominal. A equipe visualiza ar livre intraperitoneal. Qual lesão fica fortemente sugerida?",
+    "enunciado": "Horas após impacto por guidão, o paciente apresenta defesa abdominal. A imagem mostra ar livre intraperitoneal. Qual hipótese integra melhor o exame e diferencia lesão visceral de sangramento isolado?",
     "opcoes": [
       "Fratura de costela isolada",
-      "Perfuração de víscera oca",
       "Contusão subcutânea sem lesão interna",
-      "Ruptura muscular superficial sem comunicação abdominal"
+      "Perfuração de víscera oca",
+      "Ruptura esplênica isolada, pois o sangue livre costuma produzir ar intraperitoneal no início",
+      "Contusão de músculo abdominal com pneumoperitônio esperado, sem suspeita de lesão de víscera"
     ],
-    "correta": 1,
+    "correta": 2,
     "explicacao": "Ar livre e irritação peritoneal após trauma sugerem perfuração de víscera oca e requerem avaliação urgente.",
     "dificuldade": "avancada",
     "visual": {
@@ -4386,14 +5168,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "abdomen",
     "topico": "Jejum no trauma",
-    "enunciado": "Paciente com suspeita de lesão abdominal importante pede água enquanto aguarda decisão cirúrgica. Qual orientação é adequada até definição da equipe?",
+    "enunciado": "Enquanto aguarda avaliação cirúrgica por possível lesão abdominal importante, a pessoa consciente solicita água. A via oral não foi liberada. Qual orientação é compatível com o plano assistencial?",
     "opcoes": [
+      "Manter jejum conforme plano assistencial e reavaliar sede e conforto por medidas permitidas",
       "Oferecer refeição leve porque não houve cirurgia ainda",
       "Oferecer grande volume de água para prevenir hipotensão",
-      "Manter jejum conforme plano assistencial e reavaliar sede e conforto por medidas permitidas",
-      "Iniciar dieta enteral sem verificar indicação"
+      "Autorizar pequenos goles se a deglutição estiver preservada, sem confirmar a liberação da via oral",
+      "Substituir o jejum por dieta líquida clara quando a pressão estiver normal, ainda que a avaliação operatória não tenha ocorrido"
     ],
-    "correta": 2,
+    "correta": 0,
     "explicacao": "O jejum reduz risco de aspiração se houver necessidade de procedimento ou anestesia urgente e integra o plano do caso.",
     "dificuldade": "avancada",
     "visual": {
@@ -4418,14 +5201,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "abdomen",
     "topico": "Dor referida ao ombro",
-    "enunciado": "Após impacto no lado esquerdo do abdome, o paciente relata dor no ombro esquerdo sem trauma local. Qual explicação deve entrar na hipótese clínica?",
+    "enunciado": "Depois de impacto no quadrante superior esquerdo, uma pessoa relata dor no ombro esquerdo sem lesão local. Qual mecanismo explica a dor à distância e justifica investigar a origem abdominal?",
     "opcoes": [
-      "Irritação diafragmática por sangue, possível em lesão esplênica",
       "Compressão de nervo periférico pela pulseira",
       "Lesão hepática confirmada exclusivamente pela dor no ombro",
-      "Fratura de clavícula comprovada pela ausência de impacto no ombro"
+      "Irritação pleural contralateral por sangue intra-abdominal, com dor diretamente produzida no ombro",
+      "Irritação diafragmática por sangue, possível em lesão esplênica",
+      "Lesão do plexo braquial presumida pela localização da dor, apesar da ausência de trauma ou déficit local"
     ],
-    "correta": 0,
+    "correta": 3,
     "explicacao": "Dor referida ao ombro esquerdo pode acompanhar irritação do diafragma por sangue de origem esplênica.",
     "dificuldade": "avancada",
     "visual": {
@@ -4451,14 +5235,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "abdomen",
     "topico": "Exame seriado no trauma",
-    "enunciado": "Um paciente após colisão de alta energia nega dor abdominal na chegada e recebeu analgesia antes do exame. Qual estratégia é mais segura?",
+    "enunciado": "O paciente não relata dor abdominal após receber analgesia no pré-hospitalar, mas o mecanismo foi de alta energia. Qual estratégia combina o valor do exame inicial com suas limitações?",
     "opcoes": [
       "Encerrar a investigação exclusivamente porque ele nega dor",
-      "Manter vigilância, reavaliar o abdome e a perfusão e considerar o mecanismo e os exames indicados",
       "Aguardar dor intensa como condição para qualquer nova avaliação",
-      "Presumir que analgesia exclui complicações internas"
+      "Manter vigilância, reavaliar o abdome e a perfusão e considerar o mecanismo e os exames indicados",
+      "Usar o exame inicial como suficiente, desde que tenha sido realizado após alívio da dor",
+      "Planejar reavaliação apenas da dor referida, dispensando novo exame de perfusão na ausência de queixas"
     ],
-    "correta": 1,
+    "correta": 2,
     "explicacao": "A ausência inicial de dor não exclui lesão, especialmente quando o mecanismo e condições do exame aumentam a incerteza.",
     "dificuldade": "avancada",
     "visual": {
@@ -4524,14 +5309,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "abdomen",
     "topico": "Trauma hepático",
-    "enunciado": "Uma lesão hepática foi identificada após trauma. Durante observação, surge queda de pressão e piora da perfusão. Qual ação prioritária corresponde à mudança?",
+    "enunciado": "Durante tratamento não operatório de lesão hepática, há hipotensão nova e piora da perfusão no controle à beira-leito. Qual resposta considera que o plano inicial dependia da estabilidade?",
     "opcoes": [
       "Manter o plano inicial até o horário da próxima imagem",
       "Oferecer dieta para prevenir hipoglicemia antes de reavaliar",
-      "Atribuir a hipotensão exclusivamente ao repouso",
+      "Repetir a hemoglobina no horário previsto e manter observação até haver confirmação laboratorial de perda",
+      "Solicitar nova imagem antes de avisar a equipe, ainda que isso retarde a resposta à deterioração circulatória",
       "Comunicar suspeita de hemorragia e apoiar reavaliação e resposta do trauma"
     ],
-    "correta": 3,
+    "correta": 4,
     "explicacao": "Lesões hepáticas podem sangrar. Instabilidade nova exige revisão imediata da estratégia e avaliação de controle hemorrágico.",
     "dificuldade": "avancada",
     "visual": {
@@ -4557,14 +5343,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "abdomen",
     "topico": "FAST negativo e sinais peritoneais",
-    "enunciado": "Em paciente inicialmente estável, o FAST foi negativo. Durante observação, surgem dor crescente e defesa involuntária. Qual passo é apropriado?",
+    "enunciado": "Em observação após trauma, o primeiro FAST foi negativo. A dor progride e a equipe identifica defesa involuntária nova. Qual conduta melhor considera as limitações do FAST para lesão de víscera oca?",
     "opcoes": [
-      "Acionar reavaliação médica e cirúrgica e apoiar investigação complementar conforme estabilidade",
       "Excluir lesão intra-abdominal e preparar alta",
       "Repetir apenas o mesmo exame no dia seguinte, mesmo com piora",
-      "Administrar dieta por tolerância e aguardar evolução"
+      "Acionar reavaliação médica e cirúrgica e apoiar investigação complementar conforme estabilidade",
+      "Manter o fluxo de alta enquanto pressão e frequência estiverem estáveis, repetindo o exame só se surgirem alterações circulatórias",
+      "Aguardar que o FAST se torne positivo antes de considerar revisão cirúrgica dos novos sinais peritoneais"
     ],
-    "correta": 0,
+    "correta": 2,
     "explicacao": "FAST negativo não exclui lesão de víscera oca. A piora do exame físico muda a conduta.",
     "dificuldade": "avancada",
     "visual": {
@@ -4589,14 +5376,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "abdomen",
     "topico": "Interpretação de FAST positivo",
-    "enunciado": "O gráfico mostra a pressão sistólica de uma vítima de colisão. O exame à beira-leito identifica líquido intraperitoneal, e a pele está fria. Qual interpretação deve liderar a discussão clínica?",
+    "enunciado": "Uma vítima de colisão apresenta pele fria e líquido intraperitoneal à ultrassonografia. No gráfico, a pressão sistólica cai entre a cena e a revisão. Qual hipótese tem suporte suficiente para orientar a resposta inicial?",
     "opcoes": [
-      "Choque exclusivamente neurogênico pela simples ocorrência de trauma",
       "Provável choque hemorrágico por sangramento intra-abdominal até esclarecimento",
+      "Choque exclusivamente neurogênico pela simples ocorrência de trauma",
       "Hipotensão fisiológica sem relevância porque o FAST não define o volume",
-      "Condição estável por ausência de perda externa"
+      "Choque distributivo decorrente de resposta inflamatória, pois a presença de líquido livre independe do risco de hemorragia",
+      "Choque obstrutivo por tamponamento, inferido a partir do líquido intraperitoneal e da hipotensão progressiva"
     ],
-    "correta": 1,
+    "correta": 0,
     "explicacao": "Hipotensão progressiva, sinais de hipoperfusão e líquido livre após trauma apontam para hemorragia intra-abdominal.",
     "dificuldade": "avancada",
     "visual": {
@@ -4622,14 +5410,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "Pressão de perfusão cerebral",
-    "enunciado": "A equipe revisa os valores do monitor invasivo. Qual é a pressão de perfusão cerebral calculada, em mmHg?",
+    "enunciado": "O monitor invasivo fornece PAM e PIC simultâneas. A equipe precisa registrar a pressão de perfusão cerebral e utiliza os valores do mesmo instante. Assinale a PPC em mmHg.",
     "opcoes": [
       "76",
       "84",
-      "58",
-      "110"
+      "50",
+      "110",
+      "58"
     ],
-    "correta": 2,
+    "correta": 4,
     "explicacao": "A PPC é PAM menos PIC. Com PAM de 84 mmHg e PIC de 26 mmHg, a PPC é 58 mmHg.",
     "dificuldade": "avancada",
     "visual": {
@@ -4650,14 +5439,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "Resposta de Cushing",
-    "enunciado": "Após TCE, o gráfico mostra a frequência cardíaca em queda. Em paralelo, a pressão arterial aumenta com ampliação da pressão de pulso e a respiração torna-se irregular. Qual padrão está presente?",
+    "enunciado": "Após TCE, a pressão arterial sobe, a pressão de pulso se alarga e o ritmo respiratório torna-se irregular. Observe a tendência da frequência cardíaca. Qual interpretação integra o conjunto?",
     "opcoes": [
-      "Resposta de Cushing, sugestiva de hipertensão intracraniana grave",
       "Choque hemorrágico compensado com taquicardia",
       "Padrão típico de hipoglicemia com sudorese isolada",
-      "Choque distributivo por febre sem alteração ventilatória"
+      "Resposta de Cushing, sugestiva de hipertensão intracraniana grave",
+      "Resposta vagal isolada da manipulação, que explica a progressão de todos os achados sem alteração da pressão intracraniana",
+      "Hipertensão reativa à dor com padrão ventilatório irregular, sem relação com a bradicardia progressiva"
     ],
-    "correta": 0,
+    "correta": 2,
     "explicacao": "Bradicardia, hipertensão com alargamento da pressão de pulso e respiração irregular compõem a resposta clássica de Cushing.",
     "dificuldade": "avancada",
     "visual": {
@@ -4683,14 +5473,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "Traumatismo cranioencefálico",
-    "enunciado": "Paciente com TCE apresenta Glasgow 7, SpO₂ 86% e pressão sistólica de 82 mmHg. Analise: I. Hipoxemia pode agravar lesão secundária. II. Hipotensão pode comprometer perfusão cerebral. III. Hiperventilação profilática intensa deve ser mantida rotineiramente. Assinale as corretas.",
+    "enunciado": "Em TCE grave, o paciente tem Glasgow 7, SpO₂ 86% e pressão sistólica de 82 mmHg. Analise.\nI. A hipoxemia agrava lesão secundária.\nII. A hipotensão compromete a perfusão cerebral.\nIII. Hiperventilação profilática intensa é indicada de rotina.\nEstá correto o que se afirma em",
     "opcoes": [
-      "I e III.",
-      "II e III.",
-      "I e II.",
-      "I, II e III."
+      "I e II",
+      "I e III",
+      "II e III",
+      "II, apenas",
+      "I, II e III"
     ],
-    "correta": 2,
+    "correta": 0,
     "explicacao": "Hipoxemia e hipotensão agravam lesão cerebral secundária. Hiperventilação intensa profilática não é rotina.",
     "dificuldade": "avancada",
     "autoral": true,
@@ -4703,14 +5494,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "Sinal pupilar de deterioração",
-    "enunciado": "O registro indica que uma pupila previamente reativa se tornou dilatada e não reativa, junto de redução da consciência. Qual conduta é prioritária?",
+    "enunciado": "A comparação pupilar mostra dilatação unilateral nova com perda de reatividade. Ao mesmo tempo, há piora da consciência. Qual sequência mantém a prioridade clínica sem deixar de documentar o exame comparativo?",
     "opcoes": [
       "Considerar a pupila uma variação normal sem verificar o histórico",
       "Aguardar o próximo horário de controle se não houve vômito",
+      "Repetir as pupilas no próximo horário para distinguir variação fisiológica e só então rever a via aérea",
       "Comunicar imediatamente a deterioração e apoiar reavaliação das funções vitais e neurológicas",
-      "Reavaliar apenas a pressão arterial e omitir o achado pupilar"
+      "Acionar imagem de crânio e completar todo o exame neurológico antes da reavaliação ventilatória e circulatória"
     ],
-    "correta": 2,
+    "correta": 3,
     "explicacao": "A alteração pupilar unilateral nova com queda de consciência pode indicar compressão neurológica e exige avaliação urgente.",
     "dificuldade": "avancada",
     "visual": {
@@ -4732,59 +5524,118 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "Trauma abdominal e craniano",
-    "enunciado": "Após impacto craniano, atleta apresenta confusão transitória e amnésia, sem perda de consciência. Tomografia sem lesão aguda. Qual interpretação é adequada?",
+    "enunciado": "Após impacto na cabeça, o atleta apresenta amnésia e confusão transitórias, sem perda de consciência e com tomografia sem lesão aguda. Qual interpretação permite planejar observação e seguimento adequados?",
     "opcoes": [
-      "Concussão é possível mesmo sem perda de consciência e com tomografia normal.",
-      "Concussão exige perda de consciência documentada.",
-      "Tomografia normal exclui alteração funcional traumática.",
-      "Amnésia isolada confirma hematoma epidural."
-    ],
-    "correta": 0,
-    "explicacao": "Concussão é alteração funcional após trauma e pode ocorrer sem perda de consciência ou alteração estrutural na tomografia.",
-    "dificuldade": "avancada",
-    "autoral": true
-  },
-  {
-    "tema": "tce",
-    "topico": "Trauma abdominal e craniano",
-    "enunciado": "Paciente com alteração súbita da consciência após queda apresenta glicemia capilar de 42 mg/dL. Qual interpretação orienta a avaliação?",
-    "opcoes": [
-      "O achado exclui lesão intracraniana concomitante.",
-      "A glicemia só deve ser corrigida após tomografia.",
-      "Hipoglicemia pode causar déficit neurológico e requer correção conforme protocolo, sem abandonar investigação do trauma.",
-      "O valor é esperado em TCE e não requer intervenção."
-    ],
-    "correta": 2,
-    "explicacao": "Hipoglicemia é causa reversível de alteração neurológica; sua presença não exclui trauma intracraniano.",
-    "dificuldade": "avancada",
-    "autoral": true
-  },
-  {
-    "tema": "tce",
-    "topico": "Trauma abdominal e craniano",
-    "enunciado": "Vítima de trauma apresenta dor cervical, parestesias e vômitos, necessitando manejo de via aérea. Qual princípio deve orientar a equipe?",
-    "opcoes": [
-      "Priorizar imobilização absoluta mesmo que impeça ventilação.",
-      "Restringir movimentos cervicais conforme indicação, mantendo prioridade da oxigenação e via aérea.",
-      "Realizar hiperextensão cervical rotineira para facilitar ventilação.",
-      "Liberar restrição cervical com base apenas na capacidade de falar."
+      "Concussão exige perda de consciência documentada",
+      "Concussão é possível mesmo sem perda de consciência e com tomografia normal",
+      "Tomografia normal exclui alteração funcional traumática",
+      "O quadro confirma lesão intracraniana estrutural apesar da imagem normal, pois a amnésia tem especificidade diagnóstica suficiente",
+      "A ausência de lesão na tomografia afasta concussão se as respostas do Glasgow já voltaram ao normal"
     ],
     "correta": 1,
-    "explicacao": "Proteção cervical deve ser conciliada com manutenção de via aérea e oxigenação; ameaças vitais têm prioridade.",
+    "explicacao": "Concussão é alteração funcional após trauma e pode ocorrer sem perda de consciência ou alteração estrutural na tomografia.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Registro após impacto",
+      "entries": [
+        [
+          "Consciência",
+          "Sem perda referida"
+        ],
+        [
+          "Sintomas",
+          "Amnésia e confusão transitórias"
+        ],
+        [
+          "Tomografia",
+          "Sem lesão aguda"
+        ]
+      ]
+    }
+  },
+  {
+    "tema": "tce",
+    "topico": "Trauma abdominal e craniano",
+    "enunciado": "Na investigação de rebaixamento após queda, a glicemia capilar é de 42 mg/dL. A pessoa sofreu impacto craniano. Qual abordagem considera as duas possíveis contribuições para o quadro?",
+    "opcoes": [
+      "Hipoglicemia pode causar déficit neurológico e requer correção conforme protocolo, sem abandonar investigação do trauma",
+      "O achado exclui lesão intracraniana concomitante",
+      "A glicemia só deve ser corrigida após tomografia",
+      "Corrigir a glicemia e suspender a investigação de trauma se houver melhora parcial da consciência",
+      "Priorizar apenas imagem de crânio e postergar a correção até a confirmação laboratorial, mesmo com sintomas"
+    ],
+    "correta": 0,
+    "explicacao": "Hipoglicemia é causa reversível de alteração neurológica; sua presença não exclui trauma intracraniano.",
+    "dificuldade": "avancada",
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Avaliação da alteração de consciência",
+      "entries": [
+        [
+          "Mecanismo",
+          "Queda com impacto craniano"
+        ],
+        [
+          "Glicemia capilar",
+          "42 mg/dL"
+        ],
+        [
+          "Exame neurológico",
+          "Rebaixamento"
+        ]
+      ]
+    }
+  },
+  {
+    "tema": "tce",
+    "topico": "Trauma abdominal e craniano",
+    "enunciado": "Uma vítima de trauma apresenta dor cervical, parestesia e vômitos com ventilação ameaçada. Julgue.\nI. É necessário preservar a proteção cervical durante o manejo da via aérea, na medida compatível com o suporte vital.\nII. A oxigenação tem prioridade e não deve aguardar diagnóstico por imagem.\nIII. Para melhorar a exposição da via aérea, a hiperextensão cervical deve ser a primeira manobra de rotina.\nEstá correto o que se afirma em",
+    "opcoes": [
+      "I e III, apenas",
+      "II e III, apenas",
+      "I, II e III",
+      "I e II, apenas",
+      "I, apenas"
+    ],
+    "correta": 3,
+    "explicacao": "A proteção cervical acompanha a abordagem da via aérea. A oxigenação não deve ser atrasada para exames nem depender de hiperextensão rotineira em suspeita de lesão.",
+    "dificuldade": "avancada",
+    "autoral": true,
+    "visual": {
+      "type": "image",
+      "image": "anatomia",
+      "title": "Achados no exame inicial",
+      "entries": [
+        [
+          "Cervical",
+          "Dor após trauma"
+        ],
+        [
+          "Neurológico",
+          "Parestesias"
+        ],
+        [
+          "Via aérea",
+          "Vômitos e ventilação ameaçada"
+        ]
+      ]
+    }
   },
   {
     "tema": "tce",
     "topico": "Lesão secundária",
-    "enunciado": "Paciente com TCE grave apresenta pressão arterial 78/42 mmHg e SpO₂ 85%. Considerando lesão cerebral secundária, qual intervenção tem prioridade?",
+    "enunciado": "Em TCE grave, a equipe identifica pressão de 78/42 mmHg e SpO₂ de 85%. Qual plano reduz a lesão secundária nos primeiros minutos?",
     "opcoes": [
-      "Hiperventilar intensamente de forma profilática antes de corrigir pressão.",
-      "Restringir suporte circulatório para evitar edema cerebral.",
-      "Corrigir hipoxemia e hipotensão prontamente, com suporte conforme protocolo.",
-      "Aguardar medida invasiva da PIC antes de iniciar suporte."
+      "Hiperventilar intensamente de forma profilática antes de corrigir pressão",
+      "Corrigir hipoxemia e hipotensão prontamente, com suporte conforme protocolo",
+      "Restringir suporte circulatório para evitar edema cerebral",
+      "Corrigir hipóxia inicialmente e deixar a hipotensão para depois da primeira tomografia se o ECG estiver estável",
+      "Tratar hipotensão e manter a saturação apenas observada até definir se há hipertensão intracraniana"
     ],
-    "correta": 2,
+    "correta": 1,
     "explicacao": "Hipoxemia e hipotensão reduzem oferta de oxigênio cerebral e agravam lesão secundária.",
     "dificuldade": "avancada",
     "autoral": true,
@@ -4797,15 +5648,16 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "Registro de Glasgow normal",
-    "enunciado": "Na avaliação de um adulto após impacto craniano, a ficha reúne as três melhores respostas. Qual registro é compatível?",
+    "enunciado": "Uma pessoa apresenta as melhores respostas ocular, verbal e motora da ficha após impacto craniano, mas relata amnésia do acidente. Assinale a combinação entre o escore registrado e a interpretação clínica.",
     "opcoes": [
-      "E4 V5 M6, total 15",
-      "E4 V4 M6, total 14",
-      "E3 V5 M6, total 14",
-      "E4 V5 M5, total 14"
+      "Glasgow 15 exclui concussão se todas as respostas do exame estiverem normais",
+      "Glasgow 14 porque a amnésia do evento reduz a pontuação de toda conversa orientada",
+      "Glasgow 15 confirma ausência de lesão traumática relevante se o paciente obedece a comandos",
+      "Glasgow 13 porque a avaliação motora deve ser descontada na presença de amnésia",
+      "Glasgow 15 no momento do exame, com necessidade de considerar a história de amnésia na avaliação do TCE"
     ],
-    "correta": 0,
-    "explicacao": "Olhos espontâneos, orientação e obediência valem, respectivamente, 4, 5 e 6 pontos.",
+    "correta": 4,
+    "explicacao": "Olhos espontâneos, conversa orientada e obediência a comandos somam 15. A amnésia do evento não reduz necessariamente a pontuação se a conversa está orientada, mas segue relevante para avaliar concussão e risco.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
@@ -4829,15 +5681,16 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "Glasgow e resposta anormal",
-    "enunciado": "No exame neurológico indicado pelo painel, o paciente abre os olhos apenas à pressão, emite sons e apresenta extensão anormal. Qual total corresponde à avaliação?",
+    "enunciado": "No exame apresentado, todos os componentes são testáveis. Assinale a combinação de Glasgow que distingue extensão anormal de flexão anormal e fornece o total correto.",
     "opcoes": [
-      "7 pontos",
-      "6 pontos",
-      "8 pontos",
-      "9 pontos"
+      "E2 V2 M3, total 7",
+      "E2 V3 M2, total 7",
+      "E2 V2 M4, total 8",
+      "E2 V2 M2, total 6",
+      "E3 V2 M2, total 7"
     ],
-    "correta": 1,
-    "explicacao": "Abertura à pressão vale 2, sons valem 2 e extensão motora vale 2, totalizando 6.",
+    "correta": 3,
+    "explicacao": "A abertura ocular à pressão vale 2, a emissão de sons vale 2 e a extensão à pressão vale 2. Flexão anormal receberia 3 no componente motor.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
@@ -4861,12 +5714,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "Vômitos após TCE",
-    "enunciado": "Durante observação, o número de episódios de vômito aumenta e o paciente fica mais sonolento. Qual medida é prioritária?",
+    "enunciado": "Durante observação após TCE, o número de vômitos aumenta conforme o gráfico e o paciente fica mais sonolento. Qual estratégia responde tanto ao risco de deterioração neurológica quanto ao de aspiração?",
     "opcoes": [
       "Administrar líquidos por boca e repetir controle apenas se houver novo trauma",
       "Aguardar alta prevista porque o primeiro exame foi tranquilizador",
       "Reavaliar consciência e via aérea e comunicar a piora prontamente",
-      "Registrar somente o total de vômitos ao final do dia"
+      "Administrar o antiemético prescrito e aguardar nova contagem de vômitos antes de reavaliar a consciência",
+      "Priorizar repetir o Glasgow e registrar a tendência, mantendo a avaliação da via aérea para após o resultado de imagem"
     ],
     "correta": 2,
     "explicacao": "Vômitos repetidos com sonolência após TCE constituem sinais de alerta e aumentam o risco de aspiração.",
@@ -4931,14 +5785,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "Suspeita de liquorreia",
-    "enunciado": "Após TCE, há saída nasal espontânea de líquido claro e suspeita de fratura de base. Qual manejo inicial de enfermagem é mais adequado?",
+    "enunciado": "Após TCE, aparece saída espontânea de líquido claro pelo nariz. A avaliação considera fratura de base do crânio. Qual conduta evita agravar a comunicação suspeita e documenta o evento?",
     "opcoes": [
-      "Comunicar o achado, observar o fluxo e evitar instrumentação ou tamponamento nasal às cegas",
       "Pedir que o paciente assoe o nariz com força para coletar amostra",
       "Introduzir um tampão profundo para interromper a drenagem",
-      "Considerar secreção comum e descartar a suspeita sem exame"
+      "Coletar a secreção por sonda nasal fina às cegas antes de comunicar a suspeita",
+      "Comunicar o achado, observar o fluxo e evitar instrumentação ou tamponamento nasal às cegas",
+      "Cobrir externamente e ocluir a narina com um tampão profundo para medir apenas a drenagem contralateral"
     ],
-    "correta": 0,
+    "correta": 3,
     "explicacao": "Líquido claro após trauma pode ser líquor. A prioridade é avaliação especializada sem manobras que aumentem o risco.",
     "dificuldade": "avancada",
     "visual": {
@@ -4960,12 +5815,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "Observação neurológica",
-    "enunciado": "O gráfico mostra redução de Glasgow durante observação. Qual conjunto deve acompanhar a reavaliação e a comunicação?",
+    "enunciado": "Na observação neurológica, o total de Glasgow passa de 15 para 12. Comparar apenas os totais não revela qual domínio mudou. Qual registro apoia a reavaliação e a comunicação da tendência?",
     "opcoes": [
       "Apenas o menor total, sem horário ou fatores de confusão",
       "Componentes de Glasgow, pupilas, sinais vitais, horário e condições do exame",
       "Somente pupilas, porque o total de Glasgow já foi registrado",
-      "Somente dor referida, sem nova avaliação neurológica"
+      "Registrar componentes e horário, deixando pupilas e sinais vitais apenas na ficha de admissão",
+      "Registrar pupilas e o total atual com horário, usando o valor agregado para inferir qual componente se alterou"
     ],
     "correta": 1,
     "explicacao": "Documentar componentes e achados seriados caracteriza a deterioração e permite comparar avaliações em condições conhecidas.",
@@ -4993,14 +5849,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "Crise após TCE",
-    "enunciado": "Um paciente apresenta crise tônico-clônica durante a observação. Que ação integra a resposta inicial da equipe de enfermagem?",
+    "enunciado": "Durante observação pós-trauma, o paciente apresenta movimentos tônico-clônicos generalizados. Qual sequência inicial permite apoio à via aérea e avaliação da duração da crise?",
     "opcoes": [
       "Conter braços e pernas à força para cessar a crise",
       "Introduzir objeto rígido na boca para proteger a língua",
-      "Proteger de lesões, cronometrar a crise, apoiar via aérea e acionar ajuda",
-      "Oferecer água imediatamente durante os movimentos"
+      "Iniciar contagem somente após a crise cessar, mantendo o paciente imobilizado sob forte contenção durante os abalos",
+      "Colocar um objeto macio entre os dentes para proteger a língua e avaliar respiração somente quando a pessoa despertar",
+      "Proteger de lesões, cronometrar a crise, apoiar via aérea e acionar ajuda"
     ],
-    "correta": 2,
+    "correta": 4,
     "explicacao": "A resposta protege a pessoa, orienta suporte e registra a duração. Contenção forçada e objetos na boca podem causar dano.",
     "dificuldade": "avancada",
     "visual": {
@@ -5065,12 +5922,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "Elevação da pressão intracraniana",
-    "enunciado": "Em TCE grave, a PIC aumenta de forma sustentada no gráfico e o exame neurológico piora. Qual ação é prioritária?",
+    "enunciado": "O monitor de PIC mostra elevação sustentada, acompanhada de piora do exame neurológico. Qual sequência distingue a checagem de artefato do atraso indevido na resposta clínica?",
     "opcoes": [
       "Desligar o alarme e aguardar que a tendência se normalize",
       "Verificar a leitura em paralelo à avaliação do paciente e comunicar a elevação sustentada de imediato",
       "Atribuir toda elevação a artefato até o próximo plantão",
-      "Modificar a altura de referência sem protocolo para reduzir o valor exibido"
+      "Recalibrar o sistema e manter a pessoa sem avaliação até a curva voltar ao padrão anterior",
+      "Comunicar o valor e iniciar nova série de medidas antes de reavaliar ventilação, pressão arterial e pupilas"
     ],
     "correta": 1,
     "explicacao": "A tendência com piora clínica exige avaliação e comunicação urgentes. A qualidade da medida deve ser verificada sem atrasar o cuidado.",
@@ -5137,14 +5995,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "Mudança do nível de consciência",
-    "enunciado": "O Glasgow cai de 14 para 10 e surge anisocoria após trauma. Qual sequência é mais adequada?",
+    "enunciado": "Uma pessoa em observação por TCE passa de Glasgow 14 para 10 e desenvolve anisocoria nova. Assinale a sequência que melhor preserva funções vitais durante a resposta à deterioração.",
     "opcoes": [
       "Esperar nova queda de dois pontos para comunicar",
       "Priorizar apenas o formulário de retorno ambulatorial",
-      "Levar o paciente sem monitorização para imagem antes de avaliar suas funções vitais",
-      "Acionar resposta imediata, reavaliar via aérea, ventilação e circulação e documentar a mudança neurológica"
+      "Acionar resposta imediata, reavaliar via aérea, ventilação e circulação e documentar a mudança neurológica",
+      "Solicitar repetir a tomografia e transferir sem iniciar reavaliação das funções vitais, para abreviar o tempo até o exame",
+      "Observar até obter nova medida de Glasgow e, se a anisocoria permanecer, comunicar apenas o achado pupilar"
     ],
-    "correta": 3,
+    "correta": 2,
     "explicacao": "Deterioração rápida exige suporte vital e resposta neurológica urgente, com documentação da mudança.",
     "dificuldade": "avancada",
     "visual": {
@@ -5165,12 +6024,13 @@ window.BANCO_QUESTOES = [
   {
     "tema": "tce",
     "topico": "PAM, PIC e tendência",
-    "enunciado": "No momento 1, a PAM é 90 mmHg e a PIC, 20 mmHg. No momento 2, a PAM continua 90 mmHg e a PIC aumenta para 32 mmHg. Como a PPC variou?",
+    "enunciado": "A PAM se mantém em 90 mmHg nas duas medidas, mas a PIC muda segundo o gráfico. Calcule a PPC nas duas ocasiões e assinale a interpretação da variação.",
     "opcoes": [
       "Caiu de 70 para 58 mmHg",
       "Subiu de 70 para 82 mmHg",
       "Caiu de 90 para 70 mmHg",
-      "Permaneceu em 90 mmHg"
+      "Caiu de 70 para 62 mmHg",
+      "Caiu de 90 para 58 mmHg"
     ],
     "correta": 0,
     "explicacao": "PPC = PAM − PIC. Subtraindo 20 e 32 de 90, obtêm-se 70 e 58 mmHg.",
@@ -5194,14 +6054,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Síndrome compartimental",
-    "enunciado": "Após fratura de tíbia, a dor cresce apesar de analgesia, piora com extensão passiva e o compartimento está tenso. Ainda se palpa pulso distal. Qual hipótese deve ser comunicada com urgência?",
+    "enunciado": "Após fratura de tíbia, há dor desproporcional apesar da analgesia, dor à extensão passiva e tensão do compartimento. O pulso distal está presente. Qual hipótese melhor explica os achados sem exigir perda do pulso?",
     "opcoes": [
       "Isquemia excluída pelo pulso, compatível apenas com contusão superficial",
-      "Síndrome compartimental aguda",
       "Trombose venosa crônica como explicação suficiente",
-      "Dor muscular tardia benigna, esperada em qualquer fratura"
+      "Neuropraxia isolada pelo trauma, que explicaria a dor intensa à extensão passiva e excluiria aumento de pressão local",
+      "Trombose venosa distal, diagnosticada pelo conjunto mesmo sem investigação adicional",
+      "Síndrome compartimental aguda"
     ],
-    "correta": 1,
+    "correta": 4,
     "explicacao": "Dor desproporcional e à mobilização passiva são alertas. Pulso distal palpável não exclui síndrome compartimental.",
     "dificuldade": "avancada",
     "visual": {
@@ -5267,17 +6128,40 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Trauma musculoesquelético",
-    "enunciado": "Após imobilização de fratura de tíbia, paciente apresenta dor progressiva desproporcional, parestesia e dor à mobilização passiva dos dedos. Pulso distal palpável. Qual conduta de enfermagem é prioritária?",
+    "enunciado": "Após imobilizar fratura de tíbia, a dor piora apesar da analgesia, surgem parestesia e dor à mobilização passiva. O pulso distal continua palpável. Qual ação de enfermagem tem precedência sobre nova dose analgésica de rotina?",
     "opcoes": [
-      "Registrar perfusão preservada e manter avaliação no horário habitual.",
-      "Comunicar imediatamente suspeita de síndrome compartimental e reavaliar estado neurovascular.",
-      "Elevar o membro muito acima do coração e aguardar resposta.",
-      "Reforçar compressão externa para reduzir edema."
+      "Registrar perfusão preservada e manter avaliação no horário habitual",
+      "Comunicar imediatamente suspeita de síndrome compartimental e reavaliar estado neurovascular",
+      "Elevar o membro muito acima do coração e aguardar resposta",
+      "Reavaliar a sensibilidade e aguardar desaparecimento do pulso para comunicar possível aumento da pressão compartimental",
+      "Reforçar a tala para conter o edema, registrando a dor para informar na troca de turno"
     ],
     "correta": 1,
     "explicacao": "Pulso palpável não exclui síndrome compartimental. O quadro exige avaliação urgente para evitar isquemia e dano permanente.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Vigilância pós-imobilização",
+      "entries": [
+        [
+          "Dor",
+          "Em progressão apesar de analgesia"
+        ],
+        [
+          "Sensibilidade",
+          "Parestesia nova"
+        ],
+        [
+          "Mobilização passiva",
+          "Dolorosa"
+        ],
+        [
+          "Pulso distal",
+          "Palpável"
+        ]
+      ]
+    }
   },
   {
     "tema": "musculo",
@@ -5319,14 +6203,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Trauma musculoesquelético",
-    "enunciado": "Após atropelamento, paciente apresenta suspeita de fratura pélvica instável, taquicardia e hipotensão, sem hemorragia externa evidente. Qual hipótese orienta a prioridade?",
+    "enunciado": "Em atropelamento de alta energia, a pessoa tem suspeita de lesão pélvica, taquicardia e hipotensão, sem perda visível importante. Qual hipótese deve ser considerada ao procurar uma fonte de choque?",
     "opcoes": [
-      "Choque neurogênico confirmado pela taquicardia.",
-      "Hemorragia oculta pélvica ou retroperitoneal, exigindo abordagem urgente.",
-      "Choque distributivo confirmado pela ausência de sangramento externo.",
-      "Perda sanguínea clinicamente irrelevante por ausência de ferida aberta."
+      "Choque neurogênico confirmado pela taquicardia",
+      "Choque distributivo confirmado pela ausência de sangramento externo",
+      "Hemorragia oculta pélvica ou retroperitoneal, exigindo abordagem urgente",
+      "Choque obstrutivo como consequência direta da fratura pélvica, independentemente do exame torácico",
+      "Hemorragia restrita à superfície corporal, a ser descartada pela ausência de sangue visível antes de avaliar a pelve"
     ],
-    "correta": 1,
+    "correta": 2,
     "explicacao": "Fraturas pélvicas podem produzir hemorragia interna importante; ausência de sangramento externo não exclui choque hemorrágico.",
     "dificuldade": "avancada",
     "autoral": true,
@@ -5339,59 +6224,114 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Trauma musculoesquelético",
-    "enunciado": "Após imobilização de fratura, extremidade torna-se fria, pálida e sem pulso distal previamente palpável. Qual conduta é prioritária?",
+    "enunciado": "Antes da tala, o pulso distal era palpável. Após a imobilização, a extremidade fica fria e pálida, e o pulso deixa de ser detectado. Qual encaminhamento é mais apropriado para o achado novo?",
     "opcoes": [
-      "Reavaliar apenas após o próximo horário de analgesia.",
-      "Elevar o membro e aguardar retorno espontâneo do pulso.",
-      "Registrar como evolução habitual do edema pós-trauma.",
-      "Reavaliar imediatamente estado neurovascular, comunicar urgência e verificar compressão da imobilização conforme protocolo."
+      "Reavaliar apenas após o próximo horário de analgesia",
+      "Reavaliar imediatamente estado neurovascular, comunicar urgência e verificar compressão da imobilização conforme protocolo",
+      "Elevar o membro e aguardar retorno espontâneo do pulso",
+      "Confirmar ausência de fluxo com imagem antes de comunicar, mantendo a tala com a mesma tensão",
+      "Repetir palpação no membro oposto e, se houver pulso nele, aguardar retorno espontâneo no membro imobilizado"
     ],
-    "correta": 3,
+    "correta": 1,
     "explicacao": "Perda de pulso e sinais de isquemia exigem avaliação imediata para prevenir dano irreversível.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "image",
+      "image": "membro",
+      "title": "Comparação após imobilização",
+      "entries": [
+        [
+          "Antes",
+          "Pulso distal presente"
+        ],
+        [
+          "Depois",
+          "Pulso não detectado e extremidade fria e pálida"
+        ]
+      ]
+    }
   },
   {
     "tema": "musculo",
     "topico": "Trauma musculoesquelético",
-    "enunciado": "Após queda, paciente apresenta deformidade articular evidente. A radiografia demonstra perda completa da congruência entre superfícies articulares, sem fratura visível. Qual diagnóstico corresponde ao achado?",
+    "enunciado": "Após trauma articular, a radiografia mostra perda completa de contato entre as superfícies articulares, sem traço ósseo identificável. Assinale o termo que descreve o achado radiográfico.",
     "opcoes": [
-      "Luxação.",
-      "Entorse grau I.",
-      "Subluxação.",
-      "Contusão periarticular."
+      "Entorse grau III",
+      "Fratura intra-articular sem deslocamento",
+      "Subluxação, pois houve perda completa, mas sem traço de fratura",
+      "Diástase, porque a ausência de osso fraturado exclui deslocamento articular",
+      "Luxação"
     ],
-    "correta": 0,
+    "correta": 4,
     "explicacao": "Luxação implica perda completa da congruência articular; subluxação é parcial e entorse envolve lesão ligamentar.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Laudo radiográfico",
+      "entries": [
+        [
+          "Superfícies articulares",
+          "Sem contato entre si"
+        ],
+        [
+          "Traço de fratura",
+          "Não identificado"
+        ],
+        [
+          "Achado clínico",
+          "Deformidade após queda"
+        ]
+      ]
+    }
   },
   {
     "tema": "musculo",
     "topico": "Trauma musculoesquelético",
-    "enunciado": "Após amputação traumática de dedo, a equipe controla a hemorragia. Qual forma de acondicionamento do segmento é adequada para transporte?",
+    "enunciado": "Após amputação traumática de dedo, a pessoa já recebe controle da hemorragia e suporte. Qual método de acondicionamento preserva o segmento para transporte sem contato direto com gelo?",
     "opcoes": [
-      "Imersão direta em solução salina com gelo.",
-      "Contato direto do segmento com gelo para congelamento rápido.",
-      "Manutenção em recipiente aberto à temperatura ambiente.",
-      "Envolver em gaze estéril levemente umedecida, colocar em saco impermeável fechado e resfriar indiretamente."
+      "Imersão direta em solução salina com gelo",
+      "Contato direto do segmento com gelo para congelamento rápido",
+      "Envolver em gaze estéril levemente umedecida, colocar em saco impermeável fechado e resfriar indiretamente",
+      "Colocar o segmento em saco com solução salina em volume suficiente para submergi-lo e encostar o saco diretamente na lesão do paciente",
+      "Envolver o segmento, colocá-lo em saco permeável e mergulhá-lo em água com gelo durante todo o trajeto"
     ],
-    "correta": 3,
+    "correta": 2,
     "explicacao": "Resfriamento indireto e proteção estéril preservam o segmento sem congelamento ou imersão direta.",
     "dificuldade": "avancada",
-    "autoral": true
+    "autoral": true,
+    "visual": {
+      "type": "object",
+      "title": "Situação antes do transporte",
+      "entries": [
+        [
+          "Paciente",
+          "Controle de hemorragia em andamento"
+        ],
+        [
+          "Segmento",
+          "Dedo amputado"
+        ],
+        [
+          "Kit",
+          "Gaze estéril, saco impermeável e fonte de frio"
+        ]
+      ]
+    }
   },
   {
     "tema": "musculo",
     "topico": "Complicações do esmagamento",
-    "enunciado": "Após compressão prolongada do membro, o paciente tem dor muscular e urina escura. Que complicação sistêmica pode acompanhar esse padrão?",
+    "enunciado": "Após compressão prolongada de um membro, surgem dor muscular e urina escura. Qual associação fisiopatológica explica a necessidade de vigiar tanto função renal quanto ritmo cardíaco?",
     "opcoes": [
+      "Rabdomiólise com risco de hipercalemia e lesão renal aguda",
       "Lesão renal isolada por obstrução uretral sem repercussão muscular",
       "Hipocalemia previsível por liberação de potássio muscular",
-      "Rabdomiólise com risco de hipercalemia e lesão renal aguda",
-      "Hemólise crônica obrigatória sem alteração renal"
+      "Lesão muscular com perda intracelular de potássio que torna hipocalemia a alteração esperada e dispensa ECG contínuo",
+      "Urina escura por mioglobina, mas sem risco de lesão renal se houver qualquer diurese nas primeiras horas"
     ],
-    "correta": 2,
+    "correta": 0,
     "explicacao": "A destruição muscular libera potássio e mioglobina, com risco de arritmia e lesão renal.",
     "dificuldade": "avancada",
     "visual": {
@@ -5416,14 +6356,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Avaliação antes e depois da tala",
-    "enunciado": "Após imobilizar uma fratura, o profissional consulta o registro prévio. Qual conjunto precisa ser repetido e comparado?",
+    "enunciado": "Antes de imobilizar a fratura, a equipe registrou os dados da ficha. Qual conjunto deve ser repetido para distinguir alteração de perfusão e alteração nervosa introduzidas ou agravadas após a tala?",
     "opcoes": [
-      "Perfusão distal, pulso, sensibilidade e função motora",
       "Somente a intensidade da dor ao redor da tala",
       "Somente a pressão sistólica no membro contralateral",
-      "Somente a medida do comprimento da tala"
+      "Apenas pulso distal e saturação sistêmica, inferindo função nervosa pela preservação do pulso",
+      "Perfusão distal, pulso, sensibilidade e função motora",
+      "Pulso, enchimento capilar e temperatura local, sem comparar sensibilidade ou movimentos dos dedos"
     ],
-    "correta": 0,
+    "correta": 3,
     "explicacao": "Comparar exame neurovascular distal antes e depois detecta alteração relacionada à lesão ou compressão pelo dispositivo.",
     "dificuldade": "avancada",
     "visual": {
@@ -5452,14 +6393,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Sinais de isquemia distal",
-    "enunciado": "Após trauma no joelho, o pé torna-se frio e pálido. Qual achado adicional reforça ameaça isquêmica?",
+    "enunciado": "Após trauma de joelho, o pé do lado acometido fica frio e pálido. Qual achado comparativo do exame distal reforça de modo mais direto a suspeita de comprometimento arterial?",
     "opcoes": [
       "Equimose superficial distante da articulação com perfusão simétrica",
-      "Pulso distal reduzido ou ausente, comparado ao outro membro",
       "Dor leve ao toque localizada sobre a pele",
-      "Pé aquecido com enchimento capilar semelhante ao lado oposto"
+      "Pulso distal reduzido ou ausente, comparado ao outro membro",
+      "Presença de pulso contralateral reduzido em relação ao lado frio e pálido",
+      "Sensibilidade reduzida no lado lesionado, com pulsos e enchimento capilar iguais aos do lado contralateral"
     ],
-    "correta": 1,
+    "correta": 2,
     "explicacao": "Frialdade, palidez e alteração de pulso sugerem comprometimento arterial e exigem avaliação urgente.",
     "dificuldade": "avancada",
     "visual": {
@@ -5481,14 +6423,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Prioridade no politrauma",
-    "enunciado": "Uma vítima de colisão apresenta deformidade importante no braço e obstrução da via aérea com ventilação ineficaz, sem hemorragia externa exsanguinante. Qual ação tem precedência?",
+    "enunciado": "Na avaliação primária de uma vítima sem hemorragia externa exsanguinante, encontram-se obstrução de via aérea, ventilação ineficaz e deformidade importante no braço. Qual prioridade segue a sequência XABCDE?",
     "opcoes": [
+      "Manejar via aérea e ventilação, com proteção cervical conforme o mecanismo",
       "Imobilizar primeiro a fratura visualmente mais chamativa",
       "Concluir avaliação neurovascular do braço antes de intervir",
-      "Manejar via aérea e ventilação, com proteção cervical conforme o mecanismo",
-      "Fotografar a deformidade antes de mudar a posição"
+      "Iniciar avaliação de circulação pela fratura e reservar a via aérea para depois do exame neurovascular distal",
+      "Priorizar a proteção cervical em posição fixa e aguardar o término da imobilização do braço antes de iniciar suporte ventilatório"
     ],
-    "correta": 2,
+    "correta": 0,
     "explicacao": "Na ausência de hemorragia exsanguinante, a ameaça à via aérea e à ventilação precede a avaliação detalhada do membro.",
     "dificuldade": "avancada",
     "visual": {
@@ -5517,15 +6460,16 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Cuidado inicial na fratura aberta",
-    "enunciado": "Um trabalhador apresenta ferida comunicante com fratura e sangramento controlado. Qual conduta inicial da equipe é adequada?",
+    "enunciado": "Na avaliação inicial de uma fratura exposta, o sangramento já foi controlado. Julgue.\nI. Cobrir a ferida com material estéril.\nII. Documentar o exame neurovascular antes e depois da imobilização sempre que a situação permitir.\nIII. Reintroduzir fragmento exposto para facilitar o enfaixamento de rotina.\nEstá correto o que se afirma em",
     "opcoes": [
-      "Tentar recolocar o fragmento exposto à força dentro da ferida",
-      "Explorar profundamente a ferida com instrumento antes de imobilizar",
-      "Aguardar imagem sem proteger a ferida ou examinar o membro",
-      "Proteger com cobertura estéril, imobilizar segundo protocolo e checar perfusão distal"
+      "I e III, apenas",
+      "II e III, apenas",
+      "I, II e III",
+      "I e II, apenas",
+      "I, apenas"
     ],
     "correta": 3,
-    "explicacao": "Cobertura estéril e imobilização limitam contaminação e lesão adicional. A avaliação neurovascular deve acompanhar a intervenção.",
+    "explicacao": "A cobertura protege os tecidos e a comparação neurovascular permite detectar alterações introduzidas ou agravadas pela imobilização. Não se deve improvisar a reintrodução de fragmentos expostos.",
     "dificuldade": "avancada",
     "visual": {
       "type": "image",
@@ -5550,14 +6494,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Deterioração sob imobilização",
-    "enunciado": "O gráfico registra dor em ascensão sob uma tala. Surgem parestesia e tensão local. Qual conduta é prioritária?",
+    "enunciado": "A curva de dor piora após aplicação de tala. Surgem parestesias e tensão no compartimento. Qual conduta reconhece a ameaça sem depender de perda de pulso ou falha completa da perfusão?",
     "opcoes": [
-      "Reavaliar imediatamente o estado neurovascular, inspecionar a imobilização e acionar avaliação urgente",
       "Aumentar a compressão da tala para conter o edema",
+      "Reavaliar imediatamente o estado neurovascular, inspecionar a imobilização e acionar avaliação urgente",
       "Atribuir a dor à ansiedade e rever apenas no dia seguinte",
-      "Usar o pulso palpável para dispensar nova avaliação"
+      "Solicitar analgesia adicional e refazer o exame distal apenas se a dor persistir após a dose",
+      "Reavaliar o pulso e manter vigilância no intervalo de rotina se ele estiver palpável, mesmo com parestesia nova"
     ],
-    "correta": 0,
+    "correta": 1,
     "explicacao": "A associação de dor crescente, tensão e parestesia sugere ameaça compartimental, mesmo com pulso preservado.",
     "dificuldade": "avancada",
     "visual": {
@@ -5583,14 +6528,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Trauma pélvico instável",
-    "enunciado": "Após atropelamento, há dor pélvica e sinais de choque sem sangramento externo importante. Qual medida integra a resposta inicial?",
+    "enunciado": "Após atropelamento, a vítima tem dor pélvica e sinais de choque sem hemorragia externa relevante. Qual medida inicial evita manobras que agravem a perda e responde à suspeita de instabilidade pélvica?",
     "opcoes": [
       "Realizar manobras repetidas de abertura da pelve para confirmar instabilidade",
-      "Suspeitar de hemorragia pélvica e apoiar estabilização conforme protocolo sem mobilizações repetidas",
       "Colocar o paciente em pé para discriminar dor muscular de lesão óssea",
-      "Aguardar exame completo de todos os membros antes de comunicar o choque"
+      "Realizar uma nova manobra provocativa após cada transferência para verificar se a pelve voltou a ficar instável",
+      "Aguardar radiografia para aplicar medidas de estabilização previstas no protocolo, mesmo se a suspeita clínica e a instabilidade forem fortes",
+      "Suspeitar de hemorragia pélvica e apoiar estabilização conforme protocolo sem mobilizações repetidas"
     ],
-    "correta": 1,
+    "correta": 4,
     "explicacao": "A pelve pode ser fonte de hemorragia significativa. Avaliações mecânicas repetidas podem piorar o sangramento.",
     "dificuldade": "avancada",
     "visual": {
@@ -5616,14 +6562,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Conservação de segmento amputado",
-    "enunciado": "O controle da hemorragia do paciente foi iniciado. A equipe recebe um segmento amputado recuperado no local. Qual acondicionamento é apropriado para transporte?",
+    "enunciado": "Um segmento amputado é entregue à equipe sem proteção, ao lado de um recipiente com gelo. O controle da hemorragia do paciente já começou. Qual preparação separa o tecido do meio refrigerante sem impedir o resfriamento?",
     "opcoes": [
       "Colocar diretamente sobre gelo até congelar",
       "Mergulhar em água não estéril para manter o tecido hidratado",
-      "Envolver em cobertura estéril umedecida, selar em saco impermeável e resfriar indiretamente",
-      "Transporte a seco junto a uma fonte de calor"
+      "Envolver o segmento e colocá-lo dentro do recipiente com gelo sem uma barreira impermeável, para evitar acúmulo de umidade",
+      "Acondicionar em saco impermeável com gelo dentro do mesmo compartimento, deixando a cobertura estéril como única proteção de contato",
+      "Envolver em cobertura estéril umedecida, selar em saco impermeável e resfriar indiretamente"
     ],
-    "correta": 2,
+    "correta": 4,
     "explicacao": "O acondicionamento estéril e resfriamento indireto limitam contaminação e dano por congelamento. A pessoa segue como prioridade.",
     "dificuldade": "avancada",
     "visual": {
@@ -5648,14 +6595,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Vigilância na rabdomiólise",
-    "enunciado": "Após esmagamento, o gráfico mostra potássio em elevação e o paciente apresenta urina escura. Qual medida ganha prioridade?",
+    "enunciado": "Após esmagamento, o paciente mantém urina escura e o potássio sobe conforme o gráfico. Qual plano de enfermagem integra o risco elétrico imediato e o acompanhamento renal?",
     "opcoes": [
-      "Comunicar o aumento e manter vigilância eletrocardiográfica e renal conforme protocolo",
       "Suspender a monitorização se o ritmo parecia normal na chegada",
       "Concentrar a avaliação apenas na coloração da urina",
-      "Aguardar perda completa da diurese para reportar a alteração"
+      "Comunicar o aumento e manter vigilância eletrocardiográfica e renal conforme protocolo",
+      "Repetir creatinina antes de comunicar o potássio, porque risco elétrico depende de insuficiência renal confirmada",
+      "Manter vigilância da cor da urina e instalar ECG apenas se aparecerem palpitações ou taquicardia evidentes"
     ],
-    "correta": 0,
+    "correta": 2,
     "explicacao": "Liberação de potássio após lesão muscular pode causar arritmia antes de surgirem sinais renais avançados.",
     "dificuldade": "avancada",
     "visual": {
@@ -5681,14 +6629,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Limite do pulso distal",
-    "enunciado": "O paciente com lesão de perna apresenta dor desproporcional e parestesia nova, mantendo pulso pedioso palpável. O que o pulso permite concluir?",
+    "enunciado": "A pessoa com fratura de perna tem dor desproporcional e parestesia, mas o pulso pedioso continua palpável. Qual inferência sobre fluxo arterial e perfusão tecidual é válida?",
     "opcoes": [
-      "Exclui qualquer ameaça isquêmica aos tecidos do compartimento",
       "Confirma fluxo pulsátil detectável, mas não afasta síndrome compartimental",
+      "Exclui qualquer ameaça isquêmica aos tecidos do compartimento",
       "Define que a dor é exclusivamente de origem óssea",
-      "Torna dispensável reavaliação seriada e comunicação"
+      "O pulso palpável confirma perfusão adequada dos tecidos profundos, embora não descarte edema superficial",
+      "A preservação do pulso reduz o risco da síndrome o suficiente para aguardar perda de força antes de iniciar reavaliação"
     ],
-    "correta": 1,
+    "correta": 0,
     "explicacao": "A pressão compartimental compromete a microcirculação antes de abolir o fluxo palpável em uma artéria maior.",
     "dificuldade": "avancada",
     "visual": {
@@ -5753,14 +6702,15 @@ window.BANCO_QUESTOES = [
   {
     "tema": "musculo",
     "topico": "Reavaliação sob tala",
-    "enunciado": "Na hora seguinte a uma fratura imobilizada, a dor cresce segundo o gráfico. O exame identifica parestesia nova e dor à extensão passiva. Qual conclusão deve orientar a tomada de decisão?",
+    "enunciado": "A curva de dor aumenta após imobilização de fratura. A reavaliação confirma parestesia e dor ao alongamento passivo. Qual conclusão deve orientar a prioridade na passagem do caso à equipe de trauma?",
     "opcoes": [
       "O padrão é suficientemente explicado por edema leve e permite alta imediata",
+      "Há suspeita de síndrome compartimental e necessidade de avaliação urgente",
       "A dor comprova trombose venosa crônica",
-      "O aumento é fisiológico quando há pulso presente e dispensa avaliação",
-      "Há suspeita de síndrome compartimental e necessidade de avaliação urgente"
+      "Dor pós-imobilização sem urgência desde que a pressão sistêmica esteja estável e não haja sangramento externo",
+      "Possível neuropraxia transitória, com avaliação do compartimento indicada somente depois de o resultado da analgesia ser conhecido"
     ],
-    "correta": 3,
+    "correta": 1,
     "explicacao": "Dor crescente, parestesia e dor ao estiramento passivo são compatíveis com elevação da pressão compartimental.",
     "dificuldade": "avancada",
     "visual": {

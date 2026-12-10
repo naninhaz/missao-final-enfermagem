@@ -12,6 +12,7 @@
     dreno: 'Esquema de um dreno pleural conectado a um coletor abaixo do tórax.',
     equipamento: 'Esquema de um equipamento de monitorização à beira-leito.',
     ficha: 'Ilustração de uma ficha de avaliação clínica.',
+    membro: 'Esquema de referência de um membro inferior e do local do exame distal.',
     pupilas: 'Comparação esquemática de duas pupilas com diâmetros diferentes, sem escala.',
     rede: 'Esquema de unidades assistenciais ligadas por conexões de referência.'
   };

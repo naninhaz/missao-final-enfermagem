@@ -157,3 +157,8 @@
   min-height: 32px;
   color: #493470;
 }
+
+.question,
+.case-review-stem {
+  white-space: pre-line;
+}
