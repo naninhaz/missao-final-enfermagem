@@ -17,16 +17,18 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "rede",
-    "topico": "Rede de urgência",
-    "enunciado": "Qual serviço é voltado ao atendimento móvel pré-hospitalar?",
+    "topico": "Regulação",
+    "enunciado": "Uma UPA recebe vítima de colisão com instabilidade persistente e necessidade de cirurgia indisponível na unidade. Considerando a organização da RUE, assinale a conduta adequada.",
     "opcoes": [
-      "SAMU",
-      "UTI",
-      "Enfermaria",
-      "Ambulatório eletivo"
+      "Estabilizar conforme recursos disponíveis e articular transferência regulada com suporte compatível",
+      "Encaminhar imediatamente em veículo comum para reduzir o tempo",
+      "Aguardar normalização completa dos sinais vitais antes de solicitar vaga",
+      "Transferir sem comunicação prévia para o hospital mais próximo"
     ],
     "correta": 0,
-    "explicacao": "O SAMU realiza regulação médica e atendimento móvel às urgências."
+    "explicacao": "A regulação e a continuidade do suporte reduzem riscos durante a transferência.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "rede",
@@ -300,16 +302,18 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "avaliacao",
-    "topico": "Avaliação inicial e secundária",
-    "enunciado": "No XABCDE, a letra B corresponde a quê?",
+    "topico": "Glasgow",
+    "enunciado": "Após acidente, paciente abre os olhos ao chamado, emite palavras desconexas e localiza estímulo doloroso. Qual pontuação deve ser registrada?",
     "opcoes": [
-      "Respiração e ventilação",
-      "Balanço hídrico",
-      "Batimentos cardíacos apenas",
-      "Busca de histórico"
+      "11",
+      "10",
+      "12",
+      "9"
     ],
     "correta": 0,
-    "explicacao": "B avalia ventilação, frequência, expansibilidade e oxigenação."
+    "explicacao": "E3 + V3 + M5 = 11.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "avaliacao",
@@ -552,16 +556,18 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "suporte",
-    "topico": "suporte",
-    "enunciado": "Qual frequência de compressões em RCP de adulto?",
+    "topico": "RCP",
+    "enunciado": "Durante RCP em adulto sem via aérea avançada, a equipe realiza 140 compressões/min, profundidade de 4 cm e pausas de 18 segundos. Qual ajuste melhora a qualidade?",
     "opcoes": [
-      "100 a 120 por minuto",
-      "40 a 60 por minuto",
-      "150 a 180 por minuto",
-      "20 a 30 por minuto"
+      "100–120/min, 5–6 cm e minimizar interrupções",
+      "120–140/min, 4–5 cm e manter pausas",
+      "80–100/min, 6–7 cm e reduzir ventilação",
+      "100–120/min, 3–4 cm e pausas de 15 segundos"
     ],
     "correta": 0,
-    "explicacao": "A frequência recomendada é 100–120/min."
+    "explicacao": "Frequência, profundidade e fração de compressão são determinantes da qualidade.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "suporte",
@@ -801,16 +807,18 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "dva",
-    "topico": "dva",
-    "enunciado": "Qual vasopressor é geralmente utilizado como primeira escolha no choque séptico?",
+    "topico": "Cálculo de infusão",
+    "enunciado": "Prescrição de noradrenalina 0,15 mcg/kg/min para adulto de 60 kg. Solução final contém 4 mg em 200 mL. Qual vazão em mL/h?",
     "opcoes": [
-      "Noradrenalina",
-      "Dobutamina",
-      "Nitroglicerina",
-      "Milrinona"
+      "27",
+      "18",
+      "36",
+      "45"
     ],
     "correta": 0,
-    "explicacao": "A noradrenalina aumenta o tônus vascular e é o vasopressor inicial usual no choque séptico."
+    "explicacao": "9 mcg/min × 60 / 20 mcg/mL = 27 mL/h.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "dva",
@@ -1166,16 +1174,18 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "balanco",
-    "topico": "balanco",
-    "enunciado": "Qual volume deve ser considerado na dieta enteral?",
+    "topico": "Balanço hídrico",
+    "enunciado": "Em seis horas, paciente recebeu 500 mL de cristaloide, 240 mL de dieta e 120 mL de diluentes. Eliminou 420 mL de urina e 150 mL pelo dreno. Qual saldo mensurável?",
     "opcoes": [
-      "Volume efetivamente administrado",
-      "Volume prescrito mesmo se não administrado",
-      "Somente calorias",
-      "Nenhum volume"
+      "+290 mL",
+      "+410 mL",
+      "−290 mL",
+      "+140 mL"
     ],
     "correta": 0,
-    "explicacao": "O balanço registra volumes efetivamente administrados."
+    "explicacao": "Entradas 860 mL menos saídas 570 mL.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "balanco",
@@ -1350,16 +1360,18 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "dreno",
-    "topico": "dreno",
-    "enunciado": "Qual cuidado evita tração acidental do dreno?",
+    "topico": "Drenagem pleural",
+    "enunciado": "Paciente com dreno por pneumotórax apresenta dispneia súbita e ausência de oscilação no selo. Identifica-se dobra no tubo sob o leito. Qual conduta inicial?",
     "opcoes": [
-      "Fixar e organizar o sistema",
-      "Suspender o coletor pelo tubo",
-      "Puxar o tubo ao mobilizar",
-      "Desconectar para transporte"
+      "Avaliar oxigenação, corrigir a dobra e comunicar a equipe",
+      "Clampear o dreno e aguardar radiografia",
+      "Elevar o coletor acima do tórax para testar permeabilidade",
+      "Realizar ordenha vigorosa antes de avaliar o paciente"
     ],
     "correta": 0,
-    "explicacao": "Fixação e organização reduzem tração."
+    "explicacao": "A obstrução pode impedir a saída de ar; avaliar e restabelecer a permeabilidade sem manipulação agressiva.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "dreno",
@@ -1612,16 +1624,18 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "torax",
-    "topico": "Trauma torácico",
-    "enunciado": "Qual achado sugere pneumotórax hipertensivo?",
+    "topico": "Diagnóstico diferencial",
+    "enunciado": "Após trauma fechado, paciente apresenta hipotensão, turgência jugular, murmúrio vesicular bilateral preservado e bulhas abafadas. Qual hipótese é mais compatível?",
     "opcoes": [
-      "Dispneia grave e instabilidade hemodinâmica",
-      "Prurido isolado",
-      "Dor de cabeça crônica",
-      "Edema apenas em tornozelo"
+      "Tamponamento cardíaco",
+      "Hemotórax maciço",
+      "Pneumotórax hipertensivo unilateral",
+      "Contusão pulmonar isolada"
     ],
     "correta": 0,
-    "explicacao": "Pneumotórax hipertensivo ameaça a ventilação e a circulação."
+    "explicacao": "O conjunto sugere tamponamento e choque obstrutivo; requer avaliação emergencial.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "torax",
@@ -1880,16 +1894,18 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "abdomen",
-    "topico": "Trauma abdominal e craniano",
-    "enunciado": "Trauma abdominal fechado pode ser perigoso porque?",
+    "topico": "Hemorragia interna",
+    "enunciado": "Após colisão, paciente apresenta FC 128, PA 86/54, pele fria e FAST positivo para líquido livre. Qual prioridade assistencial?",
     "opcoes": [
-      "Pode haver hemorragia interna sem ferida externa",
-      "Sempre causa sangramento visível",
-      "Nunca afeta órgãos sólidos",
-      "Dispensa avaliação de perfusão"
+      "Acionar protocolo de hemorragia e preparar controle definitivo do sangramento",
+      "Aguardar tomografia antes de iniciar suporte circulatório",
+      "Administrar analgesia e repetir FAST após uma hora",
+      "Priorizar avaliação secundária completa antes de abordar circulação"
     ],
     "correta": 0,
-    "explicacao": "Lesões internas podem passar despercebidas inicialmente."
+    "explicacao": "Instabilidade associada a líquido livre sugere hemorragia significativa.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "abdomen",
@@ -2142,16 +2158,18 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "tce",
-    "topico": "Trauma abdominal e craniano",
-    "enunciado": "No traumatismo cranioencefálico, qual achado é sinal de alerta?",
+    "topico": "Perfusão cerebral",
+    "enunciado": "Paciente com TCE grave apresenta PAM de 76 mmHg e PIC de 26 mmHg. Qual interpretação da PPC?",
     "opcoes": [
-      "Queda progressiva do Glasgow",
-      "Melhora do estado de alerta",
-      "Conversação habitual",
-      "Ausência de dor no braço"
+      "50 mmHg, abaixo da faixa usual de 60–70 mmHg",
+      "102 mmHg, acima da faixa usual",
+      "50 mmHg, necessariamente adequada",
+      "76 mmHg, independente da PIC"
     ],
     "correta": 0,
-    "explicacao": "Deterioração neurológica requer reavaliação imediata."
+    "explicacao": "PPC = PAM − PIC; 50 mmHg indica risco de perfusão inadequada.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "tce",
@@ -2408,16 +2426,18 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "musculo",
-    "topico": "Trauma musculoesquelético",
-    "enunciado": "Em suspeita de fratura, o que deve ser verificado distalmente?",
+    "topico": "Síndrome compartimental",
+    "enunciado": "Após fratura de tíbia, paciente apresenta dor crescente apesar de analgesia, dor à mobilização passiva e pulso distal presente. Qual interpretação?",
     "opcoes": [
-      "Pulso, sensibilidade e movimento",
-      "Apenas cor do cabelo",
-      "Somente glicemia",
-      "Somente temperatura ambiente"
+      "Suspeita de síndrome compartimental, exigindo avaliação urgente",
+      "Síndrome compartimental excluída pela presença de pulso",
+      "Dor esperada, sendo suficiente elevar o membro acima do coração",
+      "Lesão arterial completa confirmada pela dor"
     ],
     "correta": 0,
-    "explicacao": "Avaliação neurovascular distal detecta comprometimento."
+    "explicacao": "Pulso preservado não exclui síndrome compartimental; dor à mobilização passiva é sinal importante.",
+    "dificuldade": "avancada",
+    "autoral": true
   },
   {
     "tema": "musculo",
