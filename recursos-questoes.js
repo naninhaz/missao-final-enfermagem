@@ -182,3 +182,23 @@
     return figure;
   };
 })();
+
+function appendQuestionSource(container, question) {
+  if (!question.link) return;
+  const source = document.createElement('aside');
+  source.className = 'case-source';
+  const title = document.createElement('p');
+  title.textContent = 'Adaptada de ' + question.source;
+  source.append(title);
+  const links = [['Caderno original', question.link], ['Gabarito oficial', question.linkGabarito]];
+  for (const [label, url] of links) {
+    if (!url) continue;
+    const link = document.createElement('a');
+    link.href = url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = label;
+    source.append(link);
+  }
+  container.append(source);
+}

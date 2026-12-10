@@ -1,39 +1,47 @@
 window.BANCO_QUESTOES = [
   {
     "tema": "rede",
-    "topico": "Prioridade clínica",
-    "enunciado": "Quatro usuários chegam juntos à UPA. Pelo painel de triagem, qual usuário precisa de atendimento imediato?",
+    "topico": "Urgência e emergência",
+    "enunciado": "Uma UPA recebe cinco pacientes. Considere que emergência implica risco iminente ou sofrimento intenso com necessidade de tratamento imediato. Em qual caso a classificação de emergência já se justifica pelos dados disponíveis?",
     "opcoes": [
-      "Usuário com estridor em repouso e incapacidade de falar frases",
-      "Usuário com laceração superficial e sangramento contido",
-      "Usuário com cólica intermitente e sinais vitais estáveis",
-      "Usuário com febre isolada e bom estado geral"
+      "Paciente com estridor progressivo, fala entrecortada e uso de musculatura acessória",
+      "Paciente com cólica renal que responde à analgesia inicial, sem febre, hipotensão ou anúria",
+      "Paciente com ferida cirúrgica superficial aberta, sem sangramento ativo nem repercussão sistêmica",
+      "Paciente com pressão elevada, assintomático e sem achados de lesão aguda de órgão-alvo",
+      "Paciente com fratura fechada já imobilizada, sem alteração neurovascular distal e com dor em melhora"
     ],
     "correta": 0,
-    "explicacao": "Estridor em repouso e fala entrecortada sugerem comprometimento da via aérea e exigem avaliação imediata.",
+    "explicacao": "Estridor progressivo com dificuldade para falar indica ameaça à via aérea. Os demais quadros também exigem avaliação e classificação conforme os achados, mas não têm a mesma ameaça imediata descrita.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
-      "title": "Painel de triagem",
+      "title": "Painel de acolhimento",
       "entries": [
         [
-          "Usuário A",
-          "Laceração superficial"
+          "Caso 1",
+          "Estridor, fala entrecortada e esforço respiratório"
         ],
         [
-          "Usuário B",
-          "Estridor em repouso e fala entrecortada"
+          "Caso 2",
+          "Cólica com melhora após analgesia"
         ],
         [
-          "Usuário C",
-          "Cólica com sinais vitais estáveis"
+          "Caso 3",
+          "Abertura superficial da ferida, sem sangramento ativo"
         ],
         [
-          "Usuário D",
-          "Febre e bom estado geral"
+          "Caso 4",
+          "Pressão elevada sem lesão aguda de órgão-alvo"
+        ],
+        [
+          "Caso 5",
+          "Fratura imobilizada, com perfusão distal preservada"
         ]
       ]
-    }
+    },
+    "source": "FGV · EBSERH 2025 · Técnico em Enfermagem · tipo 1 · questão 46",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-15-tecnico-em-enfermageme3cnmgp15-tipo-1.pdf#page=12",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserrhassistencial2024_gabarito_definitivo.pdf#page=3"
   },
   {
     "tema": "rede",
@@ -86,40 +94,38 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "rede",
-    "topico": "Classificação de risco",
-    "enunciado": "O gráfico mostra o tempo de espera de quatro usuários. O usuário C, com a menor espera, evolui com déficit focal de início súbito. Como organizar o próximo atendimento?",
+    "topico": "Acolhimento e classificação",
+    "enunciado": "Sobre o acolhimento com classificação de risco, julgue as proposições. I. Uma emergência identificada exige atendimento imediato. II. Uma situação urgente pode exigir assistência rápida ainda que a ameaça à vida não seja iminente. III. A classificação atribuída na chegada basta para definir a prioridade até o atendimento, mesmo se o quadro mudar. Está correto o que se afirma em",
     "opcoes": [
-      "Atender primeiro quem acumulou mais minutos de espera",
-      "Aguardar a ordem original e registrar o déficit ao final",
-      "Priorizar apenas quem chegou em ambulância",
-      "Reavaliar C e priorizá-lo conforme o novo risco neurológico"
+      "I e II, apenas",
+      "I e III, apenas",
+      "II e III, apenas",
+      "I, II e III"
     ],
-    "correta": 3,
-    "explicacao": "O tempo de espera ajuda a monitorar o fluxo, mas o novo déficit focal exige reavaliação e priorização por gravidade.",
+    "correta": 0,
+    "explicacao": "O atendimento da emergência é imediato. A urgência também demanda atenção oportuna. Alterações durante a espera exigem reavaliação e, quando indicado, mudança da prioridade.",
     "dificuldade": "avancada",
     "visual": {
-      "type": "graph",
-      "title": "Espera na recepção",
-      "unit": "min",
+      "type": "object",
+      "title": "Casos no acolhimento",
       "entries": [
         [
-          "A",
-          48
+          "Caso A",
+          "Comprometimento respiratório atual"
         ],
         [
-          "B",
-          34
+          "Caso B",
+          "Solicitação de assistência rápida com estabilidade clínica"
         ],
         [
-          "C",
-          9
-        ],
-        [
-          "D",
-          21
+          "Caso C",
+          "Piora durante a espera"
         ]
       ]
-    }
+    },
+    "source": "FGV · SES-MT 2024 · Técnico em Enfermagem · tipo 1 · questão 72",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-em-enfermagemcnm101-tipo-1.pdf#page=12",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf#page=80"
   },
   {
     "tema": "rede",
@@ -183,36 +189,39 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "rede",
-    "topico": "Rede de atenção às urgências",
-    "enunciado": "Uma pessoa sofre AVC, recebe atendimento pré-hospitalar, passa por hospital de referência e terá reabilitação após alta. Qual arranjo traduz o funcionamento em rede?",
+    "topico": "Acolhimento na rede",
+    "enunciado": "Uma usuária retorna à UPA com queixa recorrente e relata que o horário de trabalho dificulta o acompanhamento na UBS. Na Política Nacional de Humanização, qual ação caracteriza o acolhimento neste atendimento?",
     "opcoes": [
-      "Manter o pré-hospitalar responsável por todo o seguimento após a alta",
-      "Articular os pontos de atenção e compartilhar o plano de continuidade",
-      "Considerar concluído o cuidado ao finalizar a internação",
-      "Concentrar na triagem hospitalar todas as decisões de reabilitação"
+      "Ajustar a iluminação da sala de espera e reorganizar o balcão para preservar a ambiência",
+      "Aplicar o fluxograma de atendimento e encerrar a escuta assim que a prioridade for atribuída",
+      "Escutar a queixa e a barreira de acesso, avaliar a necessidade atual e pactuar a continuidade com a rede",
+      "Encaminhar à unidade de referência, limitando o registro à queixa principal para preservar a rapidez"
     ],
-    "correta": 1,
-    "explicacao": "A rede organiza o cuidado entre pré-hospitalar, hospital e seguimento territorial, com fluxos coordenados.",
+    "correta": 2,
+    "explicacao": "O acolhimento envolve escuta qualificada, responsabilização e resposta à necessidade identificada. A ambiência e a organização do fluxo são aspectos complementares.",
     "dificuldade": "avancada",
     "visual": {
       "type": "image",
       "image": "rede",
-      "title": "Percurso assistencial",
+      "title": "Pontos de contato da usuária",
       "entries": [
         [
-          "Cena",
-          "Atendimento pré-hospitalar"
+          "UPA",
+          "Queixa recorrente"
         ],
         [
-          "Hospital",
-          "Tratamento agudo"
+          "UBS",
+          "Seguimento com acesso dificultado"
         ],
         [
-          "Território",
-          "Reabilitação e seguimento"
+          "Usuária",
+          "Trabalho no horário do serviço"
         ]
       ]
-    }
+    },
+    "source": "FGV · SES-MT 2024 · Técnico em Enfermagem · tipo 1 · questão 75",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-em-enfermagemcnm101-tipo-1.pdf#page=13",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf#page=80"
   },
   {
     "tema": "rede",
@@ -569,25 +578,26 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "avaliacao",
-    "topico": "Dor torácica e perfusão",
-    "enunciado": "Uma mulher de 62 anos apresenta desconforto epigástrico, sudorese e náusea. A pressão registrada no gráfico cai durante a avaliação. Analise: I. Reavaliar perfusão e consciência. II. Caracterizar sintomas e apoiar ECG conforme protocolo. III. Aguardar resolução espontânea para voltar a examinar. Está correto o que se afirma em",
+    "topico": "Dor torácica e avaliação integrada",
+    "enunciado": "Uma pessoa com desconforto retroesternal, dispneia e pele fria apresenta queda de pressão durante a avaliação. Analise: I. Examinar perfusão e consciência e comparar os sinais vitais com a admissão. II. Registrar início, irradiação e sintomas associados enquanto se aciona o fluxo de dor torácica. III. Diante de sibilos discretos, adiar a avaliação circulatória até verificar resposta a broncodilatador. Está correto o que se afirma em",
     "opcoes": [
       "I e III, apenas",
       "II e III, apenas",
+      "I, II e III",
       "I e II, apenas",
-      "I, II e III"
+      "II, apenas"
     ],
-    "correta": 2,
-    "explicacao": "Sintomas atípicos podem acompanhar isquemia aguda. Queda de pressão exige reavaliação rápida e busca de causas.",
+    "correta": 3,
+    "explicacao": "A avaliação integra a evolução da dor e da perfusão. Sibilos podem coexistir com causas cardíacas e não justificam adiar a investigação da instabilidade.",
     "dificuldade": "avancada",
     "visual": {
       "type": "graph",
-      "title": "Pressão sistólica na avaliação",
+      "title": "Pressão sistólica durante avaliação",
       "unit": "mmHg",
       "entries": [
         [
-          "Chegada",
-          132
+          "Admissão",
+          131
         ],
         [
           "5 min",
@@ -595,10 +605,13 @@ window.BANCO_QUESTOES = [
         ],
         [
           "10 min",
-          94
+          93
         ]
       ]
-    }
+    },
+    "source": "FGV · EBSERH 2025 · Enfermagem · tipo 1 · questão 47",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-4-enfermageme3cnsgp04-tipo-1.pdf#page=13",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserrhassistencial2024_gabarito_definitivo.pdf#page=13"
   },
   {
     "tema": "avaliacao",
@@ -802,97 +815,113 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "avaliacao",
-    "topico": "Retorno à avaliação primária",
-    "enunciado": "Durante a avaliação secundária de um motociclista, a saturação passa a seguir a curva abaixo e surgem tiragens. Qual é a melhor sequência?",
+    "topico": "Monitorização no choque",
+    "enunciado": "Uma paciente com suspeita de hipovolemia recebe tratamento prescrito. Entre as avaliações do painel, qual plano de monitorização é mais adequado para o técnico de enfermagem sob supervisão?",
     "opcoes": [
-      "Concluir o exame segmentar antes de voltar à respiração",
-      "Reavaliar apenas circulação, pois as tiragens indicam choque isolado",
-      "Interromper a avaliação secundária, reavaliar via aérea e respiração e agir sobre a ameaça",
-      "Adiar a segunda medida para depois do encaminhamento"
+      "Reduzir a monitorização à pressão arterial até a conclusão da primeira fase do tratamento",
+      "Medir diurese no fechamento do turno e comunicar mudanças somente se houver febre",
+      "Registrar a pressão a cada intervenção e usar esse valor como único critério de resposta",
+      "Acompanhar em série sinais vitais, mantendo a comunicação de alterações para a passagem de plantão",
+      "Acompanhar parâmetros vitais e perfusão em série, registrando a resposta e comunicando deterioração"
     ],
-    "correta": 2,
-    "explicacao": "A ameaça respiratória que surge na avaliação secundária obriga retorno imediato à avaliação primária.",
+    "correta": 4,
+    "explicacao": "A resposta terapêutica é multidimensional. A tendência de pressão, frequência, oxigenação, consciência e perfusão pode mostrar deterioração entre duas medidas isoladas.",
     "dificuldade": "avancada",
     "visual": {
       "type": "graph",
-      "title": "Saturação durante o exame",
-      "unit": "%",
+      "title": "Pressão sistólica durante o atendimento",
+      "unit": "mmHg",
       "entries": [
         [
-          "Inicial",
-          98
+          "Admissão",
+          96
         ],
         [
           "5 min",
-          92
+          104
         ],
         [
-          "10 min",
-          85
+          "15 min",
+          86
         ]
       ]
-    }
+    },
+    "source": "FGV · EBSERH 2025 · Técnico em Enfermagem · tipo 1 · questão 45",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-15-tecnico-em-enfermageme3cnmgp15-tipo-1.pdf#page=12",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserrhassistencial2024_gabarito_definitivo.pdf#page=3"
   },
   {
     "tema": "avaliacao",
-    "topico": "Proteção cervical",
-    "enunciado": "Um paciente com trauma fechado, dor cervical e rebaixamento precisa ter a via aérea avaliada. Qual princípio orienta a intervenção?",
+    "topico": "Via aérea e coluna cervical",
+    "enunciado": "Um adulto após colisão não fala, apresenta ruído de obstrução e tem suspeita de lesão cervical. Julgue: I. A estabilização cervical deve acompanhar a abertura da via aérea. II. A proteção cervical justifica esperar a imagem mesmo se a ventilação estiver inadequada. III. A tração mandibular é uma opção inicial de abertura da via aérea com estabilização manual. Assinale a sequência.",
     "opcoes": [
-      "Hiperestender o pescoço antes de avaliar a ventilação",
-      "Esperar imagem cervical mesmo diante de ventilação inadequada",
-      "Mobilizar o pescoço em rotação para examinar a via aérea",
-      "Manter estabilização cervical durante o manejo da via aérea conforme protocolo"
+      "V – V – F",
+      "F – V – V",
+      "V – F – F",
+      "V – F – V",
+      "F – F – V"
     ],
     "correta": 3,
-    "explicacao": "A proteção cervical deve acompanhar o manejo da via aérea, sem retardar a correção de uma ameaça respiratória.",
+    "explicacao": "A equipe protege a coluna ao abrir a via aérea com técnica adequada, sem retardar o suporte ventilatório por imagem.",
     "dificuldade": "avancada",
     "visual": {
       "type": "image",
       "image": "anatomia",
-      "title": "Avaliação após trauma fechado",
+      "title": "Avaliação inicial após colisão",
       "entries": [
         [
           "Coluna cervical",
-          "Dor e mecanismo de risco"
+          "Suspeita de lesão"
         ],
         [
           "Via aérea",
-          "Necessita avaliação imediata"
+          "Ruído de obstrução"
+        ],
+        [
+          "Ventilação",
+          "Inadequada"
         ]
       ]
-    }
+    },
+    "source": "FGV · FHEMIG 2023 · Técnico em Enfermagem (40 h) · tipo 1 · questão 35",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/profissional-de-enfermagem-penf-tecnico-de-enfermagem-40h-nivel-iicnm102-tipo-1.pdf#page=7",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-fhemig-retificado-01.11.2023.pdf#page=2"
   },
   {
     "tema": "avaliacao",
-    "topico": "Frequência respiratória",
-    "enunciado": "Em um adulto acordado e em repouso, foram contadas 9 incursões em 30 segundos, com ritmo regular. Qual registro é adequado?",
+    "topico": "Aferição da pressão arterial",
+    "enunciado": "Em um adulto, os sons de Korotkoff aparecem a 146 mmHg e desaparecem a 88 mmHg, sem persistir até zero. A pressão sistólica foi estimada previamente por palpação. Qual registro está correto?",
     "opcoes": [
-      "18 irpm, valor dentro da faixa usual de repouso",
-      "9 irpm, valor dentro da faixa usual de repouso",
-      "18 irpm, valor compatível com taquipneia",
-      "27 irpm, valor compatível com taquipneia"
+      "145/90 mmHg, arredondando ambas as leituras para o múltiplo de cinco mais próximo",
+      "146 mmHg de sistólica e diastólica indefinida, pois o desaparecimento dos sons invalida a medida",
+      "146/88 mmHg, usando o aparecimento e o desaparecimento dos sons",
+      "88/146 mmHg, registrando primeiro a pressão correspondente ao desaparecimento dos sons",
+      "146/85 mmHg, usando o valor mais próximo de cinco imediatamente antes do desaparecimento"
     ],
-    "correta": 0,
-    "explicacao": "O intervalo de 30 segundos deve ser convertido para um minuto. Dezoito incursões por minuto está na faixa usual de 12 a 20.",
+    "correta": 2,
+    "explicacao": "Em adultos, a fase I indica a sistólica e a fase V, quando identificada, indica a diastólica. A estimativa palpável orienta a insuflação e não substitui a leitura auscultatória.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
-      "title": "Contador respiratório",
+      "title": "Ficha de aferição",
       "entries": [
         [
-          "Duração",
-          "30 segundos"
+          "Método",
+          "Palpação inicial e ausculta"
         ],
         [
-          "Incursões",
-          "9"
+          "Primeiro som",
+          "146 mmHg"
         ],
         [
-          "Ritmo",
-          "Regular"
+          "Desaparecimento",
+          "88 mmHg"
         ]
       ]
-    }
+    },
+    "source": "FGV · EBSERH 2025 · Técnico em Enfermagem · tipo 1 · questão 48",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-15-tecnico-em-enfermageme3cnmgp15-tipo-1.pdf#page=12",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserrhassistencial2024_gabarito_definitivo.pdf#page=3"
   },
   {
     "tema": "avaliacao",
@@ -1091,53 +1120,57 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "avaliacao",
-    "topico": "Hemorragia exsanguinante",
-    "enunciado": "Um ciclista consegue falar, mas apresenta sangramento pulsátil volumoso em membro inferior e pulso radial fraco. Na abordagem XABCDE, o que deve ser priorizado?",
+    "topico": "Circulação no XABCDE",
+    "enunciado": "Após controlar uma hemorragia externa ameaçadora à vida, a equipe abre a via aérea com proteção cervical e verifica a ventilação. Qual achado deve ser coletado na etapa C para investigar hipoperfusão?",
     "opcoes": [
-      "Controlar de imediato a hemorragia externa ameaçadora à vida",
-      "Concluir o histórico SAMPLE antes de controlar o sangramento",
-      "Medir Glasgow completo antes de abordar a perda sanguínea",
-      "Aguardar o resultado de hemoglobina para iniciar o controle"
+      "Movimento bilateral do tórax e saturação periférica",
+      "Reatividade pupilar e resposta motora",
+      "Tempo de enchimento capilar e qualidade dos pulsos",
+      "Estabilidade cervical e presença de ruído na via aérea"
     ],
-    "correta": 0,
-    "explicacao": "O X representa hemorragia externa exsanguinante. Seu controle imediato tem prioridade sobre a avaliação detalhada seguinte.",
+    "correta": 2,
+    "explicacao": "O X concentra o controle da hemorragia exsanguinante. No C, o enchimento capilar e os pulsos ajudam a avaliar a perfusão.",
     "dificuldade": "avancada",
     "visual": {
       "type": "image",
       "image": "anatomia",
-      "title": "Mecanismo e achados",
+      "title": "Avaliação primária",
       "entries": [
         [
-          "Membro inferior",
-          "Hemorragia pulsátil volumosa"
+          "X",
+          "Hemorragia externa controlada"
         ],
         [
-          "Via aérea",
-          "Fala preservada"
+          "A e B",
+          "Via aérea e ventilação avaliadas"
         ],
         [
-          "Perfusão",
-          "Pulso radial fraco"
+          "C",
+          "Perfusão a avaliar"
         ]
       ]
-    }
+    },
+    "source": "FGV · SES-MT 2024 · Técnico em Enfermagem · tipo 1 · questão 73",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-em-enfermagemcnm101-tipo-1.pdf#page=12",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf#page=80"
   },
   {
     "tema": "suporte",
     "topico": "Padrões ventilatórios",
-    "enunciado": "O gráfico representa um ciclo respiratório repetido em paciente com insuficiência cardíaca. Qual padrão apresenta aumento e queda graduais da amplitude, seguidos por pausa?",
+    "enunciado": "O gráfico registra a amplitude respiratória ao longo de um ciclo em uma pessoa com insuficiência cardíaca. Qual padrão é caracterizado pela subida e queda graduais da amplitude seguidas por apneia?",
     "opcoes": [
-      "Respiração de Kussmaul",
-      "Respiração de Cheyne-Stokes",
-      "Respiração de Biot sem crescendo-decrescendo",
-      "Respiração regular de amplitude constante"
+      "Biot, com ciclos irregulares interrompidos por apneia",
+      "Kussmaul, com respiração profunda e sustentada",
+      "Taquipneia regular com amplitude preservada",
+      "Cheyne-Stokes",
+      "Apneia central isolada, sem mudança progressiva de amplitude entre as pausas"
     ],
-    "correta": 1,
-    "explicacao": "Cheyne-Stokes alterna a progressão e a regressão da amplitude com períodos de apneia.",
+    "correta": 3,
+    "explicacao": "Cheyne-Stokes combina um padrão de crescendo e decrescendo com pausa respiratória.",
     "dificuldade": "avancada",
     "visual": {
       "type": "graph",
-      "title": "Amplitude em um ciclo respiratório",
+      "title": "Amplitude do movimento respiratório",
       "unit": "unid. relativas",
       "entries": [
         [
@@ -1173,7 +1206,10 @@ window.BANCO_QUESTOES = [
           0
         ]
       ]
-    }
+    },
+    "source": "FGV · EBSERH 2025 · Enfermagem · tipo 1 · questão 54",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-4-enfermageme3cnsgp04-tipo-1.pdf#page=14",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserrhassistencial2024_gabarito_definitivo.pdf#page=13"
   },
   {
     "tema": "suporte",
@@ -1224,16 +1260,17 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "suporte",
-    "topico": "Relação compressão-ventilação",
-    "enunciado": "Uma dupla inicia RCP em adulto com bolsa-válvula-máscara. O painel confirma que ainda não há via aérea avançada. Que sequência é indicada?",
+    "topico": "Qualidade da RCP sem via aérea avançada",
+    "enunciado": "Uma dupla usa bolsa-válvula-máscara durante PCR adulta sem via aérea avançada. Qual combinação de ventilação e revezamento melhora a qualidade da RCP?",
     "opcoes": [
-      "15 compressões para 2 ventilações",
-      "30 compressões para 2 ventilações",
-      "5 compressões para 1 ventilação",
-      "Compressões contínuas com ventilação assíncrona como padrão inicial"
+      "30 compressões para 2 ventilações, mantendo o mesmo compressor enquanto a frequência permanecer na meta",
+      "15 compressões para 2 ventilações, com troca do compressor cerca de cada dois minutos",
+      "Compressões contínuas com uma ventilação a cada seis segundos e troca do compressor após dois minutos",
+      "30 compressões para 2 ventilações, com troca do compressor cerca de cada dois minutos ou antes se houver fadiga",
+      "30 compressões para 2 ventilações, com verificação do pulso após cada série de 30 compressões"
     ],
-    "correta": 1,
-    "explicacao": "Para adulto sem via aérea avançada, usa-se 30:2, com interrupções tão breves quanto possível.",
+    "correta": 3,
+    "explicacao": "Sem via aérea avançada, a proporção em adultos é 30:2. A troca em torno de dois minutos ou antes se necessário limita a perda de profundidade causada por fadiga.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
@@ -1244,7 +1281,7 @@ window.BANCO_QUESTOES = [
           "Adulto"
         ],
         [
-          "Ventilação",
+          "Suporte",
           "Bolsa-válvula-máscara"
         ],
         [
@@ -1252,7 +1289,10 @@ window.BANCO_QUESTOES = [
           "Ausente"
         ]
       ]
-    }
+    },
+    "source": "FGV · EBSERH 2025 · Técnico em Enfermagem · tipo 1 · questão 44",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-15-tecnico-em-enfermageme3cnmgp15-tipo-1.pdf#page=11",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserrhassistencial2024_gabarito_definitivo.pdf#page=3"
   },
   {
     "tema": "suporte",
@@ -1316,40 +1356,48 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "suporte",
-    "topico": "Revezamento na RCP",
-    "enunciado": "Ao fim de um ciclo, o gráfico mostra perda progressiva da profundidade das compressões. Qual medida melhora a qualidade?",
+    "topico": "Capnografia na RCP",
+    "enunciado": "Durante RCP com via aérea avançada e ventilação estável, o EtCO₂ cai progressivamente. Na troca planejada do compressor, o valor aumenta de forma súbita e sustentada. Como interpretar os achados?",
     "opcoes": [
-      "Solicitar que o compressor permaneça até referir dor intensa",
-      "Interromper por 30 segundos para descanso do mesmo profissional",
-      "Trocar o compressor na transição do ciclo, com pausa mínima",
-      "Aumentar a frequência para compensar a perda de profundidade"
+      "A queda define perda da via aérea apesar de curva contínua, e a elevação confirma posição do tubo sem relação com perfusão",
+      "A elevação confirma pulso e permite suspender definitivamente as compressões antes da avaliação clínica",
+      "O EtCO₂ pode ser interpretado como medida direta de pressão arterial, dispensando a avaliação do ritmo e do pulso",
+      "A tendência pode ser usada isoladamente para encerrar a tentativa se qualquer medida ficar abaixo de 15 mmHg",
+      "A queda justifica revisar RCP, ventilação e circuito. A elevação súbita sugere retorno circulatório, que deve ser confirmado no momento apropriado"
     ],
-    "correta": 2,
-    "explicacao": "O revezamento aproximadamente a cada dois minutos, ou antes se houver fadiga, ajuda a recuperar a qualidade.",
+    "correta": 4,
+    "explicacao": "O EtCO₂ reflete ventilação e perfusão. Uma elevação súbita e sustentada pode indicar retorno da circulação, mas deve ser confirmada com dados clínicos ou hemodinâmicos.",
     "dificuldade": "avancada",
     "visual": {
       "type": "graph",
-      "title": "Profundidade média de compressão",
-      "unit": "cm",
+      "title": "EtCO₂ durante a ressuscitação",
+      "unit": "mmHg",
       "entries": [
         [
           "Início",
-          5.5
+          18
         ],
         [
           "60 s",
-          5.1
-        ],
-        [
-          "90 s",
-          4.7
+          14
         ],
         [
           "120 s",
-          3.9
+          11
+        ],
+        [
+          "125 s",
+          33
+        ],
+        [
+          "135 s",
+          34
         ]
       ]
-    }
+    },
+    "source": "FGV · FHEMIG 2023 · Medicina de Emergência · tipo 1 · questão 40",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/medico-med-medicina-de-emergencia-nivel-iiicns222-tipo-1.pdf#page=8",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-fhemig-retificado-01.11.2023.pdf#page=48"
   },
   {
     "tema": "suporte",
@@ -1390,67 +1438,73 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "suporte",
-    "topico": "Atividade elétrica sem pulso",
-    "enunciado": "Em parada circulatória, o monitor exibe atividade organizada, mas a checagem breve não identifica pulso central. Como classificar o ritmo e agir?",
+    "topico": "Ritmos chocáveis",
+    "enunciado": "Durante a pausa programada para verificação do ritmo, o monitor exibe taquicardia regular de complexos largos. Não há pulso central. Qual classificação e ação estão corretas?",
     "opcoes": [
-      "Taquicardia com pulso, com cardioversão sincronizada",
-      "AESP, com retomada imediata da RCP e investigação de causas reversíveis",
-      "Fibrilação ventricular, com desfibrilação imediata",
-      "Retorno da circulação, com interrupção das compressões"
+      "Atividade elétrica sem pulso, com RCP sem indicação de choque",
+      "Taquicardia ventricular sem pulso, com desfibrilação conforme protocolo",
+      "Taquicardia ventricular com pulso, com cardioversão sincronizada",
+      "Assistolia, com nova análise antes de reiniciar compressões"
     ],
     "correta": 1,
-    "explicacao": "Atividade elétrica organizada sem pulso clínico constitui AESP e não indica choque.",
+    "explicacao": "Taquicardia ventricular sem pulso e fibrilação ventricular são ritmos chocáveis. A ausência de pulso diferencia este quadro da abordagem da taquicardia com pulso.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
-      "title": "Monitor e avaliação",
+      "title": "Análise de ritmo",
       "entries": [
         [
-          "Monitor",
-          "Ritmo organizado"
+          "Frequência ventricular",
+          "190 bpm"
+        ],
+        [
+          "Complexos",
+          "Largos e regulares"
         ],
         [
           "Pulso central",
           "Ausente"
-        ],
-        [
-          "Respiração",
-          "Ausente"
         ]
       ]
-    }
+    },
+    "source": "FGV · SES-MT 2024 · Enfermeiro · tipo 1 · questão 70",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/cns311-enfermeiro-cns311-tipo-1.pdf#page=12",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf#page=12"
   },
   {
     "tema": "suporte",
-    "topico": "Causa reversível na hemorragia",
-    "enunciado": "Durante atendimento a um trabalhador com hemorragia intensa, ocorre PCR em atividade elétrica sem pulso. Pelo histórico do painel, qual causa deve ser enfrentada em paralelo à RCP?",
+    "topico": "Causas reversíveis da PCR",
+    "enunciado": "Em um paciente com melena volumosa, a pressão cai e ocorre parada em ritmo organizado sem pulso. A equipe iniciou RCP. Qual causa reversível tem maior apoio nos achados e qual ação deve ocorrer em paralelo?",
     "opcoes": [
-      "Hipotermia isolada, com aquecimento como única intervenção",
-      "Hipercalemia como causa presumida sem dados clínicos",
-      "Hipovolemia por perda sanguínea, com controle da hemorragia e reposição conforme protocolo",
-      "Trombose coronariana como causa única da parada"
+      "Tamponamento, com preparo para drenagem pericárdica com base na atividade elétrica organizada",
+      "Trombose pulmonar, com preparo para trombólise guiado pela ausência de pulso",
+      "Pneumotórax hipertensivo, com preparo para descompressão guiado pela pressão baixa isolada",
+      "Hipovolemia, com suporte à reposição e controle da hemorragia conforme protocolo"
     ],
-    "correta": 2,
-    "explicacao": "Perda sanguínea importante é pista para hipovolemia. O tratamento da causa deve correr junto à ressuscitação.",
+    "correta": 3,
+    "explicacao": "A perda sanguínea documentada favorece hipovolemia. A RCP e o tratamento da hemorragia devem ocorrer em paralelo.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
       "title": "Linha do atendimento",
       "entries": [
         [
-          "Cena",
-          "Hemorragia externa intensa"
+          "Sangramento",
+          "Melena volumosa"
         ],
         [
           "Pré-parada",
-          "Pulso fraco e pele fria"
+          "Hipotensão e pele fria"
         ],
         [
           "PCR",
           "Ritmo organizado sem pulso"
         ]
       ]
-    }
+    },
+    "source": "FGV · SES-MT 2024 · Enfermeiro · tipo 1 · questão 71",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/cns311-enfermeiro-cns311-tipo-1.pdf#page=12",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf#page=12"
   },
   {
     "tema": "suporte",
@@ -1516,20 +1570,21 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "suporte",
-    "topico": "Cuidados após retorno circulatório",
-    "enunciado": "Após retorno de pulso, o paciente permanece inconsciente. O monitor indica nova queda da pressão. Qual ação faz parte do cuidado imediato?",
+    "topico": "Cuidados pós-parada",
+    "enunciado": "Após retorno da circulação, um paciente permanece inconsciente, com queda da pressão no gráfico. Analise: I. Reavaliar oxigenação e ventilação sem esperar recuperação da consciência. II. Corrigir instabilidade hemodinâmica conforme protocolo e apoiar investigação da causa. III. Usar o exame neurológico dos primeiros minutos como único critério para prognóstico definitivo. Está correto o que se afirma em",
     "opcoes": [
-      "Retirar monitorização assim que o primeiro pulso for identificado",
-      "Apoiar ventilação e oxigenação, tratar instabilidade e investigar a causa da parada",
-      "Transferir sem monitorização para obter imagem antes de tratar a hipotensão",
-      "Retomar compressões contínuas apesar de um pulso central confirmado"
+      "I e II, apenas",
+      "I e III, apenas",
+      "II e III, apenas",
+      "I, II e III",
+      "I, apenas"
     ],
-    "correta": 1,
-    "explicacao": "Os cuidados pós-parada incluem estabilização, monitorização e avaliação da etiologia assim que a circulação retorna.",
+    "correta": 0,
+    "explicacao": "Cuidados pós-parada incluem suporte ventilatório, oxigenação, estabilidade hemodinâmica e investigação da causa. O prognóstico neurológico é multimodal e deve considerar o tempo e os fatores de confusão.",
     "dificuldade": "avancada",
     "visual": {
       "type": "graph",
-      "title": "Pressão sistólica após retorno do pulso",
+      "title": "Pressão sistólica após retorno de pulso",
       "unit": "mmHg",
       "entries": [
         [
@@ -1545,7 +1600,10 @@ window.BANCO_QUESTOES = [
           78
         ]
       ]
-    }
+    },
+    "source": "FGV · EBSERH 2025 · Enfermagem · tipo 1 · questão 45",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-4-enfermageme3cnsgp04-tipo-1.pdf#page=12",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserrhassistencial2024_gabarito_definitivo.pdf#page=13"
   },
   {
     "tema": "suporte",
@@ -1743,25 +1801,26 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "dva",
-    "topico": "Resposta à noradrenalina",
-    "enunciado": "Em paciente com vasoplegia, a pressão arterial média sobe após ajuste prescrito de noradrenalina. Qual mecanismo explica principalmente essa resposta?",
+    "topico": "Vasopressor no choque séptico",
+    "enunciado": "Em UTI, um adulto com choque séptico permanece hipotenso após avaliação da resposta à reposição volêmica. A equipe prescreve noradrenalina. Qual interpretação orienta a vigilância à beira-leito?",
     "opcoes": [
-      "Bloqueio alfa-adrenérgico com queda da resistência vascular",
-      "Vasoconstrição periférica por ativação alfa-adrenérgica",
-      "Venodilatação predominante com queda da pré-carga",
-      "Bloqueio beta-adrenérgico com redução da contratilidade"
+      "O efeito predominante é inotropia isolada. A pressão pode ser substituída por frequência cardíaca como meta de titulação",
+      "A normalização da PAM demonstra recuperação da perfusão. Medidas de diurese ou enchimento capilar deixam de contribuir",
+      "O vasopressor eleva o tônus vascular. Devem ser acompanhadas a PAM e a perfusão, além da segurança da infusão",
+      "A vasopressina e a adrenalina têm prioridade de rotina sobre a noradrenalina em todo choque séptico",
+      "A melhora da pressão exige que o vasopressor seja ajustado apenas pelo número, independentemente do sítio de infusão e da perfusão"
     ],
-    "correta": 1,
-    "explicacao": "A ação alfa-adrenérgica eleva a resistência vascular sistêmica e pode elevar a pressão arterial média.",
+    "correta": 2,
+    "explicacao": "A noradrenalina é vasopressor de primeira linha no choque séptico, com efeito alfa-adrenérgico predominante. A PAM e os sinais de perfusão orientam a avaliação da resposta.",
     "dificuldade": "avancada",
     "visual": {
       "type": "graph",
-      "title": "Pressão arterial média durante titulação",
+      "title": "PAM antes e depois do início do vasopressor",
       "unit": "mmHg",
       "entries": [
         [
           "Antes",
-          53
+          54
         ],
         [
           "5 min",
@@ -1772,7 +1831,10 @@ window.BANCO_QUESTOES = [
           67
         ]
       ]
-    }
+    },
+    "source": "FGV · FHEMIG 2023 · Enfermeiro de Terapia Intensiva · tipo 1 · questão 33",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/profissional-de-enfermagem-penf-enfermeiro-de-terapia-intensiva-nivel-vicns303-tipo-1.pdf#page=8",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-fhemig-retificado-01.11.2023.pdf#page=75"
   },
   {
     "tema": "dva",
@@ -1791,36 +1853,36 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "dva",
-    "topico": "Inotropia e baixo débito",
-    "enunciado": "Um paciente apresenta contratilidade reduzida e baixo débito após avaliação hemodinâmica. Qual efeito se espera de um inotrópico positivo prescrito para esse objetivo?",
+    "topico": "Inotrópico versus vasopressor",
+    "enunciado": "Na discussão de um caso com baixo débito e resistência vascular reduzida, a equipe compara os objetivos de duas drogas. Qual associação entre droga e efeito predominante está correta?",
     "opcoes": [
-      "Aumentar a força de contração miocárdica e favorecer o débito cardíaco",
-      "Reduzir a força de contração para diminuir diretamente o débito",
-      "Aumentar exclusivamente o tônus venoso, sem efeito cardíaco",
-      "Aumentar exclusivamente a resistência arterial pulmonar"
+      "Vasopressina para aumentar diretamente a contratilidade e dobutamina para vasoconstrição seletiva",
+      "Dobutamina para bloquear receptores beta e vasopressina para reduzir a resistência periférica",
+      "Dobutamina e vasopressina com o mesmo efeito inotrópico predominante, diferenciadas só pela meia-vida",
+      "Vasopressina para reduzir a pós-carga arterial e dobutamina para reduzir a força de ejeção",
+      "Dobutamina para aumentar contratilidade e vasopressina para aumentar tônus vascular"
     ],
-    "correta": 0,
-    "explicacao": "O efeito inotrópico é a alteração da contratilidade. O benefício no débito depende também de fatores como ritmo e carga ventricular.",
+    "correta": 4,
+    "explicacao": "Dobutamina tem ação inotrópica predominante. Vasopressina tem efeito vasoconstritor e não exerce a mesma função no suporte do baixo débito.",
     "dificuldade": "avancada",
     "visual": {
       "type": "image",
       "image": "equipamento",
-      "title": "Avaliação hemodinâmica",
+      "title": "Objetivos do suporte hemodinâmico",
       "entries": [
         [
-          "Contratilidade",
-          "Reduzida"
+          "Baixo débito",
+          "Necessidade de melhorar contratilidade"
         ],
         [
-          "Débito cardíaco",
-          "Baixo"
-        ],
-        [
-          "Objetivo",
-          "Melhorar fluxo sistêmico"
+          "Vasoplegia",
+          "Necessidade de restaurar tônus vascular"
         ]
       ]
-    }
+    },
+    "source": "FGV · FHEMIG 2023 · Medicina de Emergência · tipo 1 · questão 38",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/medico-med-medicina-de-emergencia-nivel-iiicns222-tipo-1.pdf#page=8",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-fhemig-retificado-01.11.2023.pdf#page=48"
   },
   {
     "tema": "dva",
@@ -2239,39 +2301,39 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "dva",
-    "topico": "Dupla checagem da bomba",
-    "enunciado": "A seringa contém noradrenalina e o visor mostra 6 mL/h. Use os dados da prescrição e indique o ajuste correto antes de iniciar.",
+    "topico": "Conferência de concentração e dose",
+    "enunciado": "No pós-operatório de cirurgia torácica, o paciente de 80 kg recebe noradrenalina em bomba. Com os dados da seringa simulada, qual dose o técnico deve comunicar na dupla checagem?",
     "opcoes": [
-      "Manter 6 mL/h após a conferência",
-      "Programar 24 mL/h após a conferência",
-      "Programar 12 mL/h após a conferência",
-      "Programar 4 mL/h após a conferência"
+      "0,05 mcg/kg/min",
+      "0,20 mcg/kg/min",
+      "0,48 mcg/kg/min",
+      "0,10 mcg/kg/min",
+      "0,60 mcg/kg/min"
     ],
-    "correta": 2,
-    "explicacao": "A solução tem 40 mcg/mL. A dose de 0,10 × 80 × 60 é 480 mcg/h. Dividida por 40, resulta em 12 mL/h.",
+    "correta": 3,
+    "explicacao": "A concentração é 80 mcg/mL. A 6 mL/h, a infusão entrega 480 mcg/h, ou 8 mcg/min. Dividindo por 80 kg, resulta em 0,10 mcg/kg/min.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
-      "title": "Dupla checagem da prescrição",
+      "title": "Bomba de noradrenalina",
       "entries": [
         [
           "Solução",
-          "4 mg em 100 mL finais"
+          "4 mg em 50 mL finais"
         ],
         [
           "Peso",
           "80 kg"
         ],
         [
-          "Dose",
-          "0,10 mcg/kg/min"
-        ],
-        [
-          "Visor atual",
+          "Vazão exibida",
           "6 mL/h"
         ]
       ]
-    }
+    },
+    "source": "FGV · EBSERH 2025 · Medicina Intensiva · tipo 1 · questão 32",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-medicina-intensivae2cnsgp14-tipo-1.pdf#page=10",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhmedico2024_gabarito_definitivo.pdf#page=14"
   },
   {
     "tema": "balanco",
@@ -2742,25 +2804,26 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "balanco",
-    "topico": "Diurese por peso e tempo",
-    "enunciado": "Um adulto de 75 kg elimina os volumes do gráfico em quatro horas. Qual é a diurese média, em mL/kg/h?",
+    "topico": "Diurese ponderal e meta prescrita",
+    "enunciado": "Em um adulto de 80 kg após queimadura extensa, a equipe prescreveu meta de diurese de 0,5 mL/kg/h. Use as quatro medidas abaixo para calcular a média e compará-la com a meta.",
     "opcoes": [
-      "0,53",
-      "1,60",
-      "0,40",
-      "30,00"
+      "0,40 mL/kg/h, acima da meta informada",
+      "0,50 mL/kg/h, dentro da meta informada",
+      "1,60 mL/kg/h, acima da meta informada",
+      "0,40 mL/kg/h, abaixo da meta informada",
+      "1,28 mL/kg/h, acima da meta informada"
     ],
-    "correta": 2,
-    "explicacao": "A soma é 120 mL. Dividindo por 4 h e por 75 kg, obtém-se 0,40 mL/kg/h.",
+    "correta": 3,
+    "explicacao": "O total de 128 mL em quatro horas corresponde a 32 mL/h. Dividir por 80 kg resulta em 0,40 mL/kg/h. A meta veio da prescrição simulada.",
     "dificuldade": "avancada",
     "visual": {
       "type": "graph",
-      "title": "Urina coletada por hora",
+      "title": "Diurese por hora",
       "unit": "mL",
       "entries": [
         [
           "Hora 1",
-          40
+          35
         ],
         [
           "Hora 2",
@@ -2768,14 +2831,17 @@ window.BANCO_QUESTOES = [
         ],
         [
           "Hora 3",
-          26
+          31
         ],
         [
           "Hora 4",
-          20
+          28
         ]
       ]
-    }
+    },
+    "source": "FGV · FHEMIG 2023 · Enfermeiro (40 h) · tipo 1 · questão 34",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/profissional-de-enfermagem-penf-enfermeiro-40h-nivel-ivcns302-tipo-1.pdf#page=7",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-fhemig-retificado-01.11.2023.pdf#page=74"
   },
   {
     "tema": "balanco",
@@ -3223,67 +3289,71 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "dreno",
-    "topico": "Enfisema subcutâneo",
-    "enunciado": "A área de crepitação em torno do curativo aumentou em duas avaliações e há novo desconforto respiratório. Qual conduta é indicada?",
+    "topico": "Curativo no local do dreno",
+    "enunciado": "No pós-operatório, o curativo da incisão está seco, enquanto o curativo junto ao dreno pleural se encontra úmido e parcialmente descolado. Qual conduta é mais adequada?",
     "opcoes": [
-      "Apertar o curativo até não sentir crepitação e observar",
-      "Massagear o local para dispersar o ar e dispensar registro",
-      "Reavaliar respiração, verificar posição do dreno e circuito e comunicar a evolução prontamente",
-      "Clampear o dreno por rotina antes de examinar o paciente"
+      "Inspecionar o sítio, trocar o curativo úmido com técnica asséptica e preservar a separação entre os curativos quando possível",
+      "Reforçar o curativo úmido externamente e aguardar o prazo do curativo da incisão",
+      "Unificar ambos os curativos para que a incisão e o dreno tenham o mesmo calendário de troca",
+      "Trocar primeiro o curativo da incisão e manter o do dreno se o coletor continuar funcionando",
+      "Aguardar vazamento visível de líquido pela borda do curativo antes de trocar, mesmo com descolamento parcial"
     ],
-    "correta": 2,
-    "explicacao": "Expansão do enfisema pode indicar fuga aérea ou drenagem ineficaz e merece investigação, sobretudo com sintomas novos.",
+    "correta": 0,
+    "explicacao": "Umidade e descolamento comprometem a barreira do curativo. É preciso inspecionar o sítio e trocar o curativo do dreno com técnica apropriada, preservando o da incisão quando indicado.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
-      "title": "Avaliação seriada do curativo",
+      "title": "Inspeção dos curativos",
       "entries": [
         [
-          "08 h",
-          "Crepitação pequena junto à inserção"
+          "Incisão",
+          "Curativo seco e aderido"
         ],
         [
-          "09 h",
-          "Crepitação além do curativo"
+          "Inserção do dreno",
+          "Curativo úmido e parcialmente descolado"
         ],
         [
-          "Respiração",
-          "Novo desconforto"
+          "Sistema de drenagem",
+          "Íntegro"
         ]
       ]
-    }
+    },
+    "source": "FGV · FHEMIG 2023 · Técnico em Enfermagem (40 h) · tipo 1 · questão 31",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/profissional-de-enfermagem-penf-tecnico-de-enfermagem-40h-nivel-iicnm102-tipo-1.pdf#page=6",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-fhemig-retificado-01.11.2023.pdf#page=2"
   },
   {
     "tema": "dreno",
-    "topico": "Avaliação para retirada",
-    "enunciado": "O paciente está confortável e solicita retirada do dreno. O painel mostra débito menor, mas a avaliação de fuga aérea e o plano de retirada estão pendentes. Qual resposta é adequada?",
+    "topico": "Vigilância e indicação de drenagem",
+    "enunciado": "Um adulto jovem apresenta pneumotórax espontâneo primário com desconforto leve e sinais vitais estáveis. A equipe definiu observação inicial. Qual achado novo exige reavaliação imediata do plano e da necessidade de intervenção?",
     "opcoes": [
-      "Retirar o dreno apenas com base no conforto relatado",
-      "Retirar porque um turno teve pouco débito, sem checar o sistema",
-      "Clampear por conta própria e aguardar a próxima avaliação",
-      "Reunir os dados, orientar o paciente e confirmar critérios e plano de retirada com a equipe"
+      "Dor discreta durante inspiração profunda, com função respiratória inalterada",
+      "Ansiedade após comunicação do diagnóstico, com saturação e pressão estáveis",
+      "Saturação estável e redução progressiva da dor em controles seriados",
+      "Frequência respiratória discretamente aumentada durante a fala, com normalização em repouso e sem queda da saturação",
+      "Piora rápida da dispneia com dessaturação e queda da pressão arterial"
     ],
-    "correta": 3,
-    "explicacao": "A decisão considera a indicação do dreno, evolução, fuga aérea e outros critérios do protocolo, com planejamento da equipe.",
+    "correta": 4,
+    "explicacao": "A estabilidade inicial permite definir a estratégia conforme o protocolo e o caso. Piora respiratória e hemodinâmica muda a urgência e exige reavaliação imediata.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
-      "title": "Critérios em revisão",
+      "title": "Monitor de observação",
       "entries": [
         [
-          "Débito",
-          "Menor no último turno"
+          "No início",
+          "SpO₂ 96%, pressão e respiração estáveis"
         ],
         [
-          "Fuga aérea",
-          "A verificar"
-        ],
-        [
-          "Plano de retirada",
-          "Não pactuado"
+          "Em reavaliação",
+          "Dispneia crescente, SpO₂ 88% e hipotensão"
         ]
       ]
-    }
+    },
+    "source": "FGV · FHEMIG 2023 · Medicina de Emergência · tipo 1 · questão 41",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/medico-med-medicina-de-emergencia-nivel-iiicns222-tipo-1.pdf#page=8",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-fhemig-retificado-01.11.2023.pdf#page=48"
   },
   {
     "tema": "dreno",
@@ -3786,36 +3856,40 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "torax",
-    "topico": "Contusão pulmonar",
-    "enunciado": "Horas após trauma fechado de alta energia, a saturação cai conforme o gráfico. O exame mostra estertores e imagem com opacidades parenquimatosas no lado do impacto. Qual hipótese é mais compatível?",
+    "topico": "Tórax instável e hipoventilação",
+    "enunciado": "Após colisão, um paciente com trauma costal tem dor intensa e incursões superficiais. Na primeira inspeção, o movimento paradoxal é discreto, mas a oxigenação está em queda. Qual conclusão é mais adequada?",
     "opcoes": [
-      "Fratura isolada sem repercussão pulmonar",
-      "Contusão pulmonar com piora progressiva da oxigenação",
-      "Pneumotórax hipertensivo com ausculta completamente preservada",
-      "Tamponamento isolado com opacidades focais típicas"
+      "O movimento discreto torna improvável lesão instável da parede, mesmo se a oxigenação piorar",
+      "A queda da saturação ocorre exclusivamente pelo segmento instável, dispensando investigação de lesão pleuropulmonar",
+      "A hipoventilação pela dor pode tornar o movimento paradoxal menos evidente. A avaliação deve integrar mecânica e oxigenação",
+      "O grau de movimento paradoxal permite graduar a hipoxemia sem medidas objetivas",
+      "A presença de movimento paradoxal só deve ser investigada se houver hipotensão associada"
     ],
-    "correta": 1,
-    "explicacao": "Contusão pode evoluir ao longo de horas por edema e hemorragia alveolar, causando hipoxemia e opacidades.",
+    "correta": 2,
+    "explicacao": "A dor reduz incursões e pode mascarar o movimento do segmento. A deterioração da oxigenação pede avaliação ventilatória e de lesões associadas.",
     "dificuldade": "avancada",
     "visual": {
       "type": "graph",
-      "title": "SpO₂ ao longo da observação",
+      "title": "SpO₂ durante avaliação torácica",
       "unit": "%",
       "entries": [
         [
           "Entrada",
-          97
+          95
         ],
         [
-          "2 h",
-          93
+          "5 min",
+          91
         ],
         [
-          "5 h",
+          "10 min",
           87
         ]
       ]
-    }
+    },
+    "source": "FGV · EBSERH 2025 · Cirurgia Geral · tipo 1 · questão 38",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-cirurgia-gerale2cnsgp05-tipo-1.pdf#page=11",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhmedico2024_gabarito_definitivo.pdf#page=5"
   },
   {
     "tema": "torax",
@@ -3916,35 +3990,39 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "torax",
-    "topico": "Ar versus sangue no espaço pleural",
-    "enunciado": "Após trauma, há choque, murmúrio reduzido em um lado e macicez à percussão nesse mesmo lado. Qual hipótese reúne melhor esses achados?",
+    "topico": "Diferencial no trauma torácico",
+    "enunciado": "Após queda de motocicleta, um paciente apresenta dispneia, hipotensão, jugulares pouco ingurgitadas e murmúrio abolido à esquerda. A percussão no mesmo lado é maciça. Qual diagnóstico integra melhor os achados torácicos?",
     "opcoes": [
-      "Pneumotórax simples",
-      "Hemotórax relevante",
-      "Edema pulmonar cardiogênico bilateral",
-      "Obstrução laríngea isolada"
+      "Hemotórax clinicamente importante",
+      "Pneumotórax hipertensivo com predomínio de ar no espaço pleural",
+      "Tamponamento cardíaco como causa única da assimetria respiratória",
+      "Contusão pulmonar isolada sem coleção pleural",
+      "Fratura de arco costal isolada como causa suficiente para explicar hipoxemia e choque"
     ],
-    "correta": 1,
-    "explicacao": "Macicez favorece presença de líquido pleural. Em trauma com choque, hemotórax é hipótese prioritária.",
+    "correta": 0,
+    "explicacao": "Macicez e ausência de murmúrio unilateral favorecem líquido pleural. O choque e o trauma tornam hemotórax uma hipótese prioritária. A questão original cobra a conduta inicial, e este item explora o diagnóstico diferencial.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
       "title": "Exame comparativo",
       "entries": [
         [
-          "Lado direito",
-          "Ausculta reduzida e macicez"
+          "Hemitórax esquerdo",
+          "Murmúrio abolido e macicez"
         ],
         [
-          "Lado esquerdo",
-          "Ausculta preservada"
+          "Pescoço",
+          "Jugulares pouco ingurgitadas"
         ],
         [
-          "Circulação",
-          "Choque"
+          "Perfusão",
+          "Hipotensão e pele fria"
         ]
       ]
-    }
+    },
+    "source": "FGV · FHEMIG 2023 · Cirurgia Geral · tipo 1 · questão 37",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/medico-med-cirurgia-geral-nivel-iiicns206-tipo-1.pdf#page=9",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-fhemig-retificado-01.11.2023.pdf#page=32"
   },
   {
     "tema": "torax",
@@ -4212,36 +4290,40 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "abdomen",
-    "topico": "Tendência circulatória no trauma",
-    "enunciado": "Após trauma abdominal, a frequência cardíaca é 124 bpm, a pele está fria e o gráfico mostra queda da pressão. Qual interpretação orienta a prioridade?",
+    "topico": "Choque hemorrágico e fontes simultâneas",
+    "enunciado": "Um motociclista tem dor difusa no abdome e fratura aberta de perna com hemorragia externa já controlada. Continua pálido e confuso e sua pressão cai no gráfico. Qual reavaliação é prioritária?",
     "opcoes": [
-      "Atribuir a taquicardia somente à dor e aguardar novo turno",
-      "Considerar a circulação estável porque a primeira pressão era normal",
-      "Excluir choque na ausência de sangramento externo",
-      "Suspeitar de choque hemorrágico e acionar avaliação e suporte imediatos"
+      "Atribuir o choque unicamente à fratura e esperar resposta à imobilização antes de considerar o abdome",
+      "Priorizar quantificação radiológica da perda antes de comunicar a instabilidade à equipe",
+      "Manter suspeita de sangramento interno, reavaliar perfusão e acionar resposta à hemorragia enquanto se investigam fontes simultâneas",
+      "Interpretar a hipotensão como efeito da dor quando o sangramento visível foi controlado",
+      "Considerar excluída a fonte abdominal quando houver qualquer melhora transitória da pressão após suporte inicial"
     ],
-    "correta": 3,
-    "explicacao": "A evolução de pressão, frequência e perfusão é compatível com descompensação circulatória e possível sangramento oculto.",
+    "correta": 2,
+    "explicacao": "O controle da hemorragia externa não exclui uma fonte interna. Persistência de hipoperfusão após trauma exige resposta e reavaliação simultâneas.",
     "dificuldade": "avancada",
     "visual": {
       "type": "graph",
-      "title": "Pressão sistólica na sala de trauma",
+      "title": "Pressão sistólica após controle da hemorragia externa",
       "unit": "mmHg",
       "entries": [
         [
           "Entrada",
-          118
+          104
+        ],
+        [
+          "5 min",
+          91
         ],
         [
           "10 min",
-          101
-        ],
-        [
-          "20 min",
-          82
+          78
         ]
       ]
-    }
+    },
+    "source": "FGV · EBSERH 2025 · Cirurgia Geral · tipo 1 · questão 36",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-cirurgia-gerale2cnsgp05-tipo-1.pdf#page=10",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhmedico2024_gabarito_definitivo.pdf#page=5"
   },
   {
     "tema": "abdomen",
@@ -4400,36 +4482,44 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "abdomen",
-    "topico": "Distensão progressiva",
-    "enunciado": "O abdome torna-se mais distendido durante observação e os sinais do gráfico mudam. Qual conduta é indicada?",
+    "topico": "Hipertensão intra-abdominal e disfunção",
+    "enunciado": "Após trauma abdominal e cirurgia, uma pessoa em UTI apresenta distensão progressiva. A pressão intra-abdominal mantém-se em 23 mmHg em aferições repetidas e surge oligúria apesar de cateter pérvio. Qual interpretação exige comunicação imediata?",
     "opcoes": [
-      "Tratar a distensão como constipação e iniciar laxante",
-      "Adiar avaliação até o próximo horário de rotina",
-      "Reavaliar abdome e circulação de imediato e comunicar suspeita de lesão em evolução",
-      "Considerar a piora abdominal esperada porque o paciente está em observação"
+      "O achado indica hipertensão intra-abdominal leve, com oligúria irrelevante para a classificação",
+      "Existe suspeita de síndrome compartimental abdominal pela pressão elevada sustentada com disfunção orgânica nova",
+      "A distensão confirma síndrome compartimental independentemente da medida e da função orgânica",
+      "O valor de 23 mmHg exclui síndrome compartimental, que só pode ocorrer acima de 25 mmHg",
+      "A pressão isolada é suficiente para descartar relação com oligúria, que só pode ser atribuída à obstrução urinária"
     ],
-    "correta": 2,
-    "explicacao": "Distensão progressiva e taquicardia após trauma exigem reavaliação de sangramento ou outra complicação interna.",
+    "correta": 1,
+    "explicacao": "A hipertensão intra-abdominal começa em 12 mmHg. Pressão sustentada acima de 20 mmHg com nova disfunção orgânica é compatível com síndrome compartimental abdominal.",
     "dificuldade": "avancada",
     "visual": {
       "type": "graph",
-      "title": "Frequência cardíaca durante a observação",
-      "unit": "bpm",
+      "title": "Pressão intra-abdominal seriada",
+      "unit": "mmHg",
       "entries": [
         [
-          "Entrada",
-          86
+          "Inicial",
+          14
         ],
         [
-          "1 h",
-          102
+          "4 h",
+          19
         ],
         [
-          "2 h",
-          126
+          "8 h",
+          23
+        ],
+        [
+          "10 h",
+          23
         ]
       ]
-    }
+    },
+    "source": "FGV · EBSERH 2025 · Medicina Intensiva · tipo 1 · questão 55",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-medicina-intensivae2cnsgp14-tipo-1.pdf#page=13",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhmedico2024_gabarito_definitivo.pdf#page=14"
   },
   {
     "tema": "abdomen",
@@ -4803,32 +4893,40 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "tce",
-    "topico": "Fratura de base do crânio",
-    "enunciado": "Apresentam-se equimose retroauricular e hemotímpano após impacto. Qual precaução é apropriada diante dessa suspeita?",
+    "topico": "Fratura de base craniana",
+    "enunciado": "Após queda de altura, há líquido claro no ouvido e equimose retroauricular, sem ferida local que explique os achados. Qual hipótese e precaução devem ser comunicadas?",
     "opcoes": [
-      "Inserir sonda nasogástrica às cegas antes de nova avaliação",
-      "Tamponar profundamente o ouvido para impedir saída de líquido",
-      "Descartar fratura porque não há ferida aberta no couro cabeludo",
-      "Evitar instrumentação nasal às cegas e comunicar os achados à equipe"
+      "Suspeita de concussão isolada, com tamponamento profundo do ouvido para conter a saída de líquido",
+      "Suspeita de fratura nasal isolada, com passagem às cegas de sonda nasal",
+      "Suspeita de fratura de base de crânio, com precaução contra instrumentação nasal às cegas",
+      "Suspeita de lesão axonal difusa confirmada pelos achados externos, dispensando avaliação da drenagem",
+      "Suspeita de hematoma extradural confirmado pela equimose retroauricular, com liberação da via nasal"
     ],
-    "correta": 3,
-    "explicacao": "Os achados sugerem fratura de base do crânio. A instrumentação nasal às cegas deve ser evitada quando há essa suspeita.",
+    "correta": 2,
+    "explicacao": "A equimose retroauricular com possível otorreia liquórica é um conjunto de sinais de fratura de base. A instrumentação nasal às cegas deve ser evitada.",
     "dificuldade": "avancada",
     "visual": {
       "type": "image",
       "image": "anatomia",
-      "title": "Achados na cabeça",
+      "title": "Achados após queda",
       "entries": [
         [
           "Região retroauricular",
           "Equimose"
         ],
         [
-          "Otoscopia",
-          "Hemotímpano"
+          "Ouvido",
+          "Líquido claro"
+        ],
+        [
+          "Ferida local",
+          "Ausente"
         ]
       ]
-    }
+    },
+    "source": "FGV · FHEMIG 2023 · Enfermeiro de Terapia Intensiva · tipo 1 · questão 41",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/profissional-de-enfermagem-penf-enfermeiro-de-terapia-intensiva-nivel-vicns303-tipo-1.pdf#page=9",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-fhemig-retificado-01.11.2023.pdf#page=75"
   },
   {
     "tema": "tce",
@@ -4926,36 +5024,43 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "tce",
-    "topico": "Prevenção de lesão secundária",
-    "enunciado": "Em um paciente com TCE, a pressão sistólica cai conforme o gráfico. A oxigenação também piora. Qual prioridade protege o cérebro de lesão secundária?",
+    "topico": "Gravidade do TCE e suporte",
+    "enunciado": "Após TCE, um adulto sem sedação abre os olhos à pressão, emite sons e retira o membro ao estímulo. A oxigenação piora apesar do suporte inicial. Qual conclusão integra escala e prioridade?",
     "opcoes": [
-      "Reavaliar e corrigir prontamente hipoxemia e hipotensão conforme protocolo",
-      "Adiar correção para preservar os valores basais para a tomografia",
-      "Reduzir ainda mais a pressão para todos os pacientes com TCE",
-      "Corrigir apenas a glicemia sem abordar a função circulatória"
+      "E2 V2 M4, total 8. O quadro é grave e requer acionamento da equipe para proteção da via aérea e suporte",
+      "E2 V2 M5, total 9. A localização da dor permite aguardar nova medida antes de reavaliar a ventilação",
+      "E3 V2 M4, total 9. A abertura à pressão é suficiente para classificar o quadro como moderado e priorizar imagem",
+      "E2 V3 M4, total 9. Qualquer vocalização demonstra proteção adequada da via aérea neste caso",
+      "E2 V2 M3, total 7. A retirada simples corresponde a flexão anormal no componente motor"
     ],
     "correta": 0,
-    "explicacao": "Hipotensão e hipoxemia reduzem a oferta cerebral de oxigênio e precisam de correção precoce.",
+    "explicacao": "Abertura à pressão = 2, sons = 2 e retirada = 4. Glasgow 8 indica gravidade no contexto de TCE e, com deterioração da oxigenação, reforça a prioridade do suporte ventilatório.",
     "dificuldade": "avancada",
     "visual": {
-      "type": "graph",
-      "title": "Pressão sistólica após TCE",
-      "unit": "mmHg",
+      "type": "object",
+      "title": "Exame na sala de trauma",
       "entries": [
         [
-          "Entrada",
-          117
+          "Olhos",
+          "Abre à pressão"
         ],
         [
-          "10 min",
-          99
+          "Verbal",
+          "Apenas sons"
         ],
         [
-          "20 min",
-          82
+          "Motora",
+          "Retira ao estímulo"
+        ],
+        [
+          "Oxigenação",
+          "Em deterioração"
         ]
       ]
-    }
+    },
+    "source": "FGV · EBSERH 2025 · Enfermagem · tipo 1 · questão 43",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-4-enfermageme3cnsgp04-tipo-1.pdf#page=12",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserrhassistencial2024_gabarito_definitivo.pdf#page=13"
   },
   {
     "tema": "tce",
@@ -4996,36 +5101,38 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "tce",
-    "topico": "Anisocoria em evolução",
-    "enunciado": "No início, ambas as pupilas eram de 3 mm. A pupila esquerda se dilata no gráfico e perde reatividade enquanto o paciente rebaixa. Qual interpretação é mais adequada?",
+    "topico": "Glasgow com reatividade pupilar",
+    "enunciado": "No registro do Glasgow-P de um paciente com TCE, o total de Glasgow é 11 e nenhuma das pupilas reage à luz. Qual par corresponde ao escore de reatividade pupilar e ao Glasgow-P?",
     "opcoes": [
-      "Trata-se de anisocoria fisiológica comprovada pela evolução breve",
-      "A reatividade inicial exclui deterioração intracraniana posterior",
-      "É um sinal focal novo associado à piora neurológica e exige avaliação urgente",
-      "A alteração só é relevante se as duas pupilas se dilatarem igualmente"
+      "0 e 11",
+      "1 e 10",
+      "2 e 13",
+      "2 e 9"
     ],
-    "correta": 2,
-    "explicacao": "Anisocoria nova associada à redução do nível de consciência pode sinalizar comprometimento intracraniano agudo.",
+    "correta": 3,
+    "explicacao": "Conta-se uma unidade para cada pupila não reativa. O Glasgow-P é o Glasgow menos esse escore, ou 11 − 2 = 9.",
     "dificuldade": "avancada",
     "visual": {
-      "type": "graph",
-      "title": "Diâmetro da pupila esquerda",
-      "unit": "mm",
+      "type": "object",
+      "title": "Exame neurológico",
       "entries": [
         [
-          "Entrada",
-          3
+          "Glasgow",
+          "11 pontos"
         ],
         [
-          "10 min",
-          4
+          "Pupila direita",
+          "Sem resposta à luz"
         ],
         [
-          "20 min",
-          6
+          "Pupila esquerda",
+          "Sem resposta à luz"
         ]
       ]
-    }
+    },
+    "source": "FGV · SES-MT 2024 · Enfermeiro · tipo 1 · questão 78",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/cns311-enfermeiro-cns311-tipo-1.pdf#page=13",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf#page=12"
   },
   {
     "tema": "tce",
@@ -5122,36 +5229,40 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "musculo",
-    "topico": "Sinal precoce de pressão compartimental",
-    "enunciado": "Um paciente com antebraço fraturado relata aumento da dor no gráfico e dor intensa ao estender passivamente os dedos. Qual achado merece avaliação imediata para síndrome compartimental?",
+    "topico": "Síndrome compartimental após fraturas",
+    "enunciado": "Quatro horas após fraturas fechadas de fêmur e tíbia, uma paciente tem aumento importante do volume do membro, dor crescente e parestesia. Ainda há pulso distal. Qual conclusão orienta a reavaliação?",
     "opcoes": [
-      "Equimose antiga sem alteração de dor ou função",
-      "Pele normotérmica com discreto edema estável",
-      "Dor desproporcional associada à dor ao alongamento passivo",
-      "Pulso radial palpável como único achado"
+      "Suspeitar de síndrome compartimental e acionar avaliação urgente, documentando dor e exame neurovascular",
+      "Priorizar diagnóstico de trombose venosa e aguardar imagem antes de comunicar a mudança do exame",
+      "Atribuir o quadro ao edema esperado e usar presença de pulso como critério para ampliar o intervalo de observação",
+      "Suspeitar de neuropraxia isolada e reavaliar só quando passar o efeito da analgesia",
+      "Concluir compressão exclusiva pelo curativo e aguardar regressão da parestesia antes de solicitar reavaliação"
     ],
-    "correta": 2,
-    "explicacao": "Dor em aumento e ao alongamento passivo é sinal de alerta precoce, mesmo antes de perda de pulso.",
+    "correta": 0,
+    "explicacao": "Dor desproporcional, edema tenso e parestesia após fratura são sinais de alerta. Pulso distal preservado não exclui síndrome compartimental.",
     "dificuldade": "avancada",
     "visual": {
       "type": "graph",
-      "title": "Escala numérica da dor",
+      "title": "Dor após fraturas fechadas",
       "unit": "0 a 10",
       "entries": [
         [
           "Inicial",
-          3
+          4
         ],
         [
-          "30 min",
-          6
+          "2 h",
+          7
         ],
         [
-          "60 min",
+          "4 h",
           9
         ]
       ]
-    }
+    },
+    "source": "FGV · EBSERH 2025 · Ortopedia e Traumatologia · tipo 1 · questão 38",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-ortopedia-e-traumatologiae2cnsgp20-tipo-1.pdf#page=11",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhmedico2024_gabarito_definitivo.pdf#page=20"
   },
   {
     "tema": "musculo",
@@ -5170,36 +5281,40 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "musculo",
-    "topico": "Fratura aberta",
-    "enunciado": "Após acidente, há ferida puntiforme sobre o foco instável de fratura. A equipe identifica comunicação da ferida com o foco, embora não se veja osso. Como classificar?",
+    "topico": "Fratura exposta e exame do membro",
+    "enunciado": "Após queda em água contaminada, as imagens mostram fratura segmentar de tíbia sob uma ferida que se comunica com o foco. A radiologia relata ausência de perda óssea. Qual classificação e avaliação inicial estão corretas?",
     "opcoes": [
-      "Fratura fechada, pois o osso não está visível",
-      "Fratura exposta, pois existe comunicação com o meio externo",
-      "Luxação simples, pois a abertura cutânea é pequena",
-      "Contusão, pois o tamanho da ferida define a lesão óssea"
+      "Fratura fechada, pois a exposição depende de perda óssea ou fragmento visível",
+      "Fratura exposta apenas após confirmação de lesão arterial, apesar da comunicação demonstrada",
+      "Fratura exposta. Documentar a contaminação e avaliar perfusão, sensibilidade e movimento distal",
+      "Fratura fechada se a ferida contiver parcialmente o tecido ósseo, com exame distal dispensável",
+      "Fratura exposta apenas se o tempo de exposição ultrapassar a primeira hora após o acidente"
     ],
-    "correta": 1,
-    "explicacao": "A comunicação entre o foco da fratura e o meio externo define exposição, independentemente do tamanho ou da visibilidade do osso.",
+    "correta": 2,
+    "explicacao": "A comunicação com o exterior define exposição. O mecanismo de contaminação e o exame neurovascular distal são dados assistenciais relevantes.",
     "dificuldade": "avancada",
     "visual": {
       "type": "image",
       "image": "anatomia",
-      "title": "Esquema do membro lesionado",
+      "title": "Lesão na tíbia",
       "entries": [
         [
-          "Pele",
-          "Ferida puntiforme"
-        ],
-        [
-          "Fratura",
-          "Comunicação com a ferida"
+          "Ferida",
+          "Comunica com o foco"
         ],
         [
           "Osso",
-          "Não visível externamente"
+          "Sem perda óssea"
+        ],
+        [
+          "Contexto",
+          "Queda em água contaminada"
         ]
       ]
-    }
+    },
+    "source": "FGV · EBSERH 2025 · Ortopedia e Traumatologia · tipo 1 · questão 37",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-ortopedia-e-traumatologiae2cnsgp20-tipo-1.pdf#page=10",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhmedico2024_gabarito_definitivo.pdf#page=20"
   },
   {
     "tema": "musculo",
@@ -5597,39 +5712,43 @@ window.BANCO_QUESTOES = [
   },
   {
     "tema": "musculo",
-    "topico": "Risco de arritmia pós-esmagamento",
-    "enunciado": "Após resgate de vítima de esmagamento prolongado, o painel mostra três resultados laboratoriais. Qual exige alerta imediato pelo risco de arritmia?",
+    "topico": "Hipercalemia após descompressão muscular",
+    "enunciado": "Após descompressão cirúrgica de síndrome compartimental da perna, o paciente evolui com oligúria e acidose. O potássio sobe de 4,1 para 6,2 mmol/L. Qual dado exige comunicação imediata e vigilância elétrica?",
     "opcoes": [
-      "Creatinoquinase de 8.000 U/L, como causa elétrica direta",
-      "Creatinina de 1,5 mg/dL, como causa elétrica imediata",
-      "Potássio de 6,4 mmol/L",
-      "Hemoglobina de 12,8 g/dL, como causa elétrica imediata"
+      "A oligúria isoladamente, pois a ausência de alteração eletrocardiográfica excluiria risco pelo potássio",
+      "O pH isoladamente, pois ele substitui o potássio como marcador de risco elétrico",
+      "A infusão de cristaloide anterior, pois o volume administrado invalida a gasometria",
+      "A elevação aguda do potássio, pelo risco de arritmia, em paralelo à reavaliação renal",
+      "A queda do débito urinário sem necessidade de avaliação do potássio até uma nova gasometria de rotina"
     ],
-    "correta": 2,
-    "explicacao": "A hipercalemia altera a condução cardíaca e pode produzir arritmias graves. CK e creatinina ajudam a estimar lesão muscular e renal.",
+    "correta": 3,
+    "explicacao": "Lesão e reperfusão muscular podem elevar rapidamente o potássio. Acidose e disfunção renal aumentam a preocupação e a necessidade de avaliação em conjunto.",
     "dificuldade": "avancada",
     "visual": {
       "type": "object",
-      "title": "Painel laboratorial",
+      "title": "Pós-operatório imediato",
       "entries": [
         [
-          "Potássio",
-          "6,4 mmol/L"
+          "Potássio antes",
+          "4,1 mmol/L"
         ],
         [
-          "Creatinoquinase",
-          "8.000 U/L"
+          "Potássio depois",
+          "6,2 mmol/L"
         ],
         [
-          "Creatinina",
-          "1,5 mg/dL"
+          "Gasometria",
+          "Acidose"
         ],
         [
-          "Hemoglobina",
-          "12,8 g/dL"
+          "Diurese",
+          "Em queda"
         ]
       ]
-    }
+    },
+    "source": "FGV · EBSERH 2025 · Medicina Intensiva · tipo 1 · questão 31",
+    "link": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-medicina-intensivae2cnsgp14-tipo-1.pdf#page=9",
+    "linkGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhmedico2024_gabarito_definitivo.pdf#page=14"
   },
   {
     "tema": "musculo",

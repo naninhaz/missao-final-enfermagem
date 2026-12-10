@@ -136,3 +136,24 @@
 @media (max-width: 360px) {
   .case-controls { grid-template-columns: 1fr; }
 }
+
+.case-source {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-top: 12px;
+  font-size: .875rem;
+}
+
+.case-source p {
+  flex-basis: 100%;
+  margin: 0;
+  font-weight: 700;
+}
+
+.case-source a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  color: #493470;
+}
