@@ -18,7 +18,7 @@
 <section id="config" class="hidden panel"><button class="back" onclick="home()">← Voltar</button><h2 id="configTitle"></h2><p class="muted" id="configDesc"></p><label for="theme">Assunto</label><select id="theme" class="field"></select><div class="btnrow"><button class="primary" onclick="startConfigured()">Começar agora →</button></div></section>
 <section id="quiz" class="hidden panel"><div class="friends-quiz-bar"><button class="back" onclick="confirmExit()">← Encerrar tentativa</button><button class="back" id="quiz-friends" onclick="showFriends('quiz')" hidden>Amigos</button></div><div class="meta"><span id="qmode"></span><span id="timer"></span></div><div class="progress"><div id="bar"></div></div><div class="meta"><span id="qnum"></span><span id="qtopic"></span></div><div id="question" class="question"></div><div id="answers"></div><div id="feedback" class="feedback hidden"></div><div class="btnrow"><button class="primary" id="next" onclick="nextQuestion()" disabled>Próxima questão →</button></div></section>
 <section id="results" class="hidden panel"><button class="back" onclick="home()">← Início</button><span class="tag">Tentativa concluída</span><h2 style="margin-top:15px" id="resultTitle"></h2><div class="result" id="score"></div><p id="resultDetail"></p><div id="review"></div><div class="btnrow"><button class="primary" onclick="retry()">Fazer outra tentativa</button><button class="secondary" onclick="home()">Voltar ao início</button></div></section>
-<section id="stats" class="hidden panel"><button class="back" onclick="home()">← Início</button><h2>Clube de estudos ♡</h2><p class="muted">Compare seus melhores resultados e acompanhe sua evolução.</p><div class="ranktabs" role="group" aria-label="Visualização"><button id="tabcollective" onclick="rankTab('collective')" aria-pressed="true">Ranking coletivo</button><button id="tabpersonal" onclick="rankTab('personal')" aria-pressed="false">Meus resultados</button></div><label for="ranktheme">Escolha o módulo</label><select id="ranktheme" class="field" onchange="showStats()"></select><div id="rankchips" class="rankchips"></div><div id="ranksummary" class="metrics"></div><div id="collective"><div class="rankheading"><h3>Classificação</h3><button class="secondary" onclick="showStats()">Atualizar</button></div><p class="small muted">Melhor nota de cada estudante. Empates: menor tempo.</p><div id="leaderboard" aria-live="polite"></div></div><div id="personal" class="hidden"><h3>Minhas melhores tentativas</h3><div id="history"></div><h3>Desempenho por assunto</h3><div id="themechart"></div><h3>Evolução recente</h3><div id="recentchart"></div></div></section>
+<section id="stats" class="hidden panel"><button class="back" onclick="home()">← Início</button><h2>Clube de estudos ♡</h2><p class="muted">Compare seus melhores resultados e acompanhe sua evolução.</p><div class="ranktabs" role="group" aria-label="Visualização"><button id="tabcollective" onclick="rankTab('collective')" aria-pressed="true">Ranking coletivo</button><button id="tabpersonal" onclick="rankTab('personal')" aria-pressed="false">Meus resultados</button></div><label for="ranktheme">Escolha os simulados</label><select id="ranktheme" class="field" onchange="showStats()"></select><div id="rankchips" class="rankchips"></div><div id="ranksummary" class="metrics"></div><div id="collective"><div class="rankheading"><h3>Classificação</h3><button class="secondary" onclick="showStats()">Atualizar</button></div><p id="rank-description" class="small muted"></p><div id="leaderboard" aria-live="polite"></div></div><div id="personal" class="hidden"><h3>Minhas melhores tentativas</h3><div id="history"></div><h3>Desempenho por assunto</h3><div id="themechart"></div><h3>Evolução recente</h3><div id="recentchart"></div></div></section>
 <section id="friends" class="hidden panel">
   <button class="back" type="button" id="friends-back" onclick="returnFromFriends()">← Início</button>
   <h2>Amigos</h2>
@@ -140,6 +140,7 @@
   <p id="social-photo-help" class="small muted">Quem entra com uma conta pode ver a foto compartilhada. Você pode ocultá-la aqui.</p>
   <p id="social-photo-status" class="friends-status" role="status"></p>
 </div><h3>Minha coleção de adesivos</h3><div id="profilestickers" class="stickers"></div><div class="logoutrow"><button type="button" class="secondary logoutbutton" onclick="logout()">Sair da conta</button></div></section></main><script src="catalogo.js"></script><script src="questoes.js?v=20261210-5"></script><script src="recursos-questoes.js?v=3"></script><script type="module">
+import {ALL_EXAMS,rankResults} from "./ranking.js?v=1";
 import {createFriends} from "./amigos.js?v=3";
 import {createSocialPhoto} from "./avatar-social.js?v=1";
 import {createNotices} from "./avisos.js?v=1";
@@ -212,7 +213,145 @@ function nextQuestion(){if(selected===null)return;if(idx+1<questions.length){idx
 async function finish(){ $('next').disabled=true;clearInterval(clock);let data=load(),right=records.filter(r=>r.good).length,percent=Math.round(right/records.length*100);data.historico=[{data:new Date().toLocaleString('pt-BR'),modo:type,tema:activeTheme,total:records.length,acertos:right,percent,tempo:formatTime()},...(data.historico||[])].slice(0,60);let missed=new Set(data.erros||[]);records.forEach(r=>{let id=bank.indexOf(r.q);if(id<0)id=bank.findIndex(q=>q.enunciado===r.q.enunciado);if(id>=0){if(r.good)missed.delete(id);else missed.add(id)}});data.erros=[...missed];try{const uid=user.uid;await runTransaction(ref(db,'users/'+uid),old=>{let v=old||{};let errors=new Set(v.erros||[]);records.forEach(r=>{let i=bank.findIndex(q=>q.enunciado===r.q.enunciado);if(i>=0){if(r.good)errors.delete(i);else errors.add(i)}});return {...v,historico:[data.historico[0],...(v.historico||[])].slice(0,200),erros:[...errors]}}).then(r=>{cache=r.snapshot.val()});if(type==='simulado'){let tempo=Math.max(1,Math.round((Date.now()-start)/1000));let apelido=(user.displayName||'Estudante').slice(0,40);await runTransaction(ref(db,'rankings/'+activeTheme+'/'+uid),old=>!old||percent>old.nota||(percent===old.nota&&tempo<old.tempo)?{apelido,nota:percent,tempo}:undefined)}}catch(e){alert('Não foi possível sincronizar todos os resultados: '+e.message);}$('resultTitle').textContent=type==='simulado'?'Resultado do simulado':'Sessão concluída';$('score').textContent=percent+'%';$('resultDetail').textContent=right+' acertos em '+records.length+' questões • '+formatTime();let review=$('review');review.replaceChildren();let wrong=type==='simulado'?records:records.filter(r=>!r.good);let heading=document.createElement('h3');heading.textContent=wrong.length?'Gabarito comentado ('+wrong.length+')':'Parabéns! Você acertou todas.';review.append(heading);wrong.forEach((r,i)=>{let div=document.createElement('div');div.className='history';let b=document.createElement('b');b.className='case-review-stem';b.textContent=(i+1)+'. '+r.q.enunciado;let p=document.createElement('p');p.className='small';p.textContent='Resposta correta: '+r.q.opcoes[r.q.correta]+'. '+r.q.explicacao;div.append(b);if(r.q.visual)div.append(window.createQuestionVisual(r.q.visual));div.append(p);appendQuestionSource(div,r.q);review.append(div)});view('results')}
 function retry(){if(previous==='erros')startMistakes();else openConfig(previous)}
 function startMistakes(){let ids=load().erros||[];let pool=ids.map(i=>bank[i]).filter(Boolean);if(!pool.length){alert('Você ainda não tem erros registrados. Comece pelo modo estudo!');return}previous='erros';activeTheme='erros';begin(shuffle(pool),'estudo')}
-let rankMode='collective',rankRequest=0;function rankTab(mode){rankMode=mode;$('collective').classList.toggle('hidden',mode!=='collective');$('personal').classList.toggle('hidden',mode!=='personal');$('tabcollective').setAttribute('aria-pressed',String(mode==='collective'));$('tabpersonal').setAttribute('aria-pressed',String(mode==='personal'));}function rankTime(s){return Math.floor(s/60)+'m '+String(s%60).padStart(2,'0')+'s'}function rankStart(){let t=$('ranktheme').value;openConfig('simulado');$('theme').value=t}function rankEmpty(parent,message){parent.replaceChildren();let d=document.createElement('div');d.className='rankempty';let p=document.createElement('p');p.textContent=message;let b=document.createElement('button');b.className='primary';b.textContent='Fazer simulado';b.onclick=rankStart;d.append(p,b);parent.append(d)}async function showStats(){drawProgress();view('stats');rankTab(rankMode);let request=++rankRequest,sel=$('ranktheme');let options=[['todos','Geral'],...Object.entries(names)];if(!sel.options.length)for(let [id,n] of options)sel.add(new Option(n,id));let tema=sel.value;let chips=$('rankchips');chips.replaceChildren();for(let [id,n] of options){let b=document.createElement('button');b.textContent=n;b.setAttribute('aria-pressed',String(id===tema));b.onclick=()=>{sel.value=id;showStats()};chips.append(b)}let entries=(load().historico||[]).filter(h=>h.tema===tema&&h.modo==='simulado');let summary=$('ranksummary');summary.replaceChildren();let metrics=[['Recorde',entries.length?Math.max(...entries.map(h=>h.percent))+'%':'—'],['Tentativas',entries.length],['Minha posição','—']];for(let [label,value] of metrics){let d=document.createElement('div');d.className='metric';let b=document.createElement('b');b.textContent=value;let s=document.createElement('small');s.textContent=label;d.append(b,s);summary.append(d)}let el=$('history');el.replaceChildren();if(!entries.length)rankEmpty(el,'Você ainda não concluiu um simulado neste módulo.');else entries.slice().sort((a,b)=>b.percent-a.percent||a.tempo.localeCompare(b.tempo)).forEach((h,i)=>{let d=document.createElement('div');d.className='history';let b=document.createElement('b');b.textContent=(i+1)+'º · '+h.percent+'%';let p=document.createElement('p');p.className='small muted';p.textContent=h.acertos+'/'+h.total+' acertos · '+h.tempo+' · '+h.data;d.append(b,p);el.append(d)});let lead=$('leaderboard');lead.textContent='Carregando classificação…';try{let snap=await get(ref(db,'rankings/'+tema));if(request!==rankRequest)return;let rows=Object.entries(snap.val()||{}).map(([uid,r])=>({...r,uid})).sort((a,b)=>b.nota-a.nota||a.tempo-b.tempo||a.uid.localeCompare(b.uid));let pos=rows.findIndex(r=>r.uid===user?.uid);summary.children[2].querySelector('b').textContent=pos<0?'—':(pos+1)+'º';if(!rows.length){rankEmpty(lead,'Ainda não há resultados neste módulo. Seja a primeira a participar!');return}lead.replaceChildren();let podium=document.createElement('div');podium.className='podium';for(let i of [1,0,2]){let r=rows[i];let d=document.createElement('div');d.className='podiumcard '+(i===0?'first':i===2?'third':'');if(!r){d.textContent='—';podium.append(d);continue}let place=document.createElement('small');place.textContent=(i+1)+'º lugar';let av=document.createElement('div');av.className='rankavatar';av.textContent=(r.apelido||'?').slice(0,1).toUpperCase();let name=document.createElement('strong');name.textContent=r.apelido+(r.uid===user?.uid?' (você)':'');let score=document.createElement('b');score.textContent=r.nota+'%';let time=document.createElement('small');time.textContent=rankTime(r.tempo);d.append(place,av,name,score,time);podium.append(d)}lead.append(podium);let label=document.createElement('h3');label.textContent='Todas as posições · '+rows.length;lead.append(label);rows.forEach((r,i)=>{let d=document.createElement('div');d.className='rankline'+(r.uid===user?.uid?' me':'');let p=document.createElement('span');p.className='place';p.textContent=(i+1)+'º';let av=document.createElement('div');av.className='rankavatar';av.textContent=(r.apelido||'?').slice(0,1).toUpperCase();let name=document.createElement('strong');name.textContent=r.apelido+(r.uid===user?.uid?' · Você':'');let score=document.createElement('div');score.className='rankscore';score.textContent=r.nota+'%';let time=document.createElement('small');time.textContent=rankTime(r.tempo);score.append(time);d.append(p,av,name,score);lead.append(d)})}catch(e){if(request===rankRequest)lead.textContent='Não foi possível carregar o ranking. Use Atualizar para tentar novamente.'}}
+let rankMode = 'collective';
+let rankRequest = 0;
+function rankTab(mode) {
+  rankMode = mode;
+  $('collective').classList.toggle('hidden',mode !== 'collective');
+  $('personal').classList.toggle('hidden',mode !== 'personal');
+  $('tabcollective').setAttribute('aria-pressed',String(mode === 'collective'));
+  $('tabpersonal').setAttribute('aria-pressed',String(mode === 'personal'));
+}
+function rankTime(seconds) {
+  return Math.floor(seconds / 60) + 'm ' + String(seconds % 60).padStart(2,'0') + 's';
+}
+function rankStart() {
+  const scope = $('ranktheme').value;
+  openConfig('simulado');
+  $('theme').value = scope === ALL_EXAMS ? 'todos' : scope;
+}
+function rankNode(tag, className, content) {
+  const element = document.createElement(tag);
+  element.className = className;
+  if (content !== undefined) element.textContent = content;
+  return element;
+}
+function rankEmpty(parent,message) {
+  const panel = rankNode('div','rankempty');
+  const button = rankNode('button','primary','Fazer simulado');
+  button.onclick = rankStart;
+  panel.append(rankNode('p','',message),button);
+  parent.replaceChildren(panel);
+}
+function exerciseName(theme) {
+  return theme === 'todos' ? 'Simulado geral' : names[theme];
+}
+function renderRankRows(lead,rows,overall,uid) {
+  lead.append(rankNode('h3','',rows.length === 1 ? '1 estudante' : rows.length + ' estudantes'));
+  if (!overall && rows.length >= 3) {
+    const podium = rankNode('div','podium');
+    for (const index of [1,0,2]) {
+      const row = rows[index];
+      const positionStyle = index === 0 ? ' first' : index === 2 ? ' third' : '';
+      const card = rankNode('div','podiumcard' + positionStyle);
+      card.append(rankNode('small','',row.place + 'º lugar'),
+        rankNode('div','rankavatar',row.apelido.slice(0,1).toUpperCase()),
+        rankNode('strong','',row.apelido + (row.uid === uid ? ' (você)' : '')),
+        rankNode('b','',row.nota + '%'),rankNode('small','',rankTime(row.tempo)));
+      podium.append(card);
+    }
+    lead.append(podium);
+  }
+  for (const row of rows) {
+    const isMe = row.uid === uid;
+    const line = rankNode('div','rankline' + (isMe ? ' me' : ''));
+    const avatar = rankNode('div','rankavatar',row.apelido.slice(0,1).toUpperCase());
+    avatar.setAttribute('aria-hidden','true');
+    const identity = rankNode('div','');
+    identity.append(rankNode('strong','',row.apelido + (isMe ? ' · Você' : '')));
+    if (overall) identity.append(rankNode('small','',exerciseName(row.theme)));
+    const score = rankNode('div','rankscore',row.nota + '%');
+    if (!overall) score.append(rankNode('small','',rankTime(row.tempo)));
+    line.append(rankNode('span','place',row.place + 'º'),avatar,identity,score);
+    lead.append(line);
+  }
+}
+async function showStats() {
+  if (!user) return;
+  drawProgress();
+  view('stats');
+  rankTab(rankMode);
+  const request = ++rankRequest;
+  const uid = user.uid;
+  const select = $('ranktheme');
+  const exams = [['todos','Simulado geral'],...Object.entries(names)];
+  const scopes = [[ALL_EXAMS,'Todos os simulados'],...exams];
+  if (!select.options.length) {
+    for (const [id,title] of scopes) select.add(new Option(title,id));
+  }
+  const scope = select.value;
+  const overall = scope === ALL_EXAMS;
+  $('rank-description').textContent = overall
+    ? 'Melhor nota de cada estudante entre todos os simulados. Notas iguais dividem a posição.'
+    : 'Melhor nota de cada estudante neste simulado. Empates: menor tempo.';
+  const chips = $('rankchips');
+  chips.replaceChildren();
+  for (const [id,title] of scopes) {
+    const button = rankNode('button','',title);
+    button.setAttribute('aria-pressed',String(id === scope));
+    button.onclick = () => { select.value = id; showStats(); };
+    chips.append(button);
+  }
+  const entries = (load().historico || []).filter(item =>
+    item.modo === 'simulado' && (overall || item.tema === scope));
+  const metrics = [
+    ['Recorde',entries.length ? Math.max(...entries.map(item => item.percent)) + '%' : '—'],
+    ['Tentativas',entries.length],
+    ['Minha posição','—']
+  ];
+  const summary = $('ranksummary');
+  summary.replaceChildren(...metrics.map(([label,value]) => {
+    const metric = rankNode('div','metric');
+    metric.append(rankNode('b','',value),rankNode('small','',label));
+    return metric;
+  }));
+  const history = $('history');
+  history.replaceChildren();
+  if (!entries.length) {
+    rankEmpty(history,'Você ainda não concluiu um simulado neste filtro.');
+  } else {
+    entries.sort((a,b) => b.percent - a.percent || String(a.tempo).localeCompare(String(b.tempo)));
+    entries.forEach((item,index) => {
+      const entry = rankNode('div','history');
+      const exam = overall && exerciseName(item.tema) ? exerciseName(item.tema) + ' · ' : '';
+      entry.append(rankNode('b','',(index+1) + 'º · ' + item.percent + '%'),
+        rankNode('p','small muted',exam + item.acertos + '/' + item.total + ' acertos · ' + item.tempo + ' · ' + item.data));
+      history.append(entry);
+    });
+  }
+
+  const lead = $('leaderboard');
+  lead.textContent = 'Carregando classificação…';
+  const themes = overall ? exams.map(([key]) => key) : [scope];
+  const results = await Promise.allSettled(themes.map(async theme => {
+    const snapshot = await get(ref(db,'rankings/' + theme));
+    return {theme,scores:snapshot.val()};
+  }));
+  if (request !== rankRequest || user?.uid !== uid) return;
+  const loaded = results.filter(result => result.status === 'fulfilled');
+  if (!loaded.length) {
+    lead.textContent = 'Não foi possível carregar o ranking. Use Atualizar para tentar novamente.';
+    return;
+  }
+  lead.replaceChildren();
+  const incomplete = loaded.length !== themes.length;
+  if (incomplete) lead.append(rankNode('p','small muted','Alguns simulados não foram carregados. Use Atualizar para ver a classificação completa.'));
+  const rows = rankResults(loaded.map(result => result.value),overall);
+  const mine = rows.find(row => row.uid === uid);
+  if (mine && !incomplete) summary.children[2].querySelector('b').textContent = mine.place + 'º';
+  if (rows.length) renderRankRows(lead,rows,overall,uid);
+  else if (!incomplete) rankEmpty(lead,'Ainda não há resultados neste filtro.');
+}
 function confirmExit(){if(confirm('Encerrar esta tentativa sem salvar a nota?'))home()}
 async function login(create){$('authmsg').textContent='Aguarde…';try{let email=$('email').value.trim(),pw=$('password').value,nick=$('nickname').value.trim();if(create){if(!nick)throw Error('Informe seu nome.');let c=await createUserWithEmailAndPassword(auth,email,pw);await updateProfile(c.user,{displayName:nick.slice(0,40)});if(friendsEnabled)void friends.updateName(c.user);}else await signInWithEmailAndPassword(auth,email,pw);$('authmsg').textContent='';}catch(e){$('authmsg').textContent=e.message}}
 async function logout(){await friends.stop();await signOut(auth)}
