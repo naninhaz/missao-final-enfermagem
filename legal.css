@@ -1,0 +1,38 @@
+.legal-document {
+  margin: 0;
+  background: #fff9f5;
+  color: #3a2f4d;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  line-height: 1.65;
+}
+
+.legal-page {
+  width: min(760px, calc(100% - 32px));
+  margin: 28px auto 52px;
+}
+
+.legal-nav, .legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+.legal-date, .legal-source { color: #635475; font-size: .92rem; }
+.legal-page h1 { line-height: 1.15; margin: 27px 0 8px; }
+.legal-page h2 { font-size: 1.2rem; margin-top: 27px; }
+.legal-page a, .legal-links a, .auth-terms a { color: #51397b; text-underline-offset: .15em; }
+.legal-data dt { margin-top: 12px; font-weight: 700; }
+.legal-data dd { margin: 3px 0 0; }
+.legal-choice {
+  padding: 13px;
+  border: 1px solid #e4d7ee;
+  border-radius: 12px;
+  background: #f8effb;
+}
+.legal-choice label, .auth-terms label { display: flex; align-items: baseline; gap: 8px; }
+.legal-choice input, .auth-terms input { accent-color: #685395; }
+.legal-choice p { margin-bottom: 0; }
+.legal-choice p:empty { display: none; }
+.legal-links { margin-top: 28px; font-size: .88rem; }
+.auth-terms { margin: 0 0 12px; font-size: .88rem; }
+.auth-terms p { margin: 3px 0 8px 24px; }

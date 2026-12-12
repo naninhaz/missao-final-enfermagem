@@ -1,3 +1,4 @@
+import { clearNoticeMarkers, NOTICE_PREFIX, rememberNotices } from './preferencias-cookies.js?v=1';
 import { get, limitToLast, onValue, query, ref } from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-database.js';
 
 function button(label, className, action) {
@@ -21,7 +22,12 @@ export function createNotices({ db, root, openFriends }) {
 
   function stored(uid) {
     try {
-      return new Map(Object.entries(JSON.parse(localStorage.getItem('avisos-amigos:' + uid) || '{}')));
+      localStorage.removeItem('avisos-amigos:' + uid);
+      if (!rememberNotices()) {
+        clearNoticeMarkers();
+        return new Map();
+      }
+      return new Map(Object.entries(JSON.parse(localStorage.getItem(NOTICE_PREFIX + uid) || '{}')));
     } catch {
       return new Map();
     }
@@ -31,7 +37,8 @@ export function createNotices({ db, root, openFriends }) {
     if (id === undefined || (session.seen.has(pair) && session.seen.get(pair) >= id)) return;
     session.seen.set(pair, id);
     try {
-      localStorage.setItem('avisos-amigos:' + session.uid, JSON.stringify(Object.fromEntries(session.seen)));
+      if (!rememberNotices()) return;
+      localStorage.setItem(NOTICE_PREFIX + session.uid, JSON.stringify(Object.fromEntries(session.seen)));
     } catch {}
   }
 

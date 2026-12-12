@@ -25,3 +25,9 @@ Os avisos de mensagem e pedido aparecem enquanto a plataforma está aberta. O na
 ## Fotos em Amigos e Discussões
 
 O perfil oferece a opção **Mostrar minha foto em Amigos e Discussões** quando as regras com `social/status/v3` estão publicadas. A foto original fica no perfil privado. Só quando a pessoa ativa a opção, a plataforma grava uma miniatura JPEG no perfil social, visível para contas autenticadas. Desmarcar a opção remove a miniatura. Uma nova foto atualiza a miniatura se o compartilhamento continuar ativo.
+
+## Privacidade e segurança
+
+Os documentos públicos ficam em `termos.html` e `privacidade.html`. Ao atualizar os termos, ajuste a data no documento e `TERMS_VERSION` em `app.js`. O aceite do cadastro é armazenado no caminho privado `users/{uid}/termosAceitos`.
+
+A política de segurança de conteúdo fica no HTML porque a hospedagem atual é estática. Mantenha os scripts da interface em arquivos locais e ajuste a lista de origens permitidas quando uma integração for adicionada. As fontes são hospedadas junto ao site, com as licenças em `fontes/`. A preferência opcional de lembrar avisos vale apenas para o navegador usado.
